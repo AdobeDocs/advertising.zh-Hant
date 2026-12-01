@@ -18,9 +18,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 9d4ed06ec7196fc10be86a3e8c5c94701c90d170
+source-git-commit: 614514eee66295625b946002378ac8e4a7c284f0
 workflow-type: tm+mt
-source-wordcount: '471'
+source-wordcount: '473'
 ht-degree: 3%
 ---
 # SSP合作夥伴
@@ -44,7 +44,7 @@ ht-degree: 3%
 | [!DNL FreeWheel] | [!DNL Comcast] | [!DNL TubeMogul]或Adobe Advertising | PG支援 | 全域 | USD、歐元、澳元、英鎊 | 視訊案頭、行動裝置和CTV |
 | [!DNL Google Authorized Buyers] （先前為[!DNL Google AdX]） | [!DNL Google] | Adobe NA - 44912714<br>Adobe APAC和EU - 89185975 | PG支援 | 全域 | USD， BRL | 音訊桌上型電腦和行動裝置<br><br>顯示桌上型電腦和行動裝置<br><br>視訊桌上型電腦、行動裝置和電視 |
 | [!DNL GumGum] |  | Adobe Advertising | — | 全域 | USD | 顯示桌上型電腦和行動裝置<br><br>視訊桌上型電腦和行動裝置 |
-| [!DNL Index] | [!DNL Index] | [!DNL Adobe Display]<br>[!DNL Adobe Video] | — | 全域 | USD | 顯示桌上型電腦和行動裝置<br><br>視訊桌上型電腦、行動裝置和CTV |
+| [!DNL Index] | [!DNL Index] | Adobe Advertising | — | 全域 | USD | 顯示桌上型電腦和行動裝置<br><br>視訊桌上型電腦、行動裝置和CTV |
 | [!DNL Magnite DV+] | [!DNL Magnite] （先前為[!DNL Rubicon]） | [!DNL TubeMogul]或Adobe Advertising | PG支援 | 全域 | USD | 音訊桌上型電腦和行動裝置<br><br>顯示桌上型電腦和行動裝置<br><br>視訊桌上型電腦、行動裝置和電視 |
 | [!DNL Magnite SpringServe (formerly Magnite Streaming)] | [!DNL Magnite] （先前稱為[!DNL Telaria]和[!DNL Tremor]） | [!DNL TubeMogul]或Adobe Advertising | PG支援 | 全域 | AUD， USD | 視訊案頭、行動裝置和CTV |
 | [!DNL Microsoft Monetize] | [!DNL Microsoft] （先前為[!DNL Xandr]，[!DNL AppNexus]） | 視訊座位識別碼：9094<br>顯示座位識別碼：3939 | — | 全域 | USD | 顯示桌上型電腦和行動裝置<br><br>視訊桌上型電腦、行動裝置和CTV |
