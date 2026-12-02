@@ -13,9 +13,9 @@ feature_v2:
 subfeature_v2:
   - id: d068b149-b9d1-421c-9033-a51495366ddc
     internal-label: Conversions
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: ce98c00a0d1f754481ab653cdb8f133c5cd575cd
 workflow-type: tm+mt
-source-wordcount: '905'
+source-wordcount: '908'
 ht-degree: 0%
 ---
 # 上傳離線轉換資料以增強轉換
@@ -30,13 +30,15 @@ ht-degree: 0%
 
 1. 在主功能表中，按一下&#x200B;**[!UICONTROL Goals]>[!UICONTROL Conversions]**。
 
+1. 按一下「**[!UICONTROL Other Networks]**」標籤。
+
 1. 按一下資料表上方的&#x200B;**[!UICONTROL Set up Conversion]**。
 
 1. 指定資料上載設定：
 
    1. 在[!UICONTROL Basic Details]索引標籤上：
 
-      1. 選取[!UICONTROL Setup Method] *[!UICONTROL Data Upload]*。
+      1. Select [!UICONTROL Setup Method] *[!UICONTROL Data Upload]*。
 
       1. Select [!UICONTROL Platform]： *[!UICONTROL Google]*&#x200B;或&#x200B;*[!UICONTROL Microsoft]*。
 
@@ -64,7 +66,7 @@ ht-degree: 0%
 
 1. 在主功能表中，按一下「**[!UICONTROL Search, Social, & Commerce]> [!UICONTROL Admin] >[!UICONTROL Conversions]**」，然後按一下「**[!UICONTROL Upload]**」標籤。
 
-1. 選取廣告網路，然後選取帳戶。
+1. Select廣告網路，然後是帳戶。
 
 1. （選擇性）若要以[!DNL Microsoft Excel]格式下載包含所有[必要資料欄位](#enhanced-conversions-leads-data)的範本，請按一下&#x200B;**[!UICONTROL View Template]**，然後依照瀏覽器的正常程式下載檔案。
 
@@ -78,7 +80,7 @@ ht-degree: 0%
 
 `Parameters:TimeZone=insert_timezone`
 
-請在此位置或在每一列的&quot;[!UICONTROL Conversion Time]&quot;欄中輸入帳戶的時區。 請使用a\) （僅限[!DNL [!DNL Google Ads]]） [支援的時區ID格式](https://developers.google.com/google-ads/api/data/codes-formats#timezone_ids)或b\) GMT時差，如+或 — 和4位數時間差（例如，紐約為–0500，柏林為+0100，格林威治標準時間為+000）。
+請在此位置或在每一列的&quot;[!UICONTROL Conversion Time]&quot;欄中輸入帳戶的時區。 請使用a\) （僅限[！DNL [!DNL Google Ads]]） [支援的時區ID格式](https://developers.google.com/google-ads/api/data/codes-formats#timezone_ids)或b\) GMT時差，如+或 — 和4位數時間差（例如，紐約為–0500，柏林為+0100，格林威治標準時間為+000）。
 
 ### [!DNL Google Ads]的資料表資料行與值
 

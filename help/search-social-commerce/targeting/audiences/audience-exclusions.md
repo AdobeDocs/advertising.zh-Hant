@@ -1,5 +1,5 @@
 ---
-title: 管理行銷活動和廣告群組的對象排除
+title: 管理[!DNL Google Ads]和[!DNL Microsoft Advertising]的對象排除
 description: 瞭解Google Ads和Microsoft Advertising對象排除，包括如何刪除Google Ads排除。
 feature: Search Campaign Management
 product_v2:
@@ -16,14 +16,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 260819c710e974348b01d83e22f8031bf0f5f27a
 workflow-type: tm+mt
-source-wordcount: '269'
+source-wordcount: '288'
 ht-degree: 0%
 ---
-# 管理行銷活動和廣告群組的對象排除
+# 管理[!DNL Google Ads]和[!DNL Microsoft Advertising]的對象排除
 
 僅&#x200B;*[!DNL Google Ads]和[!DNL Microsoft Advertising]帳戶*
+
+>[!NOTE]
+>
+>此頁面上的程式不適用於[!DNL ChatGPT Ads]。 若要從[!DNL ChatGPT Ads]行銷活動中排除自訂對象，請在[行銷活動設定](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md)的「[!UICONTROL Exclude audience]」設定中選取它們，而非[!UICONTROL Exclusions]檢視。
 
 對象排除可防止行銷活動或廣告群組中的廣告向特定[對象](audience-manage.md)中的使用者顯示。
 
@@ -95,7 +99,7 @@ Creating exclusions requires the [!UICONTROL Edit Audience Exclusions] permissio
 
 1. Select每個[!DNL Google Ads]要刪除的排除專案旁的核取方塊。 請勿在選取範圍中包含其他廣告網路的排除專案。
 
-   如需選取多個列的秘訣，請參閱[選取多個列](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)。
+   如需選取多列的秘訣，請參閱&quot;[Select多列](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)&quot;。
 
 1. 在大量動作工具列中按一下&#x200B;**[!UICONTROL Delete]**。
 
@@ -105,11 +109,11 @@ Creating exclusions requires the [!UICONTROL Edit Audience Exclusions] permissio
 
 根據已套用的篩選條件和在檢視中可見的欄，複製所選列中的可見資訊。 資訊會儲存為定位點分隔值(TSV)。
 
-1. 選取要複製其資料的每一列旁的核取方塊。
+1. Select勾選您要複製其資料的每一列旁的核取方塊。
 
 1. 在大量動作工具列中按一下&#x200B;**[!UICONTROL Copy]**。
 
 >[!MORELIKETHIS]
 >
 >* [管理對象](audience-manage.md)
->* [管理行銷活動和廣告群組的對象目標](audience-targets-manage.md)
+>* [管理 [!DNL Google Ads] 和 [!DNL Microsoft Advertising]](audience-targets-manage.md)的對象目標

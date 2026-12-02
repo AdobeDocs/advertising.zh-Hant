@@ -1,5 +1,5 @@
 ---
-title: 管理行銷活動和廣告群組的對象目標
+title: 管理[!DNL Google Ads]和[!DNL Microsoft Advertising]的對象目標
 description: 瞭解如何針對Google Ads和Microsoft Advertising管理對象目標及其競標調整。
 feature: Search Campaign Management
 product_v2:
@@ -16,14 +16,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 260819c710e974348b01d83e22f8031bf0f5f27a
 workflow-type: tm+mt
-source-wordcount: '562'
+source-wordcount: '580'
 ht-degree: 0%
 ---
-# 管理行銷活動和廣告群組的對象目標
+# 管理[!DNL Google Ads]和[!DNL Microsoft Advertising]的對象目標
 
 僅&#x200B;*[!DNL Google Ads]和[!DNL Microsoft Advertising]帳戶*
+
+>[!NOTE]
+>
+>此頁面上的程式不適用於[!DNL ChatGPT Ads]。 若要在[!DNL ChatGPT Ads]行銷活動中鎖定自訂對象，請在[行銷活動設定](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md)的「[!UICONTROL Include audience]」設定中選取這些對象，而非[!UICONTROL Targets]檢視。
 
 [!DNL Google Ads]行銷活動和廣告群組以及[!DNL Microsoft Advertising]廣告群組可以鎖定來自相同廣告網路的特定[對象](audience-manage.md)。 廣告網路會決定要鎖定目標對象的大小。
 
@@ -101,7 +105,7 @@ Creating targets requires the [!UICONTROL Edit Audience Targets] permission in a
 
 1. Select每個要編輯的目標旁的核取方塊。
 
-   如需選取多個列的秘訣，請參閱[選取多個列](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)。
+   如需選取多列的秘訣，請參閱&quot;[Select多列](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)&quot;。
 
 1. 在大量動作工具列中按一下&#x200B;**[!UICONTROL Edit]**。
 
@@ -139,7 +143,7 @@ Creating targets requires the [!UICONTROL Edit Audience Targets] permission in a
 
 根據已套用的篩選條件和在檢視中可見的欄，複製所選列中的可見資訊。 資訊會儲存為定位點分隔值(TSV)。
 
-1. 選取要複製其資料的每一列旁的核取方塊。
+1. Select勾選您要複製其資料的每一列旁的核取方塊。
 
 1. 在大量動作工具列中按一下&#x200B;**[!UICONTROL Copy]**。
 
@@ -157,9 +161,9 @@ Creating targets requires the [!UICONTROL Edit Audience Targets] permission in a
 
 對於設定值，0%不會調整競標。 其他支援的值範圍介於–90%到900%。 例如，如果關鍵字層級的競標為1 USD，而對象競標調整為50%，則該對象的競標會增加到1.50 USD。
 
-**[!UICONTROL Status]：**&#x200B;選取&#x200B;**[!UICONTROL Active]**&#x200B;以啟用競標，或選取&#x200B;**[!UICONTROL Paused]**&#x200B;停用目標的競標。
+**[!UICONTROL Status]：** Select **[!UICONTROL Active]**&#x200B;可啟用競標或&#x200B;**[!UICONTROL Paused]**&#x200B;停用目標的競標。
 
 >[!MORELIKETHIS]
 >
 >* [管理對象](audience-manage.md)
->* [管理行銷活動和廣告群組的對象排除](audience-exclusions.md)
+>* [管理 [!DNL Google Ads] 和 [!DNL Microsoft Advertising]](audience-exclusions.md)的對象排除

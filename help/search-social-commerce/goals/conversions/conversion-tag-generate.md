@@ -10,9 +10,9 @@ feature_v2:
     internal-label: Search Tools
   - id: 2206c6aa-b5c2-51b3-88e0-706d57048fe4
     internal-label: Search Tracking
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: fe08aecf6e525edee125f7022160b14451492b25
 workflow-type: tm+mt
-source-wordcount: '1023'
+source-wordcount: '1026'
 ht-degree: 0%
 ---
 # （新UI）產生並實作Adobe Advertising轉換追蹤標籤
@@ -28,6 +28,8 @@ ht-degree: 0%
 >此功能不會將影像標籤或[!DNL JavaScript]標籤新增至廣告商的網頁。 提供標籤給廣告商或代理商，並附上要插入每個標籤的網頁清單。 標籤必須根據廣告商更新網頁的正常程式進行新增。
 
 1. 在主功能表中，按一下&#x200B;**[!UICONTROL Goals]>[!UICONTROL Conversions]**。
+
+1. 按一下「**[!UICONTROL Other Networks]**」標籤。
 
 1. 在主工具列中按一下&#x200B;**[!UICONTROL Conversion Tag]**。
 
@@ -77,13 +79,13 @@ ht-degree: 0%
 
 您可以使用Adobe Experience Platform中的標籤來設定「搜尋」、「社交」和「Commerce」的轉換追蹤。 Adobe CX Enterprise客戶可使用標籤內含的增值功能。
 
-從Experience Platform使用者介面或Experience Platform資料收集使用者介面設定搜尋、社交和Commerce的轉換追蹤標籤時，需要執行下列工作。 如需設定標籤的完整資訊與指示，請參閱Experience Platform標籤指南，從&quot;[標籤總覽](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/tags/home)&quot;和&quot;[快速入門手冊](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/tags/get-started/quick-start)&quot;開始。
+從Experience Platform使用者介面或Experience Platform資料收集使用者介面設定搜尋、社交和Commerce的轉換追蹤標籤時，需要執行下列工作。 如需設定標籤的完整資訊與指示，請參閱Experience Platform標籤指南，從&quot;[標籤總覽](https://experienceleague.adobe.com/en/docs/experience-platform/tags/home)&quot;和&quot;[快速入門手冊](https://experienceleague.adobe.com/en/docs/experience-platform/tags/get-started/quick-start)&quot;開始。
 
 >[!PREREQUISITES]
 >
 >若要安裝必要的標籤擴充功能，請要求您的組織管理員存取使用者介面中的資料收集功能，包括`manage_properties`許可權。
 
-1. 從[資料彙集UI](https://experience.adobe.com/#/data-collection/)，安裝Adobe Advertising [擴充功能](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/tags/ui/extensions/overview)：
+1. 從[資料彙集UI](https://experience.adobe.com/#/data-collection/)，安裝Adobe Advertising [擴充功能](https://experienceleague.adobe.com/en/docs/experience-platform/tags/ui/extensions/overview)：
 
    1. 從適用的屬性中，開啟擴充功能目錄並選取&#x200B;**Adobe Advertising**。
 
@@ -99,7 +101,7 @@ ht-degree: 0%
 
    1. 在「事件設定」區段中：
 
-      1. 選取下列值：
+      1. Select的下列值：
 
          **副檔名：** `Core`
 
@@ -131,7 +133,7 @@ ht-degree: 0%
 
          **轉換屬性名稱：**&#x200B;轉換屬性的名稱（例如，`form_completes`）。
 
-         **值：**&#x200B;轉換屬性的數值（例如`1`以追蹤form_completes），或選擇現有的[資料元素](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/tags/ui/data-elements)。
+         **值：**&#x200B;轉換屬性的數值（例如`1`以追蹤form_completes），或選擇現有的[資料元素](https://experienceleague.adobe.com/en/docs/experience-platform/tags/ui/data-elements)。
 
       1. 按一下&#x200B;**保留變更**。
 
