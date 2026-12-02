@@ -26,7 +26,7 @@ ht-degree: 0%
 
 開始之前，[將您的廣告帳戶](/help/search-social-commerce/manage/accounts/api-accounts/api-account-manage.md#create-account)連結至Search、Social和Commerce。 建立畫素需要編輯轉換的許可權。
 
-如需轉換測量如何在[!DNL ChatGPT Ads]中運作以及如何改善測量品質的詳細資訊，請參閱轉換測量](https://help.openai.com/en/articles/20001409-conversion-measurement)的[[!DNL ChatGPT Ads] 檔案。
+如需轉換測量如何在[!DNL ChatGPT Ads]中運作以及如何改善測量品質的詳細資訊，請參閱轉換測量[&#128279;](https://help.openai.com/en/articles/20001409-conversion-measurement)的[!DNL ChatGPT Ads] 檔案。
 
 1. 在主功能表中，按一下&#x200B;**[!UICONTROL Goals]>[!UICONTROL Conversions]**。
 

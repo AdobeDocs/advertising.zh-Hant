@@ -89,7 +89,7 @@ ht-degree: 0%
 
 **[!UICONTROL Enable Tracking]：**&#x200B;是否啟用促銷活動[!UICONTROL Search, Social, & Commerce Tracking]的登陸頁面尾碼型追蹤。 新行銷活動最初使用帳戶的追蹤設定。 您可以變更個別行銷活動的設定。
 
-若要將行銷活動資料傳送至[!DNL Adobe Analytics]，請在帳戶設定](/help/search-social-commerce/manage/accounts/api-accounts/api-account-manage.md#adobe-analytics)的[[!UICONTROL Set up Adobe Analytics]索引標籤上選取報表套裝。
+若要將行銷活動資料傳送至[!DNL Adobe Analytics]，請在帳戶設定[&#128279;](/help/search-social-commerce/manage/accounts/api-accounts/api-account-manage.md#adobe-analytics)的[!UICONTROL Set up Adobe Analytics]索引標籤上選取報表套裝。
 
 >[!MORELIKETHIS]
 >
