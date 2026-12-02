@@ -10,9 +10,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 37ea9dd1c1391cd814615d95a001e9950a578791
 workflow-type: tm+mt
-source-wordcount: '898'
+source-wordcount: '1062'
 ht-degree: 0%
 ---
 # 管理[!DNL ChatGPT Ads]個對話式廣告帳戶
@@ -23,13 +23,15 @@ ht-degree: 0%
 
 您將獨立於結構不同的一般DSP行銷活動來管理[!DNL ChatGPT Ads]對話式廣告帳戶，包括其行銷活動、廣告群組和廣告。 您還將與您的DSP行銷活動分開[檢視 [!DNL ChatGPT Ads] 行銷活動、廣告群組和廣告](campaign-manage.md#campaign-views-about)的績效資料。
 
+在[!UICONTROL Conversational Ads]內，您也可以[建立追蹤畫素](conversion-pixel-create.md)和[轉換事件](conversion-event-create.md)、[管理自訂對象](audience-manage.md)以及[檢視您帳戶的變更記錄](change-history-view.md)。
+
 ## 適用性
 
 下列專案決定此功能的適用性：
 
 * **現有[!DNL Search, Social, & Commerce]客戶：**&#x200B;如果您的廣告商已使用[!DNL Search, Social, & Commerce]，請在「搜尋」、「社交」和「Commerce」[&#128279;](/help/search-social-commerce/manage/campaigns/campaign-manage.md)中建立及管理其 [!DNL ChatGPT Ads] 行銷活動，而非DSP。
 
-* **受限產業：**&#x200B;受限類別（例如金融或醫療保健）中的廣告商無法建立對話式廣告帳戶或行銷活動。
+* **受限制的產業：**&#x200B;所有類別的廣告商都可以建立對話式廣告帳戶。 受限制的類別（例如金融服務和醫療保健）需要額外的[!DNL OpenAI]檢閱，且需逐案核准。 帳戶建立無法保證廣告傳遞。
 
 如果選取的廣告商不合格，則[!UICONTROL Accounts]和[!UICONTROL Campaigns]標籤會指出原因。 您仍然可以使用廣告商選擇器切換到不同的廣告商。
 
@@ -49,7 +51,11 @@ ht-degree: 0%
 
 **[!UICONTROL Active campaigns]：**&#x200B;帳戶中目前作用中的行銷活動數目。
 
-**[!UICONTROL Cost]：**&#x200B;帳戶的總支出。
+**[!UICONTROL Media Cost]：**&#x200B;帳戶的媒體支出。
+
+**[!UICONTROL Total Cost]：**&#x200B;帳戶的媒體支出，加上[!DNL Adobe]技術費用與預估稅金。
+
+**[!UICONTROL Conversions]：**&#x200B;針對帳戶報告的轉換次數。
 
 ### 可用動作
 
@@ -85,7 +91,7 @@ ht-degree: 0%
 
 **[!UICONTROL Status]：** *作用中*、*即將到來*&#x200B;或&#x200B;*已完成*。
 
-**[!UICONTROL Spent]：**&#x200B;限制期間內目前所花費的金額。
+**[!UICONTROL Media Cost]：**&#x200B;限制期間內目前所花費的金額。
 
 >[!NOTE]
 >
@@ -105,7 +111,7 @@ ht-degree: 0%
 
 1. 指定[帳戶設定](#account-settings)。
 
-1. 選取&#x200B;**[!UICONTROL I agree to the Terms and Conditions]**&#x200B;核取方塊。
+1. Select **[!UICONTROL I agree to these terms and conditions.]**&#x200B;核取方塊。
 
 1. 按一下&#x200B;**[!UICONTROL Create account]**。
 
@@ -113,19 +119,19 @@ ht-degree: 0%
 
 ### 編輯[!DNL ChatGPT Ads]對話式廣告帳戶 {#account-edit}
 
-建立帳戶後，您可以編輯帳戶的合法企業名稱和網站。
+您可以在建立帳戶之後，編輯帳戶的帳戶名稱、合法企業名稱、品牌名稱、網站和Favicon。
 
 1. 在主功能表中，按一下&#x200B;**[!UICONTROL Conversational Ads Beta]**。
 
 1. 在&#x200B;**[!UICONTROL Accounts]**&#x200B;檢視中，將游標停留在帳戶列上，然後按一下&#x200B;**[!UICONTROL ...]>[!UICONTROL Edit account]**。
 
-1. 編輯&#x200B;**[!UICONTROL Legal Business Name]**&#x200B;和/或&#x200B;**[!UICONTROL Advertiser Website]**。 如需有關欄位的詳細資訊，請參閱&quot;[帳戶設定](#account-settings)&quot;。
+1. 編輯[帳戶設定](#account-settings)。
 
 1. 按一下&#x200B;**[!UICONTROL Save changes]**。
 
 >[!IMPORTANT]
 >
->儲存變更會重新啟動[!DNL OpenAI]的帳戶檢閱。 在帳戶重新核准之前，該帳戶將不再提供廣告。
+>變更合法的企業名稱、品牌名稱、網站或Favicon會重新啟動[!DNL OpenAI]的帳戶檢閱。 在帳戶重新核准之前，該帳戶將不再提供廣告。
 
 ### 重新整理帳戶清單 {#account-refresh}
 
@@ -141,7 +147,15 @@ ht-degree: 0%
 
 ### [!DNL ChatGPT Ads]對話式廣告帳戶設定 {#account-settings}
 
-**[!UICONTROL Legal Business Name]：**&#x200B;組織的註冊企業名稱。
+**[!UICONTROL Account name]：**&#x200B;當您管理廣告帳戶時，用來識別廣告帳戶的名稱。
+
+**[!UICONTROL Use this as your brand and legal business name]：**&#x200B;使用帳戶名稱做為品牌名稱與合法企業名稱。 依預設，會選取此選項。 清除核取方塊以輸入個別的名稱。
+
+**[!UICONTROL Legal business name]：** （當您使用不同的名稱時）組織的註冊企業名稱，如正式檔案所示。 [!DNL OpenAI]使用此名稱進行驗證和計費。
+
+**[!UICONTROL Brand name]：** （當您使用不同的名稱時）在[!DNL ChatGPT]中看到您廣告的訪客所看到的名稱。
+
+帳戶、合法企業和品牌名稱必須各包含2至1000個字元，且不能包含`<`或`>`。
 
 **[!UICONTROL Advertiser Website]：**&#x200B;廣告商網站的URL，以`http://`或`https://`開頭。
 
@@ -151,11 +165,15 @@ ht-degree: 0%
 
 **[!UICONTROL Timezone]：** （唯讀）您的Adobe帳戶團隊為[!DNL ChatGPT Ads]帳戶設定的時區。 這可能與DSP帳戶使用的時區不同，後者會顯示在DSP的其他位置。 **注意：**&#x200B;無論此值為何，所有使用帳單都將代表用於DSP帳戶的&#x200B;*計費時區*。
 
-**[!UICONTROL Favicon]：**&#x200B;要做為帳戶網站favicon的影像檔。<!-- How is this used within this context? --> 瀏覽器會在不同的位置顯示網站圖示，例如位址列、標籤或書籤。 檔案必須是JPG、PNG或WEBP格式，且至少為256x256畫素。
+**[!UICONTROL Favicon]：**&#x200B;廣告中顯示的影像與品牌名稱。 檔案必須是JPG、PNG或WEBP格式，且至少為256x256畫素。
 
-若要上傳圖示，請按一下&#x200B;**[!UICONTROL Upload favicon]**，然後在您的裝置或網路上尋找並選取檔案。
+若要上傳圖示，請按一下&#x200B;**[!UICONTROL Upload favicon]** （新帳戶）或&#x200B;**[!UICONTROL Replace favicon]** （現有帳戶），然後在您的裝置或網路上尋找並選取檔案。
 
-**[!UICONTROL I agree to the Terms and Conditions]：**&#x200B;表示您同意所有法律條款的核取方塊。 Select此核取方塊可建立帳戶或更新帳戶設定。
+**[!UICONTROL Enable Tracking]：**&#x200B;是否預設為新行銷活動啟用追蹤。 此設定預設為關閉。 新的行銷活動會以此設定開始。
+
+以畫素為基礎的轉換測量需要個別的[追蹤畫素](conversion-pixel-create.md)和[轉換事件](conversion-event-create.md)。
+
+**[!UICONTROL I agree to these terms and conditions.]：** （僅限新帳戶）表示您同意法律條款的核取方塊。 Select核取方塊以建立帳戶。
 
 >[!MORELIKETHIS]
 >

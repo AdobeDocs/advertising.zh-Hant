@@ -16,9 +16,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: fe08aecf6e525edee125f7022160b14451492b25
 workflow-type: tm+mt
-source-wordcount: '932'
+source-wordcount: '950'
 ht-degree: 0%
 ---
 # （新UI）管理廣告商的轉換量度
@@ -59,7 +59,9 @@ ht-degree: 0%
 
 ## 檢視為廣告商追蹤的轉換量度
 
-* 在主功能表中，按一下&#x200B;**[!UICONTROL Goals]>[!UICONTROL Conversions]**。
+1. 在主功能表中，按一下&#x200B;**[!UICONTROL Goals]>[!UICONTROL Conversions]**。
+
+1. 按一下「**[!UICONTROL Other Networks]**」標籤。
 
 會列出為廣告商收集的所有轉換量度，以及指派給他們的任何不同顯示名稱。 每個量度列都包含量度的來源。
 
@@ -74,6 +76,8 @@ ht-degree: 0%
 >對於來自 [!DNL Google Analytics]&#x200B;[&#128279;](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-about.md)的量度，如果您更新或重新驗證整合，則會覆寫對顯示名稱所做的任何手動變更。 同樣地，除非您[更新](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-edit.md)或[重新驗證](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-reauthenticate.md)整合，否則會忽略[!DNL Google Analytics]內的任何名稱變更。
 
 1. 在主功能表中，按一下&#x200B;**[!UICONTROL Goals]>[!UICONTROL Conversions]**。
+
+1. 按一下「**[!UICONTROL Other Networks]**」標籤。
 
 1. 從工具列[&#128279;](/help/search-social-commerce/common-tasks/data-views/ad-hoc-settings/column-filter-apply-from-toolbar.md)或[欄標題](/help/search-social-commerce/common-tasks/data-views/ad-hoc-settings/column-filter-apply-from-column-heading.md)篩選清單。
 
@@ -91,6 +95,8 @@ ht-degree: 0%
 
 1. 在主功能表中，按一下&#x200B;**[!UICONTROL Goals]>[!UICONTROL Conversions]**。
 
+1. 按一下「**[!UICONTROL Other Networks]**」標籤。
+
    已針對廣告商收集的所有轉換量度，以及已針對顯示指定的任何不同名稱都會列示。
 
 1. （選擇性）從工具列[&#128279;](/help/search-social-commerce/common-tasks/data-views/ad-hoc-settings/column-filter-apply-from-toolbar.md)或[欄標題](/help/search-social-commerce/common-tasks/data-views/ad-hoc-settings/column-filter-apply-from-column-heading.md)篩選清單。
@@ -101,9 +107,9 @@ ht-degree: 0%
 
    * 若要顯示或隱藏多個量度，請執行下列動作：
 
-     1. 選取每個轉換量度旁的核取方塊。
+     1. Select每個轉換量度旁的核取方塊。
 
-        如需選取多個列的秘訣，請參閱[選取多個列](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)。
+        如需選取多列的秘訣，請參閱&quot;[Select多列](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)&quot;。
 
      1. 在大量動作工具列中，按一下![可見度](/help/search-social-commerce/assets/visible.png "可見度")以顯示度量，或按一下![可見度關閉](/help/search-social-commerce/assets/visibility-off.png "可見度關閉")隱藏度量。
 
@@ -116,6 +122,8 @@ ht-degree: 0%
 ### 產生含有已篩選資料列的報表
 
 1. 在主功能表中，按一下&#x200B;**[!UICONTROL Goals]>[!UICONTROL Conversions]**。
+
+1. 按一下「**[!UICONTROL Other Networks]**」標籤。
 
 1. 指定要下載其資料的轉換：
 
@@ -139,6 +147,8 @@ ht-degree: 0%
 
 1. 在主功能表中，按一下&#x200B;**[!UICONTROL Goals]>[!UICONTROL Conversions]**。
 
+1. 按一下「**[!UICONTROL Other Networks]**」標籤。
+
 1. 在資料表上方的工具列中，按一下![下載報表](/help/search-social-commerce/assets/download.png "下載報表") **[!UICONTROL Reports]**。
 
 1. 在[!UICONTROL Grid Reports]對話方塊的[!UICONTROL Recently Generated]清單中，按一下檔案名稱旁的![下載](/help/search-social-commerce/assets/download.png "下載")。
@@ -148,6 +158,8 @@ ht-degree: 0%
 ### 刪除已完成的報告
 
 1. 在主功能表中，按一下&#x200B;**[!UICONTROL Goals]>[!UICONTROL Conversions]**。
+
+1. 按一下「**[!UICONTROL Other Networks]**」標籤。
 
 1. 在資料表上方的工具列中，按一下![下載](/help/search-social-commerce/assets/download.png "下載") **[!UICONTROL Reports]**。
 

@@ -1,6 +1,6 @@
 ---
 title: 管理對象
-description: 瞭解對象庫，以及如何管理Google Ads和Microsoft Advertising支援的對象。
+description: 瞭解對象庫以及如何管理[!DNL Google Ads]、[!DNL Microsoft Advertising]和[!DNL ChatGPT Ads]的支援對象。
 feature: Search Campaign Management
 product_v2:
   - id: a829a185-511f-4bf8-8dcf-9e684f8011cf
@@ -19,26 +19,44 @@ role_v2:
 topic_v2:
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 260819c710e974348b01d83e22f8031bf0f5f27a
 workflow-type: tm+mt
-source-wordcount: '630'
+source-wordcount: '928'
 ht-degree: 0%
 ---
 # 管理對象
 
-僅&#x200B;*[!DNL Google Ads]和[!DNL Microsoft Advertising]帳戶*
+僅&#x200B;*[!DNL Google Ads]、[!DNL Microsoft Advertising]和[!DNL ChatGPT Ads]帳戶*
 
 對象是使用者群組，您可以將其用作[目標](audience-targets-manage.md)或相同廣告網路上受支援行銷活動和廣告群組的[排除專案](audience-exclusions.md)。 廣告網路會決定要鎖定目標對象的大小。
 
+針對[!DNL ChatGPT Ads]，選取要在[行銷活動設定](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md)中包含或排除的對象，而非[!UICONTROL Targets]與[!UICONTROL Exclusions]檢視。
+
 ## 關於[!UICONTROL Library]檢視 {#audience-view-about}
 
-[!UICONTROL Targeting] > [!UICONTROL Audiences] > [!UICONTROL Library]檢視會列出所選廣告商的對象。 若要檢視[!DNL Google Ads]和[!DNL Microsoft Advertising]對象，請從&#x200B;**[!UICONTROL Network]**&#x200B;功能表選取&#x200B;**[!UICONTROL All Other Network]**。
+[!UICONTROL Targeting] > [!UICONTROL Audiences] > [!UICONTROL Library]檢視會列出所選廣告商的對象。
 
-資料庫包含[!DNL Google Ads]個以客戶資料為基礎、市場內和類似的對象，以及[!DNL Microsoft Advertising]個再行銷、動態再行銷、自訂、客戶比對、市場內和類似的對象。
+### 依網路區分的對象
 
-檢視資料需要[!UICONTROL View Audiences]許可權。 選取列和刪除支援的對象需要[!UICONTROL Edit Audience Library]許可權。
+使用&#x200B;**[!UICONTROL Network]**&#x200B;功能表選擇要檢視的對象：
+
+* **[!UICONTROL All Other Network]：** [!DNL Google Ads]和[!DNL Microsoft Advertising]個對象，包括：
+
+  * **[!DNL Google Ads]：**&#x200B;以客戶資料為基礎、市場內和類似的對象。
+
+  * **[!DNL Microsoft Advertising]：**&#x200B;再行銷、動態再行銷、自訂、客戶比對、市場內和類似的對象。
+
+* **[!UICONTROL ChatGPT Ads]：**&#x200B;屬於個別[!DNL ChatGPT Ads]帳戶的客戶清單對象。
+
+### 必要許可權
+
+* **[!UICONTROL View Audiences]：**&#x200B;檢視對象資料。
+
+* **[!UICONTROL Edit Audience Library]：**&#x200B;建立對象、選取列，以及刪除支援的對象。
 
 ### 可用動作
+
+* [從客戶清單建立 [!DNL ChatGPT Ads] 自訂對象](#audience-chatgpt-create)
 
 <!--
 Restricted to internal beta users:
@@ -74,7 +92,7 @@ Restricted to internal beta users:
 
 * **Adobe Campaign電子郵件清單：**&#x200B;您的Adobe客戶團隊可以協助您設定工作流程，以從[!DNL Campaign]的電子郵件清單建立和更新[!DNL Google Ads]個客戶相符對象。 工作流程是在[!DNL Campaign]中設定，而不是在對象庫中設定。 請參閱&quot;[從Adobe Campaign電子郵件清單](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/google-audience-from-campaign-email-list.md)建立客戶比對對象。&quot;
 
-* **客戶資料清單：**&#x200B;具有合格[!DNL Google Ads]或[!DNL Microsoft Advertising]帳戶的廣告商，可依據包含其客戶關係管理(CRM)系統之主要識別碼的CSV檔案，使用符合客戶條件的對象。
+* **客戶資料清單：**&#x200B;具有合格[!DNL Google Ads]或[!DNL Microsoft Advertising]帳戶的廣告商，可依據包含其客戶關係管理(CRM)系統之主要識別碼的CSV檔案，使用符合客戶條件的對象。 [!DNL ChatGPT Ads]帳戶支援[從CSV或TXT客戶清單建立的自訂對象](#audience-chatgpt-create)。
 
 * **動態再行銷清單：**&#x200B;擁有[!DNL Microsoft Advertising]帳戶的廣告商可以根據最近與其產品互動的使用者來使用對象，例如產品檢視者或過去的購買者。 這些對象需要在相關網頁上使用廣告網路的JavaScript轉換和對象追蹤標籤。
 
@@ -86,7 +104,53 @@ Restricted to internal beta users:
 
 >[!NOTE]
 >
->搜尋、Social和Commerce不會儲存您上傳的客戶資料，或用來建立或編輯對象的[!DNL Adobe]區段中的客戶資料。
+>對於[!DNL Google Ads]和[!DNL Microsoft Advertising]對象，搜尋、社交和Commerce不會儲存您上傳的客戶資料，或用來建立或編輯對象之[!DNL Adobe]區段的客戶資料。
+
+## 從客戶清單建立[!DNL ChatGPT Ads]自訂對象 {#audience-chatgpt-create}
+
+[!DNL ChatGPT]中的&#x200B;*廣告是[!DNL OpenAI]*&#x200B;的試行功能
+
+從客戶清單建立自訂對象，以定位或排除[!DNL ChatGPT Ads]行銷活動中的人員。 建立對象需要[!UICONTROL Edit Audience Library]許可權。
+
+建立[!DNL ChatGPT Ads]對象後，您就無法再編輯該對象。 若要使用其他客戶清單，請建立新對象並更新[行銷活動設定](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md)。
+
+### 準備對象檔案
+
+使用大小上限500 MB的CSV或TXT檔案。 支援的識別碼包括原始或SHA-256雜湊電子郵件地址和電話號碼，以及原始Android廣告ID (GAID)。
+
+* **CSV：**&#x200B;包含可識別每欄資料的標題。 支援的標頭是`email`、`phone_number`、`phone`、`email_sha256`、`phone_number_sha256`和`gaid`。
+
+* **TXT：**&#x200B;每行包含一個識別碼，沒有標頭列。 上傳檔案時，您將選取識別碼型別。
+
+### 上傳清單並建立對象
+
+1. 在主功能表中，按一下「**[!UICONTROL Targeting]>[!UICONTROL Audiences]**」，然後按一下「**[!UICONTROL Library]**」標籤。
+
+1. **[!UICONTROL Network]**&#x200B;功能表中的Select **[!UICONTROL ChatGPT Ads]**。
+
+1. 按一下&#x200B;**[!UICONTROL Create Audience]**。
+
+1. 在&#x200B;**[!UICONTROL Basic Settings]**&#x200B;中，選取[!DNL ChatGPT Ads]和帳戶。
+
+1. 在&#x200B;**[!UICONTROL Audience Details]**&#x200B;中，輸入&#x200B;**[!UICONTROL Audience Name]**&#x200B;和選擇性的&#x200B;**[!UICONTROL Description]**。
+
+1. 閱讀連結的[!DNL Adobe]和[!DNL ChatGPT]隱私權原則，然後選取核取方塊以表示您同意其條款。
+
+1. 針對&#x200B;**[!UICONTROL Audience file]**，從您的裝置或網路選取檔案。
+
+1. （僅限TXT檔案）Select **[!UICONTROL Identifier type]**： *[!UICONTROL Email]*、*[!UICONTROL Phone]*、*[!UICONTROL Android advertising ID (GAID)]*、*[!UICONTROL Hashed Email (SHA-256)]*&#x200B;或&#x200B;*[!UICONTROL Hashed Phone (SHA-256)]*。
+
+1. 按一下&#x200B;**[!UICONTROL Upload File]**&#x200B;並等待上傳完成。
+
+1. 按一下&#x200B;**[!UICONTROL Review and Save]**。
+
+1. 檢閱設定。 若要變更設定，請按一下適用區段中的&#x200B;**[!UICONTROL Edit]**。
+
+1. 按一下&#x200B;**[!UICONTROL Create]**。
+
+處理可能需要一些時間。 在[!UICONTROL Library]檢視中，按一下&#x200B;**[!UICONTROL Refresh]**&#x200B;以更新對象資料。
+
+處理之後，請在[行銷活動設定](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md)的&#x200B;**[!UICONTROL Include audience]**&#x200B;或&#x200B;**[!UICONTROL Exclude audience]**&#x200B;中選取對象。 對象必須屬於與行銷活動相同的帳戶，並符合納入或排除的資格要求。
 
 <!--
 Restricted to internal beta users: audience creation and library editing.
@@ -270,9 +334,9 @@ You can change a [!DNL Microsoft Advertising] dynamic remarketing audience's nam
 
 1. 在主功能表中，按一下「**[!UICONTROL Targeting]>[!UICONTROL Audiences]**」，然後按一下「**[!UICONTROL Library]**」標籤。
 
-1. 從&#x200B;**[!UICONTROL Network]**&#x200B;功能表選取&#x200B;**[!UICONTROL All Other Network]**。
+1. **[!UICONTROL Network]**&#x200B;功能表中的Select **[!UICONTROL All Other Network]**。
 
-1. 選取一個動態再行銷對象旁的核取方塊。
+1. Select一個動態再行銷對象旁的核取方塊。
 
 1. 在大量動作工具列中按一下&#x200B;**[!UICONTROL Delete]**。
 
@@ -282,11 +346,11 @@ You can change a [!DNL Microsoft Advertising] dynamic remarketing audience's nam
 
 根據已套用的篩選條件和在檢視中可見的欄，複製所選列中的可見資訊。 資訊會儲存為定位點分隔值(TSV)。
 
-1. 選取要複製其資料的每一列旁的核取方塊。
+1. Select勾選您要複製其資料的每一列旁的核取方塊。
 
 1. 在大量動作工具列中按一下&#x200B;**[!UICONTROL Copy]**。
 
 >[!MORELIKETHIS]
 >
->* [管理行銷活動和廣告群組的對象目標](audience-targets-manage.md)
->* [管理行銷活動和廣告群組的對象排除](audience-exclusions.md)
+>* [管理 [!DNL Google Ads] 和 [!DNL Microsoft Advertising]](audience-targets-manage.md)的對象目標
+>* [管理 [!DNL Google Ads] 和 [!DNL Microsoft Advertising]](audience-exclusions.md)的對象排除

@@ -13,14 +13,18 @@ feature_v2:
 subfeature_v2:
   - id: d068b149-b9d1-421c-9033-a51495366ddc
     internal-label: Conversions
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: fe08aecf6e525edee125f7022160b14451492b25
 workflow-type: tm+mt
-source-wordcount: '114'
+source-wordcount: '149'
 ht-degree: 0%
 ---
 # （新UI）管理轉換量度的可用功能
 
-您可以從[!UICONTROL Goals] > [!UICONTROL Conversions]檢視執行下列動作：
+[!UICONTROL Goals] > [!UICONTROL Conversions]檢視有[!UICONTROL Other Networks]和[!UICONTROL ChatGPT Ads]的個別索引標籤。
+
+## [!UICONTROL Other Networks]索引標籤
+
+您可以從此標籤執行下列作業：
 
 * [產生Adobe Advertising轉換追蹤標籤](/help/search-social-commerce/goals/conversions/conversion-tag-generate.md)
 
@@ -37,3 +41,11 @@ ht-degree: 0%
 * [針對要針對個別[!DNL Google Ads]帳戶追蹤的潛在客戶](/help/search-social-commerce/goals/conversions/conversion-action-google-create.md)，建立 [!DNL Google Ads] 增強型轉換的轉換動作。
 
 * [上傳第一方離線轉換資料](/help/search-social-commerce/goals/conversions/conversions-upload-offline-enhanced-conversions.md)，以對應至潛在客戶的現有[!DNL Google Ads]增強型轉換和[[!DNL Microsoft Advertising] 增強型轉換](https://help.ads.microsoft.com/#apex/ads/en/60178)。
+
+## [!UICONTROL ChatGPT Ads]索引標籤
+
+從此索引標籤，您可以對選取的[!DNL ChatGPT Ads]帳戶執行下列動作：
+
+* [建立畫素並複製其代碼](conversion-pixel-chatgpt-create.md)。
+
+* [建立轉換事件](conversion-event-chatgpt-create.md)以與行銷活動建立關聯。

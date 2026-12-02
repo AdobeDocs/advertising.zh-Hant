@@ -27,9 +27,9 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 6b3a61f1e54bfe2d0c4cf7e7c860d6cda124fc83
+source-git-commit: 3a322439e81d65ad739d5de655335b443e42dc0e
 workflow-type: tm+mt
-source-wordcount: '5825'
+source-wordcount: '5925'
 ht-degree: 1%
 ---
 # 搜尋、社交和Commerce的新增功能
@@ -38,6 +38,7 @@ ht-degree: 1%
 
 | 日期 | 功能 | 說明 | 以取得詳細資訊 |
 | ---- | ------- | ----------- | -------------------- |
+| 2026年11月25日 | [!UICONTROL Accounts], [!UICONTROL Conversions], [!UICONTROL Campaigns] | [!DNL ChatGPT Ads]支援現在包括：<ul><li>登入頁面尾碼型追蹤，並使用在帳戶設定中選取的報告套裝將行銷活動資料傳送至[!DNL Adobe Analytics]。</li><li>正在從[!UICONTROL Goals] > [!UICONTROL Conversions] > [!UICONTROL ChatGPT Ads]建立畫素和轉換事件。</li><li>將量度新增至行銷活動檢視，以檢視轉換、點進轉換和點進轉換。</li><li>行銷活動層級裝置平台目標定位、位置包含和排除，以及現有自訂對象的包含或排除。</li></ul>這些更新取代了10月5日發行版本中對應的追蹤、轉換報表、[!DNL Analytics]和對象鎖定目標限制。 | 請參閱[追蹤和 [!DNL Analytics] 設定](/help/search-social-commerce/manage/accounts/api-accounts/api-account-manage.md#account-details)、[畫素建立](/help/search-social-commerce/goals/conversions/conversion-pixel-chatgpt-create.md)、[轉換事件建立](/help/search-social-commerce/goals/conversions/conversion-event-chatgpt-create.md)、[欄自訂](/help/search-social-commerce/common-tasks/data-views/ad-hoc-settings/column-set-edit-sort-icon.md)以及[行銷活動設定](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md)。 |
 | 2026年11月20日 | 檔案 | 已重新整理本指南。 主要章節說明新使用者介面中可用的功能和工作。 「舊版使用者介面」一章包含舊版使用者介面中工作的指示。 | — |
 | 2026年11月16日 | 新增UI | 舊版UI的大部分功能現在都可在新UI中使用。 | 請參閱&quot;[使用者介面的組織方式](/help/search-social-commerce/getting-started/user-interface.md)&quot;。 |
 | | [!UICONTROL Campaigns], [!UICONTROL Ad Groups], [!UICONTROL Reports] | ([!DNL ChatGPT Ads])支援現在包括：<ul><li>[!UICONTROL Target CPC]針對點按行銷活動投標，以及[!UICONTROL Target CPA]針對轉換行銷活動投標，做為[!UICONTROL Autobid]的替代方案。 現有手動最高競標為唯讀。</li><li>新轉換行銷活動的[!UICONTROL Billing event]設定，允許根據點按或曝光數計費。</li><li>帳戶、行銷活動、廣告群組和廣告變數報告中的[!UICONTROL Adobe Tech Fees]、[!UICONTROL Billable Spend]和[!UICONTROL Estimated Tax]欄。</li></ul> | 檢視[行銷活動設定](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md)、[廣告群組設定](/help/search-social-commerce/manage/ad-groups/ad-group-settings-chatgpt.md)和[報告欄說明](/help/search-social-commerce/reports/management/basic-advanced/basic-advanced-report-columns.md)。 |
@@ -51,7 +52,7 @@ ht-degree: 1%
 | | [!UICONTROL Campaigns] | （新UI）您現在可以檢視任何行銷活動的預算歷史記錄。 | 請參閱&quot;[檢視行銷活動預算歷史記錄](/help/search-social-commerce/manage/campaigns/campaign-manage.md#campaign-budget-history)&quot;。 |
 | | [!UICONTROL Reports] | （新UI）您現在可以將報表傳送至任何電子郵件地址，而不僅僅是已註冊的搜尋、社交和Commerce使用者。 使用報告[!UICONTROL Scheduling]索引標籤上的&#x200B;**[!UICONTROL Email Recipients]**&#x200B;欄位。 | — |
 | | [!UICONTROL Custom alerts] | （新UI）您現在可以為帳戶、廣告、關鍵字和產品群組建立自訂警報範本。 | 請參閱&quot;[管理自訂警報](/help/search-social-commerce/common-tasks/alerts-manage.md)&quot;。 |
-| | 多個檢視 | （新UI）在許多檢視中，您現在可以將一或多列的內容複製到剪貼簿。 選取每個適用列旁的核取方塊，然後按一下大量動作工具列中的&#x200B;**[!DNL Copy]**。 | — |
+| | 多個檢視 | （新UI）在許多檢視中，您現在可以將一或多列的內容複製到剪貼簿。 Select每個適用列旁的核取方塊，然後按一下大量動作工具列中的&#x200B;**[!DNL Copy]**。 | — |
 | 2026年9月9日 | [!UICONTROL Portfolios] | （新UI） Portfolio詳細資料現在包含個別關鍵字的競標單元詳細資訊。 | 請參閱[檢視投資組合效能詳細資料](/help/search-social-commerce/manage/portfolios/portfolio-details.md)。 |
 | | [!UICONTROL Accounts], [!UICONTROL Campaigns] | （新UI）您可以使用廣告網路的API，同步促銷活動及所有促銷活動。 | 請參閱同步處理[帳戶](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/sync-network.md)與[行銷活動](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/campaign-manage.md)的說明。 |
 | 2026年8月26日 | [!UICONTROL Reports] | [!UICONTROL Google AI Max Search Term Combination Report]現在包含第二個工作表，其中包含每個搜尋字詞和相符型別的轉換動作，以追蹤[!DNL Google Ads]的轉換資料。 在啟用[!DNL AI Max]的行銷活動中會顯示廣告資料。 | 請參閱&quot;[該[!UICONTROL Google AI Max Search Term Combination Report]](/help/search-social-commerce/legacy-ui/reports/management/specialty/google-ai-max-search-term-combination-report.md)&quot;。 |
@@ -106,7 +107,7 @@ ht-degree: 1%
 | 2023年10月7日 | [!UICONTROL Campaigns], [!UICONTROL Optimization], [!UICONTROL Reports] | [!DNL Microsoft Advertising]帳戶的兩個新專業報告顯示依廣告發佈（搜尋或對象）和/或網路（例如[!DNL Microsoft]網站和選取流量或對象）的促銷活動層級績效：<ul><li>[!UICONTROL MSA Network Performance Report]：包含基本流量量度（成本、點按數、曝光數）、轉換和收入。</li><li>[!UICONTROL MSA Network Impression Share Report]：包含曝光比重量度和基本流量量度（成本、點按數、曝光數）。</li></ul> | — |
 | 2023年9月14日 | [!UICONTROL Campaigns] | （[!DNL Google Ads]個最高成效行銷活動）在行銷活動的資產群組中，您現在可以從[!UICONTROL Asset Library]中的現有文字資產中選取。 您仍然可以上傳新的文字資產。 | 請參閱&quot;[[!DNL Google Ads] 行銷活動設定](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/campaign-settings-google.md)&quot;。 |
 | 2023年9月5日 | 行銷活動 | （[!DNL Google Ads]個行銷活動）對於所有可用的行銷活動型別，您現在可以在行銷活動設定中選擇現有的轉換目標或建立新的轉換目標。</li> | 請參閱&quot;[[!DNL Google Ads] 行銷活動設定](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/campaign-settings-google.md)&quot;。 |
-| | 行銷活動 | （[!DNL Google Ads]個最高成效行銷活動）新功能可讓您：<ul><li>如上所述，選擇現有的轉換目標或為行銷活動建立新的轉換目標。</li><li>從您[!UICONTROL Asset Library]中的現有資產中選取效能最高行銷活動設定內的影像、標誌和視訊。 您仍然可以上傳新資產。</li><li>（選用）選取[!DNL Google Ads]個對象，為您的效能最高資產群組提供對象訊號。 [!DNL Google Ads]機器學習模型會使用受眾來尋找類似的網頁瀏覽者來鎖定目標，也可能會向未指定為訊號的受眾顯示廣告，以協助您達成效能目標。 **注意：**&#x200B;對象訊號與[行銷活動層級和廣告群組層級的對象目標](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/audience-targets-manage.md)不同。</li></ul> | 請參閱&quot;[[!DNL Google Ads] 行銷活動設定](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/campaign-settings-google.md)&quot;。 |
+| | 行銷活動 | （[!DNL Google Ads]個最高成效行銷活動）新功能可讓您：<ul><li>如上所述，選擇現有的轉換目標或為行銷活動建立新的轉換目標。</li><li>從您[!UICONTROL Asset Library]中的現有資產中，使用最高成效行銷活動設定內的影像、標誌和視訊，以進行Select。 您仍然可以上傳新資產。</li><li>（選用）選取[!DNL Google Ads]個對象，為您的效能最高資產群組提供對象訊號。 [!DNL Google Ads]機器學習模型會使用受眾來尋找類似的網頁瀏覽者來鎖定目標，也可能會向未指定為訊號的受眾顯示廣告，以協助您達成效能目標。 **注意：**&#x200B;對象訊號與[行銷活動層級和廣告群組層級的對象目標](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/audience-targets-manage.md)不同。</li></ul> | 請參閱&quot;[[!DNL Google Ads] 行銷活動設定](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/campaign-settings-google.md)&quot;。 |
 | 2023年8月15日 | 轉換量度 | [!UICONTROL Admin] > [!DNL Transaction Properties]現在包含&quot;[!UICONTROL Source]&quot;欄，其表示每個量度的來源，例如[!UICONTROL Adobe Advertising]、[!UICONTROL Adobe Analytics]、[!UICONTROL Google Ads]或[!UICONTROL Custom Feed]。 | 請參閱&quot;[檢視為廣告商](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/conversion-metric-view-tracked.md)追蹤的轉換量度。&quot; |
 | 2023年8月9日 | 轉換量度 | [!UICONTROL Admin] > [!DNL Transaction Properties]已重新命名為[!UICONTROL Conversions]。 | 請參閱[關於管理廣告商的轉換量度](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/conversion-metric-about.md)。 |
 | | [!DNL Google]個轉換追蹤標籤 | 可從[!UICONTROL Admin] > [!UICONTROL Conversions]取得建立[!DNL Google]轉換追蹤標籤的更新畫面。 未來將會移除[!UICONTROL Tools] > [!UICONTROL Google Ads Conversion Tags]的舊版畫面。 | 請參閱&quot;[建立 [!DNL Google Ads]](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/conversion-tag-google.md)的轉換標籤。&quot; |

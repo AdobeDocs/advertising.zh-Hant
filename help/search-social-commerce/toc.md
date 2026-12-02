@@ -13,9 +13,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 76a8d8b448441e4d7380ebc4f007aa8b5a2ab5f5
+source-git-commit: 260819c710e974348b01d83e22f8031bf0f5f27a
 workflow-type: tm+mt
-source-wordcount: '2452'
+source-wordcount: '2449'
 ht-degree: 2%
 ---
 # Advertising Search, Social, &amp; Commerce 指南 {#search-social-commerce}
@@ -64,7 +64,7 @@ ht-degree: 2%
     + [刪除自訂量度](/help/search-social-commerce/common-tasks/custom-metrics/custom-metric-delete.md)
     + [自訂量度設定](/help/search-social-commerce/common-tasks/custom-metrics/custom-metric-settings.md)
   + 一般導覽、編輯和選取工作 {#navigation-editing-selection}
-    + [選取多列](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)
+    + [Select多列](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)
     + [使用行事曆指定日期](/help/search-social-commerce/common-tasks/navigation-editing-selection/calendar.md)
     + [顯示和隱藏趨勢圖](/help/search-social-commerce/common-tasks/navigation-editing-selection/trend-chard-show-hide.md)
     + [重新整理管理檢視中的資料](/help/search-social-commerce/common-tasks/navigation-editing-selection/refresh.md)
@@ -256,6 +256,8 @@ ht-degree: 2%
     + [管理轉換量度的可用功能](/help/search-social-commerce/goals/conversions/conversions-about.md)
     + [產生和實作Adobe Advertising轉換追蹤標籤](/help/search-social-commerce/goals/conversions/conversion-tag-generate.md)
     + [管理廣告商的轉換量度](/help/search-social-commerce/goals/conversions/conversion-metrics-manage.md)
+    + [建立 [!DNL ChatGPT Ads] 畫素](/help/search-social-commerce/goals/conversions/conversion-pixel-chatgpt-create.md)
+    + [建立 [!DNL ChatGPT Ads] 轉換事件](/help/search-social-commerce/goals/conversions/conversion-event-chatgpt-create.md)
     + 增強型轉換 {#enhanced-conversions}
       + [為潛在客戶的 [!DNL Google Ads] 增強型轉換建立轉換動作](/help/search-social-commerce/goals/conversions/conversion-action-google-create.md)
       + [上傳離線轉換資料以增強轉換](/help/search-social-commerce/goals/conversions/conversions-upload-offline-enhanced-conversions.md)
@@ -264,8 +266,8 @@ ht-degree: 2%
 + 目標定位 {#targeting}
   + 對象 {#audiences-new-ui}
     + [管理對象](/help/search-social-commerce/targeting/audiences/audience-manage.md)
-    + [管理行銷活動和廣告群組的對象目標](/help/search-social-commerce/targeting/audiences/audience-targets-manage.md)
-    + [管理行銷活動和廣告群組的對象排除](/help/search-social-commerce/targeting/audiences/audience-exclusions.md)
+    + [管理 [!DNL Google Ads] 和 [!DNL Microsoft Advertising]的對象目標](/help/search-social-commerce/targeting/audiences/audience-targets-manage.md)
+    + [管理 [!DNL Google Ads] 和 [!DNL Microsoft Advertising]的對象排除](/help/search-social-commerce/targeting/audiences/audience-exclusions.md)
   + [管理 [!DNL Google Ads] 動態搜尋目標](/help/search-social-commerce/targeting/dynamic-search-target-manage.md)
   + [管理版位](/help/search-social-commerce/targeting/placement-manage.md)
 + 資料庫 {#library}

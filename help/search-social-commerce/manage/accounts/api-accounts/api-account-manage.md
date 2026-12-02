@@ -9,9 +9,9 @@ product_v2:
 feature_v2:
   - id: 76ac9ff6-5d89-5acb-bc0b-875761bb3320
     internal-label: Search Campaign Management
-source-git-commit: 002341eac7bccd7dd5213f399d5f12ecb91229ef
+source-git-commit: fe08aecf6e525edee125f7022160b14451492b25
 workflow-type: tm+mt
-source-wordcount: '3256'
+source-wordcount: '3377'
 ht-degree: 0%
 ---
 # （新UI）透過API連線管理廣告網路帳戶
@@ -122,9 +122,9 @@ ht-degree: 0%
 
 1. 在主功能表中，按一下&#x200B;**[!UICONTROL Manage]** \> **[!UICONTROL Accounts]**。
 
-1. 以下列任一方式選取該帳戶：
+1. 透過下列其中一種方式Select該帳戶：
 
-   * 選取帳戶名稱旁的核取方塊，然後按一下大量動作工具列中的&#x200B;**[!UICONTROL Edit]**。
+   * Select帳戶名稱旁的核取方塊，然後按一下大量動作工具列中的&#x200B;**[!UICONTROL Edit]**。
 
    * 將游標放在帳戶名稱上，按一下&#x200B;**...**，然後按一下&#x200B;**[!UICONTROL Edit]**。
 
@@ -154,7 +154,7 @@ ht-degree: 0%
 
    * （當缺少許可權時）按一下&#x200B;**[!UICONTROL Access Level]**&#x200B;欄中的警告圖示，然後按一下&#x200B;**[!UICONTROL Update Access]**。
 
-   * （從帳戶設定中）選取帳戶名稱旁的核取方塊，然後按一下大量動作工具列中的&#x200B;**[!UICONTROL Edit]**，或將游標放在帳戶名稱上，按一下&#x200B;**...**，然後按一下&#x200B;**[!UICONTROL Edit]**。 在&#x200B;**[!UICONTROL Account Details]**&#x200B;索引標籤的&#x200B;**[!UICONTROL Account Authentication]**&#x200B;中，按一下&#x200B;**[!UICONTROL Re authenticate]**。
+   * （從帳戶設定）Select帳戶名稱旁的核取方塊，然後按一下大量動作工具列中的&#x200B;**[!UICONTROL Edit]**，或將游標停留在帳戶名稱上，按一下&#x200B;**...**，然後按一下&#x200B;**[!UICONTROL Edit]**。 在&#x200B;**[!UICONTROL Account Details]**&#x200B;索引標籤的&#x200B;**[!UICONTROL Account Authentication]**&#x200B;中，按一下&#x200B;**[!UICONTROL Re authenticate]**。
 
 1. 使用廣告商的憑證在快顯視窗中完成登入，並授予要求的帳戶存取許可權。
 
@@ -172,17 +172,17 @@ ht-degree: 0%
 
    * （從[!UICONTROL Accounts]檢視）：
 
-     * （若要啟用帳戶）選取帳戶名稱旁的核取方塊，然後按一下大量動作工具列中的&#x200B;**[!UICONTROL Enable]**。
+     * （若要啟用帳戶） Select帳戶名稱旁的核取方塊，然後按一下大量動作工具列中的&#x200B;**[!UICONTROL Enable]**。
 
-     * （若要停用帳戶）選取帳戶名稱旁的核取方塊，然後按一下大量動作工具列中的&#x200B;**[!UICONTROL Disable]**。
+     * （若要停用帳戶） Select會勾選帳戶名稱旁的核取方塊，然後按一下大量動作工具列中的&#x200B;**[!UICONTROL Disable]**。
 
    * （從帳戶設定）：
 
-     1. 以下列任一方式選取該帳戶：
+     1. 透過下列其中一種方式Select該帳戶：
 
         * 將游標放在帳戶名稱上，按一下&#x200B;**...**，然後按一下&#x200B;**[!UICONTROL Edit]**。
 
-        * 選取帳戶名稱旁的核取方塊，然後按一下大量動作工具列中的&#x200B;**[!UICONTROL Edit]**。
+        * Select帳戶名稱旁的核取方塊，然後按一下大量動作工具列中的&#x200B;**[!UICONTROL Edit]**。
 
      1. 在&#x200B;**[!UICONTROL Account Details]**&#x200B;標籤上，開啟&#x200B;**[!UICONTROL Account Enabled]**&#x200B;以啟用帳戶，或關閉它以停用帳戶。
 
@@ -262,7 +262,9 @@ ht-degree: 0%
 
 （在您建立使用快顯視窗驗證的帳戶時可見）使用廣告商的憑證連線至廣告網路。 索引標籤會顯示連線狀態，並包含重新開啟登入快顯視窗的&#x200B;**[!UICONTROL Open login again]**。
 
-### [!UICONTROL Select Accounts]/[!UICONTROL Account Details]索引標籤
+### [!UICONTROL Select Accounts]/[!UICONTROL Account Details]索引標籤 {#account-details}
+
+對於[!DNL ChatGPT Ads]帳戶，索引標簽名稱為&#x200B;**[!UICONTROL Enter Account Details]**。
 
 **[!UICONTROL Account Name]：**&#x200B;要顯示在Search、Social和Commerce中的帳戶名稱。
 
@@ -271,6 +273,16 @@ ht-degree: 0%
 >如果您已整合「搜尋」、「社交」和「Commerce-Adobe Analytics」，並變更搜尋帳戶的名稱，請要求您的Adobe帳戶團隊更新對應。
 
 **[!UICONTROL Linked Ad Accounts]：** （在您建立使用快顯視窗驗證的帳戶時可見）要同步處理的廣告網路帳戶。 從連結至您網路登入的廣告帳戶中選擇。
+
+**[!UICONTROL Access Key]：** （僅限[!DNL ChatGPT Ads]個帳戶；必要）用來連線至廣告帳戶的存取金鑰。 [!DNL ChatGPT Ads]帳戶不使用快顯驗證。
+
+**[!UICONTROL Search, Social, & Commerce Tracking]> [!UICONTROL Enable Tracking]：** （僅限[!DNL ChatGPT Ads]個帳戶）是否啟用登入頁面尾碼型追蹤。 新帳戶的追蹤預設為關閉。 您也可以在[促銷活動的[!UICONTROL Campaign Tracking]標籤](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md)上設定個別促銷活動的追蹤。
+
+若要指定其他登陸頁面URL引數，請使用[行銷活動層級[!UICONTROL Landing Page Suffix]](/help/search-social-commerce/manage/campaigns/campaign-settings-chatgpt.md)或[廣告群組層級[!UICONTROL Landing Page Suffix]](/help/search-social-commerce/manage/ad-groups/ad-group-settings-chatgpt.md)。
+
+>[!NOTE]
+>
+>對於[!DNL ChatGPT Ads]，此追蹤設定與建立[畫素](/help/search-social-commerce/goals/conversions/conversion-pixel-chatgpt-create.md)和[轉換事件](/help/search-social-commerce/goals/conversions/conversion-event-chatgpt-create.md)是分開的。 若要將行銷活動資料傳送至[!DNL Adobe Analytics]，請在[[!UICONTROL Set up Adobe Analytics]索引標籤](#adobe-analytics)上選取報表套裝。
 
 **[登入詳細資料]：** （僅限[!DNL Yandex]個帳戶）要使用的帳戶認證：
 
@@ -297,6 +309,8 @@ ht-degree: 0%
 **[!UICONTROL Account Authentication]> [!UICONTROL Re authenticate]：** （在您編輯使用快顯視窗驗證的帳戶時可見）重新整理連線或更新帳戶許可權。 當重新驗證成功時，會自動儲存新的存取權杖。
 
 ## [!UICONTROL Setup Tracking]索引標籤
+
+*不適用於[!DNL ChatGPT Ads]帳戶。 改為在[[!UICONTROL Enter Account Details]索引標籤](#account-details)上設定追蹤。*
 
 <!-- This should be the name of the whole left side of options -- they're all enabled/disabled depending on whether you enable our tracking -->
 
@@ -365,11 +379,13 @@ ht-degree: 0%
 >* 最精細層級的追蹤範本會覆寫所有較高層級的值。 例如，如果帳戶設定和關鍵字設定都包含值，則會套用關鍵字值。
 >* 如果您在廣告、網站連結或關鍵字層級更新追蹤範本，則會重新提交相關廣告以供檢閱。 您可以在帳戶、行銷活動或廣告群組層級更新追蹤範本，無需重新提交廣告進行核准。
 
-## [!UICONTROL Set up Adobe Analytics]索引標籤
+## [!UICONTROL Set up Adobe Analytics]索引標籤 {#adobe-analytics}
 
 這些設定可供具有[[!DNL Adobe Analytics for Advertising] 整合](/help/integrations/analytics/overview.md)的廣告商使用。
 
 **[!UICONTROL Adobe Analytics Report Suite]：** （選用）一或多個Analytics報表套裝，Search、Social和Commerce會將其從廣告網路收集到的資料（包括帳戶的實體分類和點選資料）傳送至這些報表套裝。 此功能僅適用於支援的廣告網路。<!-- What are the repercussions of changing the suites? Timing of updated data? -->
+
+針對[!DNL ChatGPT Ads]帳戶，選取要接收行銷活動資料的報表套裝，並在[[!UICONTROL Enter Account Details]索引標籤](#account-details)上開啟&#x200B;**[!UICONTROL Enable Tracking]**。
 
 若要讓資料顯示在報表套裝中，(a)必須為帳戶設定伺服器端AMO ID功能，或(b)必須啟用&quot;[!UICONTROL Enable Advertising reporting in Analytics]&quot;的廣告商層級設定。 此外，廣告商的[!DNL Analytics]帳戶必須設定為從Search、Social和Commerce接收資料。 如需詳細資訊，請聯絡您的Adobe客戶團隊。
 

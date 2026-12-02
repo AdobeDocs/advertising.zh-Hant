@@ -10,9 +10,9 @@ feature_v2:
     internal-label: Search Tools
   - id: 2206c6aa-b5c2-51b3-88e0-706d57048fe4
     internal-label: Search Tracking
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: fe08aecf6e525edee125f7022160b14451492b25
 workflow-type: tm+mt
-source-wordcount: '1023'
+source-wordcount: '1026'
 ht-degree: 0%
 ---
 # （新UI）產生並實作Adobe Advertising轉換追蹤標籤
@@ -28,6 +28,8 @@ ht-degree: 0%
 >此功能不會將影像標籤或[!DNL JavaScript]標籤新增至廣告商的網頁。 提供標籤給廣告商或代理商，並附上要插入每個標籤的網頁清單。 標籤必須根據廣告商更新網頁的正常程式進行新增。
 
 1. 在主功能表中，按一下&#x200B;**[!UICONTROL Goals]>[!UICONTROL Conversions]**。
+
+1. 按一下「**[!UICONTROL Other Networks]**」標籤。
 
 1. 在主工具列中按一下&#x200B;**[!UICONTROL Conversion Tag]**。
 
@@ -99,7 +101,7 @@ ht-degree: 0%
 
    1. 在「事件設定」區段中：
 
-      1. 選取下列值：
+      1. Select的下列值：
 
          **副檔名：** `Core`
 
