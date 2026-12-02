@@ -10,9 +10,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: cb25ab04e8fef5d00935e5325a897b1de97e2674
+source-git-commit: 37ea9dd1c1391cd814615d95a001e9950a578791
 workflow-type: tm+mt
-source-wordcount: '1188'
+source-wordcount: '1539'
 ht-degree: 0%
 ---
 # 管理[!DNL ChatGPT Ads]對話式廣告行銷活動、廣告群組和廣告
@@ -25,11 +25,9 @@ ht-degree: 0%
 
 ## [!UICONTROL Conversational Ads Beta] > [!UICONTROL Campaigns]檢視 {#campaign-views-about}
 
-[!UICONTROL Conversational Ads Beta] > [!UICONTROL Campaigns]檢視包含三個索引標籤： [!UICONTROL Campaigns]、[!UICONTROL Ad Groups]和[!UICONTROL Ads]。 每個索引標籤都會列出所選帳戶的促銷活動、廣告群組或廣告，以及所選日期範圍的績效資料。 行銷活動、廣告群組和廣告層級的效能資料包含[!UICONTROL Impressions]、[!UICONTROL Clicks]、[!UICONTROL Spend]、[!UICONTROL CTR]、[!UICONTROL Avg CPC]和[!UICONTROL Avg CPM]。
+[!UICONTROL Conversational Ads Beta] > [!UICONTROL Campaigns]檢視包含三個索引標籤： [!UICONTROL Campaigns]、[!UICONTROL Ad Groups]和[!UICONTROL Ads]。 每個索引標籤都會列出所選帳戶的促銷活動、廣告群組或廣告，以及所選日期範圍的績效資料。 行銷活動、廣告群組和廣告層級的效能資料包含[!UICONTROL Impressions]、[!UICONTROL Clicks]、[!UICONTROL Conversions]、[!UICONTROL Media Cost]、[!UICONTROL Total Cost]、[!UICONTROL CTR]、[!UICONTROL Avg CPC]和[!UICONTROL Avg CPM]。
 
->[!NOTE]
->
->* 設定為檢視申報檢視中稅捐值的組織在[!DNL ChatGPT Ads]中看不到它們。 手動計算稅捐值。
+[!UICONTROL Media Cost]是媒體支出。 [!UICONTROL Total Cost]包括媒體支出、[!DNL Adobe]技術費用及預估稅金。 成本值使用[!DNL ChatGPT Ads]帳戶的貨幣。
 
 ### 可用動作
 
@@ -54,6 +52,8 @@ ht-degree: 0%
 ### 建立[!DNL ChatGPT Ads]對話式廣告行銷活動 {#campaign-create}
 
 建立行銷活動時，您可以選擇建立其第一個廣告群組和廣告。 每個步驟會在您按一下&#x200B;**[!UICONTROL Next]**&#x200B;後立即建立該實體，因此您無法返回上一個步驟 — 如果您之後需要變更某些專案，請在精靈關閉後加以編輯。
+
+針對具有[!UICONTROL Conversions]目標的行銷活動，請先為帳戶[建立轉換事件](conversion-event-create.md)。
 
 1. 在主功能表中，按一下&#x200B;**[!UICONTROL Conversational Ads Beta]**。
 
@@ -101,7 +101,7 @@ ht-degree: 0%
 
 1. 將游標停留在資料列上，然後按一下&#x200B;**[!UICONTROL ...]>[!UICONTROL Edit]**。
 
-1. 編輯任何[行銷活動設定](#campaign-settings)、[廣告群組設定](#ad-group-settings)和[廣告設定](#ad-settings)。
+1. 編輯[行銷活動設定](#campaign-settings)。
 
 1. 按一下&#x200B;**[!UICONTROL Save]**。
 
@@ -111,13 +111,29 @@ ht-degree: 0%
 
 **[!UICONTROL Campaign type]：** （唯讀） *Standard*&#x200B;是唯一可用的型別。
 
-**[!UICONTROL Objective]：**&#x200B;促銷活動要聚焦的量度： *觸及*&#x200B;或&#x200B;*點按*。 目標會決定行銷活動廣告群組的競標型別。
+**[!UICONTROL Objective]：**&#x200B;促銷活動要聚焦的量度： *達到*、*點按*，或&#x200B;*轉換*。 目標決定可用的[廣告群組競標策略](#ad-group-settings)。 您無法在建立行銷活動後變更目標。
 
-**[!UICONTROL Locations]：** （選擇性）要鎖定的一或多個特定位置。 若要鎖定所有位置，請將此設定留空。 若要指定特定位置，請輸入至少兩個出現在名稱中的任何位置的字母，然後按一下搜尋結果中的名稱。
+**[!UICONTROL Billing event]：** （僅具有[!UICONTROL Conversions]目標的行銷活動）收費方式： *點按數(CPC)* （預設）或&#x200B;*曝光數(CPM)*。 建立行銷活動後，您無法變更計費事件。 具有[!UICONTROL Reach]目標的行銷活動會針對曝光數計費，而具有[!UICONTROL Clicks]目標的行銷活動會針對點按計費。
+
+**[!UICONTROL Conversion event]**&#x200B;或&#x200B;**[!UICONTROL Conversion events]：**&#x200B;要用於行銷活動的帳戶[轉換事件](conversion-event-create.md)：
+
+* 具有[!UICONTROL Conversions]目標的行銷活動需要最佳化一個事件。 建立行銷活動後，就無法變更事件。
+
+* 具有[!UICONTROL Reach]或[!UICONTROL Clicks]目標的行銷活動可選擇追蹤多個事件。 您稍後可以變更選取的事件。
+
+**[!UICONTROL Locations]：** （選用）要鎖定的一或多個國家、州或城市。 若要鎖定所有支援的位置（不包括任何排除專案），請將此設定留空。 若要尋找位置，請在名稱中輸入至少兩個字元，然後在搜尋結果中選取位置。
+
+**[!UICONTROL Excluded locations]：** （選用）您不想執行廣告的一或多個國家、州或城市。 以與[!UICONTROL Locations]相同的方式搜尋及選取位置。
+
+**[!UICONTROL Platforms]：**&#x200B;執行廣告的平台： *Android應用程式*、*Android網頁*、*案頭網頁*、*iOS應用程式*&#x200B;以及&#x200B;*iOS網頁*。 預設會選取所有平台。 Select至少一個平台。
+
+**[!UICONTROL Include audience]：** （選用）要鎖定的一或多個[自訂對象](audience-manage.md)。 只能包含具有至少25,000個相符使用者的就緒受眾。
+
+**[!UICONTROL Exclude audience]：** （選用）要排除的一或多個[自訂對象](audience-manage.md)。 對象必須準備就緒，但沒有排除專案的最低相符使用者計數。 您不能同時包含和排除相同的對象。
 
 **[!UICONTROL Budget type]：** *每日預算*&#x200B;或&#x200B;*期限預算*。
 
-**[!UICONTROL Budget]：**&#x200B;指定預算型別的預算。 值必須大於零(0)。
+**[!UICONTROL Budget]：**&#x200B;指定預算型別的預算（以帳戶的幣別表示）。 值必須大於零(0)。
 
 **[!UICONTROL Start date]：**&#x200B;行銷活動開始的日期（以帳戶的時區表示）。
 
@@ -161,11 +177,19 @@ ht-degree: 0%
 
 **[!UICONTROL Ad group name]：**&#x200B;廣告群組的唯一名稱。 名稱必須至少包含三個字元。
 
-**[!UICONTROL Maximum CPC bid]**&#x200B;或&#x200B;**[!UICONTROL Maximum CPM bid]：**&#x200B;每次點按或1,000次曝光所支付的金額上限。 值必須大於零(0)。 行銷活動的目標會決定競標欄位： *點按次數*&#x200B;個行銷活動顯示&#x200B;**[!UICONTROL Maximum CPC bid]**，以及&#x200B;*觸及範圍*&#x200B;個行銷活動顯示&#x200B;**[!UICONTROL Maximum CPM bid]**。
+**[!UICONTROL Bid strategy]：** （僅具有[!UICONTROL Clicks]或[!UICONTROL Conversions]目標的行銷活動）競標設定方式：
 
->[!TIP]
->
->較高的出價可能會贏得更多拍賣。
+* **[!UICONTROL Autobid]：** （新廣告群組的預設值）在行銷活動預算內，根據行銷活動目標自動設定競標，以取得最多點按次數或轉換次數。
+
+* **[!UICONTROL Target CPC]：** （僅具有[!UICONTROL Clicks]目標的行銷活動）最佳化為每次點按的平均成本。
+
+* **[!UICONTROL Target CPA]：** （僅具有[!UICONTROL Conversions]目標的行銷活動）最佳化成每次轉換的平均成本。
+
+使用手動最高競價的現有廣告群組也會顯示[!UICONTROL Manual: Max bid]。 競標金額是唯讀的，除非您切換為[!UICONTROL Autobid]、[!UICONTROL Target CPC]或[!UICONTROL Target CPA] （如適用），否則會保留。
+
+**[!UICONTROL Target CPC]**&#x200B;或&#x200B;**[!UICONTROL Target CPA]：** （當您選取目標競標策略時）您要以帳戶的貨幣支付每次點按或轉換的平均金額。 值必須大於零(0)。 個別點按或轉換的成本可能高於或低於目標；目標不是最高出價。
+
+**[!UICONTROL Maximum CPM bid]：** （僅具有[!UICONTROL Reach]目標的行銷活動）您以帳戶的貨幣支付的1,000次曝光次數的最大金額。 值必須大於零(0)。 較高的出價可能會贏得更多拍賣。
 
 **[!UICONTROL Context hints]：** （選擇性）與您產品或服務相關的交談、主題或關鍵字的說明。 這些提示會指導比對，但並非完全符合目標規則。
 
@@ -262,3 +286,6 @@ ht-degree: 0%
 >[!MORELIKETHIS]
 >
 >* [管理對話式廣告帳戶](account-manage.md)
+>* [建立轉換事件](conversion-event-create.md)
+>* [管理自訂對象](audience-manage.md)
+>* [檢視變更記錄](change-history-view.md)
