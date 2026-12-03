@@ -51,6 +51,6 @@ ht-degree: 0%
 
 >[!MORELIKETHIS]
 >
->* 在DSP](about.md)中[關於 [!DNL ChatGPT Ads] 
+>* 在DSP[&#128279;](about.md)中關於 [!DNL ChatGPT Ads] 
 >* [建立轉換事件](conversion-event-create.md)
 >* [管理對話式廣告行銷活動](campaign-manage.md)

@@ -19,7 +19,7 @@ ht-degree: 0%
 
 *Beta功能*
 
-在DSP](about.md)中建立和管理[[!DNL ChatGPT Ads] 對話式廣告帳戶。」
+在DSP[&#128279;](about.md)中建立和管理[!DNL ChatGPT Ads] 對話式廣告帳戶。」
 
 ## [!UICONTROL Conversational Ads Beta] > [!UICONTROL Accounts]檢視 {#accounts-view}
 
@@ -161,5 +161,5 @@ ht-degree: 0%
 
 >[!MORELIKETHIS]
 >
->* 在DSP](about.md)中[關於 [!DNL ChatGPT Ads] 
+>* 在DSP[&#128279;](about.md)中關於 [!DNL ChatGPT Ads] 
 >* [管理對話式廣告行銷活動](campaign-manage.md)
