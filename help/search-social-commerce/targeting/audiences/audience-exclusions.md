@@ -16,9 +16,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 260819c710e974348b01d83e22f8031bf0f5f27a
+source-git-commit: cab5e6126ed2f5a2a5a5e2c67a56f54f98363129
 workflow-type: tm+mt
-source-wordcount: '288'
+source-wordcount: '457'
 ht-degree: 0%
 ---
 # 管理[!DNL Google Ads]和[!DNL Microsoft Advertising]的對象排除
@@ -31,6 +31,8 @@ ht-degree: 0%
 
 對象排除可防止行銷活動或廣告群組中的廣告向特定[對象](audience-manage.md)中的使用者顯示。
 
+您無法在此檢視中編輯現有的對象排除。
+
 對於[!DNL Google Ads]帳戶，您可以排除任何對象型別。 對於[!DNL Microsoft Advertising]帳戶，您只能排除動態再行銷對象。
 
 >[!NOTE]
@@ -41,51 +43,45 @@ ht-degree: 0%
 
 「[!UICONTROL Targeting] > [!UICONTROL Audiences] > [!UICONTROL Exclusions]」檢視會在所選廣告商的篩選檢視中列出對象排除。
 
-檢視資料需要[!UICONTROL View Audiences]許可權。 選取資料列和刪除支援的排除專案需要[!UICONTROL Edit Audience Exclusions]許可權。
+檢視資料需要[!UICONTROL View Audiences]許可權。 建立排除專案、選取資料列以及刪除支援的排除專案需要[!UICONTROL Edit Audience Exclusions]許可權。
 
 ### 可用動作
 
-<!--
-Restricted to internal beta users:
-
-* [Configure audience exclusions](#audience-exclusions-create)
--->
+* [設定對象排除](#audience-exclusions-create)
 
 * [刪除對象排除專案](#audience-exclusions-delete)
 
 * [將選取列中的所有資料複製到剪貼簿](#copy-to-clipboard)
 
-<!--
-Restricted to internal beta users: audience exclusion creation.
+## 設定對象排除 {#audience-exclusions-create}
 
-## Configure audience exclusions {#audience-exclusions-create}
+建立排除專案需要[!UICONTROL Edit Audience Exclusions]許可權。
 
-Creating exclusions requires the [!UICONTROL Edit Audience Exclusions] permission in addition to internal beta access.
+1. 在主功能表中，按一下「**[!UICONTROL Targeting]>[!UICONTROL Audiences]**」，然後按一下「**[!UICONTROL Exclusions]**」標籤。
 
-1. In the main menu, click **[!UICONTROL Targeting] > [!UICONTROL Audiences]**, and then click the **[!UICONTROL Exclusions]** tab.
+1. 按一下&#x200B;**[!UICONTROL Create Exclusion]**。
 
-1. Click **[!UICONTROL Create Exclusion]**.
+1. 在&#x200B;**[!UICONTROL Basic Settings]**&#x200B;中，選取廣告網路和帳戶。
 
-1. In **[!UICONTROL Basic Settings]**, select the ad network and account.
+1. 來自帳戶的一或多個受眾的Select。 您可以搜尋清單。
 
-1. Select one or more audiences from the account. You can search the list.
+   [!DNL Google Ads]個客戶比對對象僅適用於搜尋和購物行銷活動。
 
-   [!DNL Google Ads] customer match audiences are available only for search and shopping campaigns.
+1. Select至少要排除一個對象的促銷活動或廣告群組：
 
-1. Select the campaigns or ad groups from which to exclude the audiences:
+   * 若要選取行銷活動，請在&#x200B;**[!UICONTROL Campaigns]**&#x200B;欄中按一下行銷活動旁的選擇圓形。
 
-   * Select each applicable campaign or ad group for exclusion.
+   * 若要選取個別廣告群組，請按一下行銷活動旁的箭頭以顯示&#x200B;**[!UICONTROL Adgroups]**&#x200B;欄，然後按一下每個適用廣告群組旁的選取圓形。
 
-   * To view a campaign's ad groups, expand the campaign.
+   * 若要尋找特定促銷活動或廣告群組，請按一下適用欄標題中的篩選圖示，然後輸入搜尋文字。
 
-   * Use the list's search controls to find specific campaigns or ad groups.
+   您的選取專案會顯示在&#x200B;**[!UICONTROL Selection]**&#x200B;區域的&#x200B;**[!UICONTROL Excluded]**&#x200B;下。 您可以獨立選取行銷活動及其廣告群組。
 
-1. Click **[!UICONTROL Review and Save]**.
+1. 按一下&#x200B;**[!UICONTROL Review and Save]**。
 
-1. Review the selections. To make changes, click **[!UICONTROL Edit]** in the applicable section.
+1. 檢閱選取專案。 若要進行變更，請按一下適用區段中的&#x200B;**[!UICONTROL Edit]**。
 
-1. Click **[!UICONTROL Create]**.
--->
+1. 按一下&#x200B;**[!UICONTROL Create]**。
 
 ## 刪除對象排除專案 {#audience-exclusions-delete}
 
