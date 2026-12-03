@@ -4,9 +4,9 @@ user-guide-title: Advertising DSP 指南
 user-guide-description: 了解使用 Advertising DSP 管理、最佳化和報告多媒體廣告策略所需的主要功能、工作、設定和其他資源。
 breadcrumb-title: DSP 指南
 index: true
-source-git-commit: 37ea9dd1c1391cd814615d95a001e9950a578791
+source-git-commit: 5c8abd9803b9b84634160c93c29da110e232b2a0
 workflow-type: tm+mt
-source-wordcount: '1135'
+source-wordcount: '1137'
 ht-degree: 3%
 ---
 
@@ -22,8 +22,8 @@ ht-degree: 3%
     + [跨裝置解決方案](/help/dsp/introduction/features/cross-device-solutions.md)
   + [帳戶資金](/help/dsp/introduction/billing/account-funding.md)
   + [支援的貨幣](/help/dsp/currency.md)
-  + [支援消費者隱私權](https://experienceleague.adobe.com/docs/advertising/privacy/home.html?lang=zh-Hant)
-  + [原則和指導方針](https://experienceleague.adobe.com/docs/advertising/privacy/home.html?lang=zh-Hant)
+  + [支援消費者隱私權](https://experienceleague.adobe.com/docs/advertising/privacy/home.html)
+  + [原則和指導方針](https://experienceleague.adobe.com/docs/advertising/privacy/home.html)
   + [進階測量解決方案](/help/dsp/introduction/advanced-measurement-services.md)
 + Advertising DSP中的AI助理 {#ai-assistant}
   + [關於Advertising DSP中的AI助理](/help/dsp/ai-assistant/ai-assistant-about.md)
@@ -81,7 +81,7 @@ ht-degree: 3%
     + [使用大量表單檢閱和編輯廣告詳細資料](/help/dsp/campaign-management/ads/ad-qa.md)
     + [編輯廣告](/help/dsp/campaign-management/ads/ad-edit.md)
     + [複製廣告](/help/dsp/campaign-management/ads/ad-duplicate.md)
-    + [附加及移除刊登版位的廣告](https://experienceleague.adobe.com/docs/advertising/dsp/campaign-management/placements/ad-attach-to-placement.html?lang=zh-Hant)
+    + [附加及移除刊登版位的廣告](https://experienceleague.adobe.com/docs/advertising/dsp/campaign-management/placements/ad-attach-to-placement.html)
     + [列出與廣告相關的版位](/help/dsp/campaign-management/ads/ad-list-placements.md)
     + [檢視廣告的詳細報告](/help/dsp/campaign-management/ads/ad-view-report.md)
     + [暫停或啟用廣告](/help/dsp/campaign-management/ads/ad-pause-activate.md)
@@ -110,6 +110,7 @@ ht-degree: 3%
   + [關於行銷活動管理的常見問題集](/help/dsp/campaign-management/faq-campaign-management.md)
   + [通用視訊常見問題集](/help/dsp/campaign-management/faq-universal-video.md)
 + 對話式廣告(Beta) {#conversational-ads}
+  + [關於DSP中的 [!DNL ChatGPT Ads] ](/help/dsp/campaign-management/conversational-ads/about.md)
   + [管理 [!DNL ChatGPT] 對話式廣告帳戶](/help/dsp/campaign-management/conversational-ads/account-manage.md)
   + [管理 [!DNL ChatGPT] 對話式廣告行銷活動、廣告群組和廣告](/help/dsp/campaign-management/conversational-ads/campaign-manage.md)
   + [建立 [!DNL ChatGPT Ads]的追蹤畫素](/help/dsp/campaign-management/conversational-ads/conversion-pixel-create.md)
@@ -247,9 +248,9 @@ ht-degree: 3%
   + 通知 {#notifications}
     + [關於警報訂閱](/help/dsp/admin/alerts-about.md)
     + [管理警報訂閱](/help/dsp/admin/alerts-manage.md)
-+ [Adobe CX Enterprise的整合](https://experienceleague.adobe.com/docs/advertising/integrations/home.html?lang=zh-Hant)
++ [Adobe CX Enterprise的整合](https://experienceleague.adobe.com/docs/advertising/integrations/home.html)
 + [取得協助](/help/dsp/get-help.md)
-+ [Adobe CX Enterprise發行說明](https://experienceleague.adobe.com/docs/release-notes/experience-cloud/current.html?lang=zh-Hant)
++ [Adobe CX Enterprise發行說明](https://experienceleague.adobe.com/docs/release-notes/experience-cloud/current.html)
 
 
 <!--

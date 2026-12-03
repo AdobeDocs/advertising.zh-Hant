@@ -10,9 +10,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 37ea9dd1c1391cd814615d95a001e9950a578791
+source-git-commit: 5c8abd9803b9b84634160c93c29da110e232b2a0
 workflow-type: tm+mt
-source-wordcount: '196'
+source-wordcount: '198'
 ht-degree: 0%
 ---
 # 建立[!DNL ChatGPT Ads]的轉換事件
@@ -39,7 +39,7 @@ ht-degree: 0%
 
    * **[!UICONTROL Data source]：**&#x200B;傳送事件的畫素Select。
 
-   * **[!UICONTROL Base event]：** Select要追蹤的動作，例如&#x200B;*已建立訂單*&#x200B;或已建立潛在客戶&#x200B;**。 若要指定自訂動作，請選取&#x200B;**&#x200B;[!UICONTROL Enter custom event]&#x200B;**，然後輸入&#x200B;**&#x200B;[!UICONTROL Custom event name]**。 使用1-64個小寫字母、數字、底線(`_`)或連字型大小(`-`)。 自訂事件名稱不可為內建事件名稱或`custom`。
+   * **[!UICONTROL Base event]：** Select要追蹤的動作，例如&#x200B;*已建立訂單*&#x200B;或已建立潛在客戶&#x200B;**。 若要指定自訂動作，請選取&#x200B;**[!UICONTROL Enter custom event]**，然後輸入&#x200B;**[!UICONTROL Custom event name]**。 使用1-64個小寫字母、數字、底線(`_`)或連字型大小(`-`)。 自訂事件名稱不可為內建事件名稱或`custom`。
 
    * **[!UICONTROL Attribution window]：** Select *7天*、*14天*&#x200B;或&#x200B;*30天* （預設值）。
 
@@ -47,5 +47,6 @@ ht-degree: 0%
 
 >[!MORELIKETHIS]
 >
+>* 在DSP](about.md)中[關於 [!DNL ChatGPT Ads] 
 >* [建立追蹤畫素](conversion-pixel-create.md)
 >* [管理對話式廣告行銷活動](campaign-manage.md)
