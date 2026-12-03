@@ -254,7 +254,7 @@ ht-degree: 0%
 
 您可以使用相同的追蹤標籤來建立多個動態再行銷對象。
 
-1. 在相關網頁上，使用必要的產品ID和頁面型別引數](#exp85)實作[Microsoft Advertising通用事件追蹤(UET)標籤。 識別標籤名稱。
+1. 在相關網頁上，使用必要的產品ID和頁面型別引數[&#128279;](#exp85)實作Microsoft Advertising通用事件追蹤(UET)標籤。 識別標籤名稱。
 
 1. 在主功能表中，按一下「**[!UICONTROL Targeting]>[!UICONTROL Audiences]**」，然後按一下「**[!UICONTROL Library]**」標籤。
 
