@@ -16,9 +16,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 260819c710e974348b01d83e22f8031bf0f5f27a
+source-git-commit: cab5e6126ed2f5a2a5a5e2c67a56f54f98363129
 workflow-type: tm+mt
-source-wordcount: '580'
+source-wordcount: '787'
 ht-degree: 0%
 ---
 # 管理[!DNL Google Ads]和[!DNL Microsoft Advertising]的對象目標
@@ -41,15 +41,11 @@ ht-degree: 0%
 
 「[!UICONTROL Targeting] > [!UICONTROL Audiences] > [!UICONTROL Targets]」檢視會列出所選廣告商之篩選檢視中的對象目標。
 
-檢視資料需要[!UICONTROL View Audiences]許可權。 編輯、變更目標狀態及刪除目標需要[!UICONTROL Edit Audience Targets]許可權。
+檢視資料需要[!UICONTROL View Audiences]許可權。 建立、編輯、變更目標狀態及刪除目標需要[!UICONTROL Edit Audience Targets]許可權。
 
 ### 可用動作
 
-<!--
-Restricted to internal beta users:
-
-* [Configure audience targets](#audience-targets-create)
--->
+* [設定對象目標](#audience-targets-create)
 
 * [編輯對象目標競標調整和狀態](#audience-targets-edit)
 
@@ -57,45 +53,43 @@ Restricted to internal beta users:
 
 * [將選取列中的所有資料複製到剪貼簿](#copy-to-clipboard)
 
-<!--
-Restricted to internal beta users: audience target creation.
+## 設定對象目標 {#audience-targets-create}
 
-## Configure audience targets {#audience-targets-create}
+建立目標需要[!UICONTROL Edit Audience Targets]許可權。
 
-Creating targets requires the [!UICONTROL Edit Audience Targets] permission in addition to internal beta access.
+1. 在主功能表中，按一下「**[!UICONTROL Targeting]>[!UICONTROL Audiences]**」，然後按一下「**[!UICONTROL Targets]**」標籤。
 
-1. In the main menu, click **[!UICONTROL Targeting] > [!UICONTROL Audiences]**, and then click the **[!UICONTROL Targets]** tab.
+1. 按一下&#x200B;**[!UICONTROL Create Target]**。
 
-1. Click **[!UICONTROL Create Target]**.
+1. 在&#x200B;**[!UICONTROL Basic Settings]**&#x200B;中，選取廣告網路和帳戶。
 
-1. In **[!UICONTROL Basic Settings]**, select the ad network and account.
+1. 來自帳戶的一或多個受眾的Select。 您可以搜尋清單。
 
-1. Select one or more audiences from the account. You can search the list.
+   [!DNL Google Ads]個客戶比對對象僅適用於搜尋和購物行銷活動。
 
-   [!DNL Google Ads] customer match audiences are available only for search and shopping campaigns.
+1. Select至少要鎖定一個行銷活動或廣告群組：
 
-1. Select the campaigns or ad groups to target:
+   * 若要選取行銷活動，請在&#x200B;**[!UICONTROL Campaigns]**&#x200B;欄中按一下行銷活動旁的選擇圓形。
 
-   * Select each applicable campaign or ad group for inclusion.
+   * 若要選取個別廣告群組，請按一下行銷活動旁的箭頭以顯示&#x200B;**[!UICONTROL Adgroups]**&#x200B;欄，然後按一下每個適用廣告群組旁的選取圓形。
 
-   * To view a campaign's ad groups, expand the campaign.
+   * 若要尋找特定促銷活動或廣告群組，請按一下適用欄標題中的篩選圖示，然後輸入搜尋文字。
 
-   * Use the list's search controls to find specific campaigns or ad groups.
+   您的選取專案會顯示在&#x200B;**[!UICONTROL Selection]**&#x200B;區域的&#x200B;**[!UICONTROL Included]**&#x200B;下。 您可以獨立選取行銷活動及其廣告群組。
 
-   You can't configure a target for both a parent campaign and a child ad group that automatically uses the target.
+1. 按一下&#x200B;**[!UICONTROL Review and Save]**。
 
-1. Click **[!UICONTROL Review and Save]**.
+1. 檢閱選取專案。 若要進行變更，請按一下適用區段中的&#x200B;**[!UICONTROL Edit]**。
 
-1. Review the selections. To make changes, click **[!UICONTROL Edit]** in the applicable section.
+1. 按一下&#x200B;**[!UICONTROL Create]**。
 
-1. Click **[!UICONTROL Create]**.
-
-1. (Optional) [Set a bid adjustment](#audience-targets-edit) for the new targets.
--->
+若要在建立目標之後選擇性地設定競標調整，請[編輯目標](#audience-targets-edit)。
 
 ## 編輯對象目標競標調整和狀態 {#audience-targets-edit}
 
 您可以一次編輯一或多個對象目標。 您的變更會套用至所有選取的目標。
+
+您也可以按一下&#x200B;**[!UICONTROL Bid Adjustment]**&#x200B;欄中的單一目標值，直接在資料表中編輯其競標調整。
 
 >[!NOTE]
 >
@@ -109,15 +103,11 @@ Creating targets requires the [!UICONTROL Edit Audience Targets] permission in a
 
 1. 在大量動作工具列中按一下&#x200B;**[!UICONTROL Edit]**。
 
-1. 編輯&#x200B;**[!UICONTROL Bid Modifier]**&#x200B;或&#x200B;**[!UICONTROL Status]**，或兩者。 檢視[編輯設定](#audience-targets-edit-settings)。
+1. 編輯[對象目標設定](#audience-targets-edit-settings)。
 
    欄位保持不變，以保留現有值。
 
-1. （選用）展開&#x200B;**[!UICONTROL ADDITIONAL DETAILS]**&#x200B;並輸入&#x200B;**[!UICONTROL Project Name]**&#x200B;和&#x200B;**[!UICONTROL Description]**。
-
 1. 按一下&#x200B;**[!UICONTROL Save]**。
-
-您也可以按一下&#x200B;**[!UICONTROL Bid Adjustment]**&#x200B;欄中的單一目標值，直接在資料表中編輯其競標調整。
 
 ## 變更對象目標的狀態或刪除對象目標 {#audience-targets-status}
 
@@ -147,7 +137,9 @@ Creating targets requires the [!UICONTROL Edit Audience Targets] permission in a
 
 1. 在大量動作工具列中按一下&#x200B;**[!UICONTROL Copy]**。
 
-## 對象目標編輯設定 {#audience-targets-edit-settings}
+## 對象目標設定 {#audience-targets-edit-settings}
+
+*現有的對象目標*
 
 **[!UICONTROL Bid Modifier]：**&#x200B;如何變更對象競標調整：
 
@@ -162,6 +154,12 @@ Creating targets requires the [!UICONTROL Edit Audience Targets] permission in a
 對於設定值，0%不會調整競標。 其他支援的值範圍介於–90%到900%。 例如，如果關鍵字層級的競標為1 USD，而對象競標調整為50%，則該對象的競標會增加到1.50 USD。
 
 **[!UICONTROL Status]：** Select **[!UICONTROL Active]**&#x200B;可啟用競標或&#x200B;**[!UICONTROL Paused]**&#x200B;停用目標的競標。
+
+編輯單一目標時，會選取其目前狀態。 當您編輯多個目標時，欄位最初顯示&#x200B;**[!UICONTROL No change]**。
+
+**[!UICONTROL Project Name]：**&#x200B;編輯工作的選擇性名稱，可在&#x200B;**[!UICONTROL ADDITIONAL DETAILS]**&#x200B;中使用。 系統會自動產生名稱，您可以加以變更。
+
+**[!UICONTROL Description]：**&#x200B;編輯工作的選擇性說明，可在&#x200B;**[!UICONTROL ADDITIONAL DETAILS]**&#x200B;中使用。
 
 >[!MORELIKETHIS]
 >
