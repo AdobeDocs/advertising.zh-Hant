@@ -1,6 +1,6 @@
 ---
 title: 管理[!DNL ChatGPT Ads]個對話式廣告帳戶
-description: 瞭解如何建立和管理[!DNL ChatGPT Ads]聊天卡廣告的帳戶，這是測試版功能，可在AI助理對話中放置廣告。
+description: 瞭解如何建立和管理ChatGPT廣告對話式廣告帳戶，以及在DSP中設定帳戶設定。
 product_v2:
   - id: a829a185-511f-4bf8-8dcf-9e684f8011cf
     internal-label: Advertising
@@ -10,36 +10,16 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 37ea9dd1c1391cd814615d95a001e9950a578791
+source-git-commit: 381a983bb0dd81bdf7eb169c5630cee59a127f42
 workflow-type: tm+mt
-source-wordcount: '1062'
+source-wordcount: '904'
 ht-degree: 0%
 ---
 # 管理[!DNL ChatGPT Ads]個對話式廣告帳戶
 
 *Beta功能*
 
-透過Adobe DSP與[!DNL OpenAI Ads]的整合，您可以執行[!DNL ChatGPT Ads]個聊天卡廣告，這些廣告會顯示在[!DNL ChatGPT]個交談中。 針對此功能，DSP會建立對話式廣告帳戶，並代表貴組織購買媒體。 您將無法從ads.openai.com存取廣告帳戶。 使用此功能來測試AI媒體，而不與[!DNL ChatGPT Ads]建立直接關係。
-
-您將獨立於結構不同的一般DSP行銷活動來管理[!DNL ChatGPT Ads]對話式廣告帳戶，包括其行銷活動、廣告群組和廣告。 您還將與您的DSP行銷活動分開[檢視 [!DNL ChatGPT Ads] 行銷活動、廣告群組和廣告](campaign-manage.md#campaign-views-about)的績效資料。
-
-在[!UICONTROL Conversational Ads]內，您也可以[建立追蹤畫素](conversion-pixel-create.md)和[轉換事件](conversion-event-create.md)、[管理自訂對象](audience-manage.md)以及[檢視您帳戶的變更記錄](change-history-view.md)。
-
-## 適用性
-
-下列專案決定此功能的適用性：
-
-* **現有[!DNL Search, Social, & Commerce]客戶：**&#x200B;如果您的廣告商已使用[!DNL Search, Social, & Commerce]，請在「搜尋」、「社交」和「Commerce」[&#128279;](/help/search-social-commerce/manage/campaigns/campaign-manage.md)中建立及管理其 [!DNL ChatGPT Ads] 行銷活動，而非DSP。
-
-* **受限制的產業：**&#x200B;所有類別的廣告商都可以建立對話式廣告帳戶。 受限制的類別（例如金融服務和醫療保健）需要額外的[!DNL OpenAI]檢閱，且需逐案核准。 帳戶建立無法保證廣告傳遞。
-
-如果選取的廣告商不合格，則[!UICONTROL Accounts]和[!UICONTROL Campaigns]標籤會指出原因。 您仍然可以使用廣告商選擇器切換到不同的廣告商。
-
-若要使用此功能，請聯絡您的Adobe客戶團隊以開始入門流程。
-
-## 帳單
-
-您使用DSP帳戶的計費貨幣和計費時區（不論 [!DNL ChatGPT Ads] 帳戶[&#128279;](#account-settings)使用的貨幣和時區為何），在月底您的其他發票上已針對[!DNL ChatGPT Ads]使用情況計費。 如有計費問題，請聯絡您的Adobe客戶團隊。
+在DSP[&#128279;](about.md)中建立和管理[!DNL ChatGPT Ads] 對話式廣告帳戶。」
 
 ## [!UICONTROL Conversational Ads Beta] > [!UICONTROL Accounts]檢視 {#accounts-view}
 
@@ -119,7 +99,7 @@ ht-degree: 0%
 
 ### 編輯[!DNL ChatGPT Ads]對話式廣告帳戶 {#account-edit}
 
-您可以在建立帳戶之後，編輯帳戶的帳戶名稱、合法企業名稱、品牌名稱、網站和Favicon。
+您可以在建立帳戶後，編輯帳戶的帳戶名稱、合法企業名稱、品牌名稱、網站、Favicon和追蹤設定。
 
 1. 在主功能表中，按一下&#x200B;**[!UICONTROL Conversational Ads Beta]**。
 
@@ -131,7 +111,7 @@ ht-degree: 0%
 
 >[!IMPORTANT]
 >
->變更合法的企業名稱、品牌名稱、網站或Favicon會重新啟動[!DNL OpenAI]的帳戶檢閱。 在帳戶重新核准之前，該帳戶將不再提供廣告。
+>變更合法的企業名稱、品牌名稱、網站或Favicon會重新啟動[!DNL OpenAI]的帳戶檢閱。 在帳戶重新核准之前，該帳戶將不再提供廣告。 只變更追蹤設定不會重新啟動帳戶檢閱。
 
 ### 重新整理帳戶清單 {#account-refresh}
 
@@ -169,12 +149,17 @@ ht-degree: 0%
 
 若要上傳圖示，請按一下&#x200B;**[!UICONTROL Upload favicon]** （新帳戶）或&#x200B;**[!UICONTROL Replace favicon]** （現有帳戶），然後在您的裝置或網路上尋找並選取檔案。
 
-**[!UICONTROL Enable Tracking]：**&#x200B;是否預設為新行銷活動啟用追蹤。 此設定預設為關閉。 新的行銷活動會以此設定開始。
+**[!UICONTROL Enable Tracking]：**&#x200B;設定新行銷活動的預設追蹤設定。 啟用追蹤功能，使用登入頁面尾碼型追蹤功能來擷取及測量行銷活動績效。 新帳戶的追蹤預設為停用。 對於Adobe Analytics測量，首先[確認廣告商的整合](about.md#analytics-tracking)；然後，啟用帳戶的追蹤，並選取一或多個[!DNL Analytics]報告套裝以用於追蹤和報告。
+
+您可以在[行銷活動設定](campaign-manage.md#campaign-settings)中啟用或停用個別行銷活動的追蹤，無論帳戶設定為何。
 
 以畫素為基礎的轉換測量需要個別的[追蹤畫素](conversion-pixel-create.md)和[轉換事件](conversion-event-create.md)。
+
+**[!UICONTROL Adobe Analytics Report Suite]：**&#x200B;廣告商的一或多個可用[!DNL Analytics]報告套裝可接收此[!DNL ChatGPT Ads]帳戶的追蹤和報告資料。 此帳戶特定選取專案與廣告商的[!DNL Analytics]整合設定不同。
 
 **[!UICONTROL I agree to these terms and conditions.]：** （僅限新帳戶）表示您同意法律條款的核取方塊。 Select核取方塊以建立帳戶。
 
 >[!MORELIKETHIS]
 >
+>* 在DSP[&#128279;](about.md)中關於 [!DNL ChatGPT Ads] 
 >* [管理對話式廣告行銷活動](campaign-manage.md)
