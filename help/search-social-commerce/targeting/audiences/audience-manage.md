@@ -212,7 +212,7 @@ ht-degree: 0%
 
    1. 請要求[!DNL Adobe]管理員或帳戶管理員為廣告商啟用客戶比對對象。
 
-   1. 實作[Adobe Experience Platform Identity Service](https://experienceleague.adobe.com/docs/id-service/using/home.html){target="_blank"} 2.0或更新版本。
+   1. 實作[Adobe Experience Platform Identity Service](https://experienceleague.adobe.com/docs/id-service/using/home.html?lang=zh-Hant){target="_blank"} 2.0或更新版本。
 
    1. 在廣告商的網頁上儘可能部署以下標籤，以追蹤受眾：
 
