@@ -20,7 +20,7 @@ ht-degree: 0%
 
 [!UICONTROL Creative Studio]中的&#x200B;**[!UICONTROL Creatives]**&#x200B;索引標籤是從範本產生的標準顯示廣告資料庫。 從這裡，您可以使用[!UICONTROL Ad Variations Generator]建立廣告、編輯已儲存的廣告、從現有廣告產生新的變化、檢視變更記錄、複製、下載和刪除。
 
-以下工作流程會使用您的聊天請求來產生廣告內容。 若要根據使用不同工作流程的效能型廣告元素建議產生變數，請參閱「標準廣告的效能型建議](/help/creative/experiences/experience-performance-based-recommendations.md)」。[
+以下工作流程會使用您的聊天請求來產生廣告內容。 若要根據使用不同工作流程的效能型廣告元素建議產生變數，請參閱「標準廣告的效能型建議[&#128279;](/help/creative/experiences/experience-performance-based-recommendations.md)」。
 
 ## 建立標準廣告 {#create-standard-ads}
 
@@ -211,4 +211,4 @@ ht-degree: 0%
 >* [在Creative Studio中管理動態創意內容](creative-studio-manage-dynamic-ads.md)
 >* [在Creative Studio中管理範本](creative-studio-manage-templates.md)
 >* [在Advertising Creative中管理品牌設定檔](/help/creative/brands/brand-manage.md)
->* [!UICONTROL Creative Studio]](/help/creative/creative-studio/creative-studio-content-credentials.md)中的[C2PA中繼資料
+>* [!UICONTROL Creative Studio]&#x200B;[&#128279;](/help/creative/creative-studio/creative-studio-content-credentials.md)中的C2PA中繼資料
