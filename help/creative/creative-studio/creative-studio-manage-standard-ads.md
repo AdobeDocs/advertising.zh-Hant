@@ -11,14 +11,16 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 1cc477f531051d94ea88eaae0a4fb83918e95ea5
+source-git-commit: e62c50e9c4086c66f28fce1885f1dde2e2ecee4c
 workflow-type: tm+mt
-source-wordcount: '1263'
+source-wordcount: '1297'
 ht-degree: 0%
 ---
 # 在[!UICONTROL Creative Studio]中管理標準廣告
 
 [!UICONTROL Creative Studio]中的&#x200B;**[!UICONTROL Creatives]**&#x200B;索引標籤是從範本產生的標準顯示廣告資料庫。 從這裡，您可以使用[!UICONTROL Ad Variations Generator]建立廣告、編輯已儲存的廣告、從現有廣告產生新的變化、檢視變更記錄、複製、下載和刪除。
+
+以下工作流程會使用您的聊天請求來產生廣告內容。 若要根據使用不同工作流程的效能型廣告元素建議產生變數，請參閱「標準廣告的效能型建議[&#128279;](/help/creative/experiences/experience-performance-based-recommendations.md)」。
 
 ## 建立標準廣告 {#create-standard-ads}
 
@@ -88,7 +90,7 @@ ht-degree: 0%
 
 1. （可選）使用畫布工具列來檢閱產生的廣告：
 
-   * **[!UICONTROL Brand]：**&#x200B;選取或變更套用至工作階段的品牌設定檔。
+   * **[!UICONTROL Brand]：** Select或變更套用至工作階段的品牌設定檔。
    * **[!UICONTROL Zoom in]** / **[!UICONTROL Zoom out]：**&#x200B;調整畫布縮放等級。
    * **[!UICONTROL Fit to screen]：**&#x200B;重設檢視以顯示所有大小。
    * **[!UICONTROL Replay animations]：**&#x200B;重播範本動畫。
@@ -138,7 +140,7 @@ ht-degree: 0%
    * **[!UICONTROL Language]：** （必要）廣告內容的語言。
    * **[!UICONTROL Creative Size]：** （唯讀）廣告維度。
    * **點按標籤：**&#x200B;如果範本定義了點按標籤，則每個點按標籤都會顯示為標示標籤名稱的必填欄位。 輸入每個標籤的點進目的地URL。
-   * **[!UICONTROL Label]：** （選用）用於組織創意的標籤。 選取現有標籤，或輸入新標籤並按一下&#x200B;**[!UICONTROL Add tag].**
+   * **[!UICONTROL Label]：** （選用）用於組織創意的標籤。 Select現有標籤，或輸入新標籤並按一下&#x200B;**[!UICONTROL Add tag].**
 
    **[!UICONTROL Attributes]**&#x200B;標籤：
 

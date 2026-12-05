@@ -3,9 +3,9 @@ role: User
 user-guide-title: Advertising Creative 指南
 user-guide-description: 了解使用 Advertising Creative 所需的主要功能、工作、設定和其他資源。
 breadcrumb-title: Creative 指南
-source-git-commit: 1cc477f531051d94ea88eaae0a4fb83918e95ea5
+source-git-commit: 90e7dc2014ec938f64e120c31ab8467ce30b3ff7
 workflow-type: tm+mt
-source-wordcount: '440'
+source-wordcount: '446'
 ht-degree: 4%
 ---
 
@@ -51,6 +51,7 @@ ht-degree: 4%
     + [管理創意組合](/help/creative/creative-libraries/bundle-manage.md)
 + 廣告體驗 {#creative-experiences}
   + [關於Advertising Creative中的體驗](/help/creative/experiences/experience-about.md)
+  + [標準廣告的效能型建議](/help/creative/experiences/experience-performance-based-recommendations.md)
   + 使用定位的體驗 {#experience-targeted}
     + [決策樹配置](/help/creative/experiences/experience-decision-tree.md)
     + [建立使用定位的體驗](/help/creative/experiences/experience-create-targeting.md)

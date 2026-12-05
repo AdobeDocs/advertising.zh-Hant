@@ -19,9 +19,9 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 8a75f4a164b25ed8e73816c3d853d9650f470118
+source-git-commit: e62c50e9c4086c66f28fce1885f1dde2e2ecee4c
 workflow-type: tm+mt
-source-wordcount: '453'
+source-wordcount: '460'
 ht-degree: 0%
 ---
 # 指派和取消指派創意套件組合至體驗中的最終節點
@@ -68,7 +68,7 @@ ht-degree: 0%
 
    * （具有現有創意的節點）將游標停留在目標節點下方的創意組合方塊上，然後按一下&#x200B;**[!UICONTROL ...]** > **[!UICONTROL Edit Bundles]**。
 
-1. 選取要指派給目標節點的每個束旁的核取方塊，並取消選取要取消指派的每個束旁的核取方塊。
+1. Select要指派至目標節點的每個束旁的核取方塊，並取消選取要取消指派的每個束旁的核取方塊。
 
    只會列出體驗（標準或動態）的相關套件組合型別的套件組合。
 
@@ -86,6 +86,7 @@ ht-degree: 0%
 
 >[!MORELIKETHIS]
 >
+>* [儲存並指派根據建議產生的廣告](experience-performance-based-recommendations.md#save-targeted)
 >* [新增目標節點至最終層級](experience-target-node-add-final.md)
 >* [在節點之間插入目標節點](experience-target-node-add-inner.md)
 >* [在節點之間新增同層級目標節點](experience-target-node-add-sibling.md)

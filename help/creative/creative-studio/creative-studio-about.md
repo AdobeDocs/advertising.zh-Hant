@@ -10,9 +10,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 1683592f2645be8911a142b5696ad481393023c3
+source-git-commit: e62c50e9c4086c66f28fce1885f1dde2e2ecee4c
 workflow-type: tm+mt
-source-wordcount: '999'
+source-wordcount: '1074'
 ht-degree: 0%
 ---
 # 關於[!DNL Advertising Creative]中的[!UICONTROL Creative Studio]
@@ -27,7 +27,7 @@ ht-degree: 0%
 
 **[!UICONTROL Templates]** — 顯示您的帳戶可用的所有顯示和視訊廣告範本，並依來源（全部、系統範本、使用者範本）、狀態和廣告格式進行篩選。 您可以預覽、收藏、加上標籤、下載和刪除範本，或直接從現有的顯示廣告範本啟動廣告產生工作階段。 請參閱[在Creative Studio中管理範本](creative-studio-manage-templates.md)。
 
-**[!UICONTROL Assets]** — 儲存範本中使用的影像、視訊和音訊檔案，並可在廣告產生工作階段期間附加至AI聊天訊息。 您可以搜尋、篩選、上傳、下載和刪除資產。 請參閱[在Creative Studio中管理資產](creative-studio-manage-assets.md)。
+**[!UICONTROL Assets]** — 儲存範本中使用的影像、視訊和音訊檔案，並可在廣告產生工作階段期間附加至AI聊天訊息。 您可以搜尋、篩選、上傳、下載和刪除資產。 請參閱「在Creative Studio中管理資產[&#128279;](creative-studio-manage-assets.md)」。
 
 ## 主要功能
 
@@ -35,17 +35,19 @@ ht-degree: 0%
 
   * **使用AI從文字產生：** [從文字提示產生顯示廣告範本](creative-studio-manage-templates.md#template-generate-from-text)，可選擇包括品牌設定檔和影像。 檢閱多個結果，然後在編輯器中開啟範本以自訂並儲存新復本。
 
-  * **使用AI從影像產生：** [將現有的靜態顯示廣告影像轉換為可編輯的範本](creative-studio-manage-templates.md#template-generate-from-image)。 從Creative資料庫中選取影像廣告、檢閱產生的範本，並使用自然語言請求變更。 開啟範本編輯器以進行手動變更並儲存範本。
+  * **使用AI從影像產生：** [將現有的靜態顯示廣告影像轉換為可編輯的範本](creative-studio-manage-templates.md#template-generate-from-image)。 Select是來自Creative資料庫的影像廣告，請檢閱產生的範本，並使用自然語言請求變更。 開啟範本編輯器以進行手動變更並儲存範本。
 
-  * **建立顯示廣告和視訊廣告範本：**&#x200B;建立和管理顯示廣告範本和視訊廣告範本。 建立範本時，請選擇&#x200B;**[!UICONTROL Display Ad Template]**&#x200B;或&#x200B;**[!UICONTROL Video Ad Template]**&#x200B;以符合您的行銷活動格式。
+  * **建立顯示廣告和視訊廣告範本：**&#x200B;建立和管理顯示廣告範本和視訊廣告範本。 建立範本時，請選擇[!UICONTROL Display Ad Template]或[!UICONTROL Video Ad Template]以符合您的行銷活動格式。
 
-  * **匯入HTML5範本：**&#x200B;將現有的HTML5廣告範本上傳為ZIP檔，以匯入範本。 **[!UICONTROL Import Templates]**&#x200B;對話方塊可讓您在匯入之前指派廣告商和範本名稱。
+  * **匯入HTML5範本：**&#x200B;將現有的HTML5廣告範本上傳為ZIP檔，以匯入範本。 [!UICONTROL Import Templates]對話方塊可讓您在匯入之前指派廣告商和範本名稱。
 
   * **組織範本：**&#x200B;將範本標示為我的最愛、套用標籤，以及依狀態、格式或來源篩選，讓範本資料庫保持井然有序。
 
 * **建立廣告：**
 
-  * **使用AI產生標準廣告內容：**&#x200B;使用&#x200B;**[!UICONTROL Ad Variations Generator]**&#x200B;透過自然語言聊天介面產生廣告概念和變化。 AI助理可以產生標題、副標題、CTA、正文和背景影像變化，並可在相同工作階段中建立新的大小範本。 每個工作階段最多可啟用10個概念。
+  * **使用AI產生標準廣告內容：**&#x200B;使用[!UICONTROL Ad Variations Generator]透過自然語言聊天介面產生廣告概念和變化。 AI助理可以產生標題、副標題、CTA、正文和背景影像變化，並可在相同工作階段中建立新的大小範本。 每個工作階段最多可啟用10個概念。
+
+  * **根據效能建議採取行動：**&#x200B;對於具有效能建議的體驗，請開啟[!UICONTROL Ad Variations Generator]到[根據建議的廣告元素變更，建立合格彈性HTML5顯示創意的變體](/help/creative/experiences/experience-performance-based-recommendations.md)。 此工作流程與自由格式廣告產生有不同的步驟。
 
   * **使用摘要建置動態創意：**&#x200B;對於動態廣告行銷活動，請連線產品或內容目錄以大規模產生廣告，然後使用AI代理程式來篩選、預覽和品質檢查目錄產生的廣告組合。
 
@@ -63,7 +65,8 @@ ht-degree: 0%
 
 | 工作流程 | 使用時機 |
 | --- | --- |
-| [從範本產生標準廣告](creative-studio-manage-standard-ads.md) | 選取顯示或視訊範本，並使用[!UICONTROL Ad Variations Generator]建立AI產生的內容變化。 當範本已存在且您想要AI輔助產生內容時為最佳狀態。 |
+| [從範本產生標準廣告](creative-studio-manage-standard-ads.md) | Select顯示或影片範本，並使用[!UICONTROL Ad Variations Generator]建立AI產生的內容變化。 當範本已存在且您想要AI輔助產生內容時為最佳狀態。 |
+| [從效能型建議產生標準廣告](/help/creative/experiences/experience-performance-based-recommendations.md) | 在[!UICONTROL Experiences]中，檢閱[!UICONTROL Recommendations]欄的建議，然後產生合格彈性HTML5顯示創意的變體。 當您想要根據效能資料對建議的廣告元素變更採取行動時，這是最佳選擇。 |
 | [管理動態創意內容](creative-studio-manage-dynamic-ads.md) | 將產品或內容目錄連線到範本，將目錄欄位對應到範本元素，然後使用AI代理程式來預覽和QA所有產生的廣告組合。 最適合目錄導向的大型行銷活動。 |
 | [從文字產生範本](creative-studio-manage-templates.md#template-generate-from-text) | 說明顯示廣告範本，可選擇選取品牌設定檔和影像，然後從AI產生的結果中選擇。 最適合您要不含現有廣告設計的新範本。 |
 | [從影像產生範本](creative-studio-manage-templates.md#template-generate-from-image) | （Beta功能）將來自Creative資料庫的現有靜態顯示廣告影像轉換為可編輯的範本、使用自然語言請求變更，以及編輯並儲存範本。 當您想要使用現有的影像廣告作為起始設計時的最佳作法。 |

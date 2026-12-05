@@ -14,14 +14,16 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 1cc477f531051d94ea88eaae0a4fb83918e95ea5
+source-git-commit: e62c50e9c4086c66f28fce1885f1dde2e2ecee4c
 workflow-type: tm+mt
-source-wordcount: '840'
+source-wordcount: '869'
 ht-degree: 0%
 ---
 # 產生彈性HTML5創意專案的變體
 
 使用[!UICONTROL Ad Variations Generator]建立現有彈性HTML5創意內容的新變體。 AI助理會產生並精簡標題、CTA、影像、顏色等，並可在單一工作階段中建立新的大小變體。 將產生的變化儲存為創意資料庫中的新標準廣告。
+
+此工作流程會從您的聊天請求產生變數。 若要改為根據使用不同工作流程的效能型廣告元素建議採取行動，請參閱[標準廣告的效能型建議](/help/creative/experiences/experience-performance-based-recommendations.md)*。
 
 >[!NOTE]
 >
@@ -82,7 +84,7 @@ ht-degree: 0%
 
 1. （可選）使用畫布工具列來檢閱產生的廣告：
 
-   * **[!UICONTROL Brand]：**&#x200B;選取或變更套用至工作階段的品牌設定檔。
+   * **[!UICONTROL Brand]：** Select或變更套用至工作階段的品牌設定檔。
    * **[!UICONTROL Zoom in]** / **[!UICONTROL Zoom out]：**&#x200B;調整畫布縮放等級。
    * **[!UICONTROL Fit to screen]：**&#x200B;重設檢視以顯示所有大小。
    * **[!UICONTROL Replay animations]：**&#x200B;重播範本動畫。
