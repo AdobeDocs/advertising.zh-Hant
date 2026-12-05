@@ -19,9 +19,9 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 6d95caf72d11c404d866e8d091e1ffa89814ae73
+source-git-commit: e62c50e9c4086c66f28fce1885f1dde2e2ecee4c
 workflow-type: tm+mt
-source-wordcount: '272'
+source-wordcount: '279'
 ht-degree: 0%
 ---
 # 將創意內容指派給體驗的廣告標籤，而不需鎖定目標
@@ -46,7 +46,7 @@ ht-degree: 0%
 
 1. 將游標停留在適用廣告標籤的列上，然後按一下&#x200B;**[!UICONTROL + Add Creatives]**。<!-- Tag Manager has only a list view, but no card view, as of 2/2. -->
 
-1. 選取每個要新增的創意內容旁的核取方塊。
+1. Select每個要新增的創意內容旁的核取方塊。
 
    僅列出體驗（標準或動態）的相關創意型別的創意內容。
 
@@ -57,6 +57,7 @@ ht-degree: 0%
 1. （選擇性） [自訂創意最佳化和排程](experience-optimization-scheduling-no-targeting.md)。
 
 >[!MORELIKETHIS]
+>* [儲存並指派根據建議產生的廣告](experience-performance-based-recommendations.md#save-nontargeted)
 >* [手動建立適用創意大小的廣告標籤](experience-tag-create-manually.md)
 >* [自訂創作的追蹤URL](experience-tracking-urls-no-targeting.md)。
 >* [為創意人士自訂創意最佳化和排程](experience-optimization-scheduling-no-targeting.md)

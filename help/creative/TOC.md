@@ -3,9 +3,9 @@ role: User
 user-guide-title: Advertising Creative 指南
 user-guide-description: 了解使用 Advertising Creative 所需的主要功能、工作、設定和其他資源。
 breadcrumb-title: Creative 指南
-source-git-commit: 1cc477f531051d94ea88eaae0a4fb83918e95ea5
+source-git-commit: 90e7dc2014ec938f64e120c31ab8467ce30b3ff7
 workflow-type: tm+mt
-source-wordcount: '440'
+source-wordcount: '446'
 ht-degree: 4%
 ---
 
@@ -16,8 +16,8 @@ ht-degree: 4%
   + [關於Adobe Advertising Creative](/help/creative/introduction/creative-about.md)
   + [自訂您的資料檢視](/help/creative/introduction/customize-data-views.md)
   + [動態廣告的工作流程](/help/creative/introduction/workflow-dynamic-ads.md)
-  + [支援消費者隱私權](https://experienceleague.adobe.com/docs/advertising/privacy/home.html?lang=zh-Hant){target="_blank"}
-  + [原則和指導方針](https://experienceleague.adobe.com/docs/advertising/privacy/home.html?lang=zh-Hant){target="_blank"}
+  + [支援消費者隱私權](https://experienceleague.adobe.com/docs/advertising/privacy/home.html){target="_blank"}
+  + [原則和指導方針](https://experienceleague.adobe.com/docs/advertising/privacy/home.html){target="_blank"}
 + Creative Studio {#creative-studio}
   + [關於Creative Studio](/help/creative/creative-studio/creative-studio-about.md)
   + [[!UICONTROL Creative Studio]中的C2PA中繼資料](/help/creative/creative-studio/creative-studio-content-credentials.md)
@@ -51,6 +51,7 @@ ht-degree: 4%
     + [管理創意組合](/help/creative/creative-libraries/bundle-manage.md)
 + 廣告體驗 {#creative-experiences}
   + [關於Advertising Creative中的體驗](/help/creative/experiences/experience-about.md)
+  + [標準廣告的效能型建議](/help/creative/experiences/experience-performance-based-recommendations.md)
   + 使用定位的體驗 {#experience-targeted}
     + [決策樹配置](/help/creative/experiences/experience-decision-tree.md)
     + [建立使用定位的體驗](/help/creative/experiences/experience-create-targeting.md)
@@ -102,4 +103,4 @@ ht-degree: 4%
 + [重新定位畫素](/help/creative/pixels/retargeting-pixel-manage.md)
 + [可用於追蹤URL的巨集](/help/creative/creative-macros.md)
 + [取得協助](/help/creative/get-help.md)
-+ [Adobe CX Enterprise發行說明](https://experienceleague.adobe.com/docs/release-notes/experience-cloud/current.html?lang=zh-Hant){target="_blank"}
++ [Adobe CX Enterprise發行說明](https://experienceleague.adobe.com/docs/release-notes/experience-cloud/current.html){target="_blank"}

@@ -21,9 +21,9 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 8a75f4a164b25ed8e73816c3d853d9650f470118
+source-git-commit: e62c50e9c4086c66f28fce1885f1dde2e2ecee4c
 workflow-type: tm+mt
-source-wordcount: '1244'
+source-wordcount: '1251'
 ht-degree: 0%
 ---
 # 針對使用決策樹定位的體驗自訂創意最佳化和排程
@@ -62,11 +62,11 @@ ht-degree: 0%
 
 1. 停用&#x200B;**[!UICONTROL Schedule]**。
 
-1. 選取創意輪換型別並設定其設定：
+1. Select創意輪換型別及其設定：
 
    * **[!UICONTROL Weighted]：**&#x200B;輸入每個組合列的相對權重。 總重量必須為100。 若要平均分配權重，請按一下&#x200B;**[!UICONTROL Apply equal weight]**。
 
-   * **[!UICONTROL Algorithmic]：**&#x200B;選取&#x200B;**[!UICONTROL Optimization goals]**&#x200B;選項。 如果您選擇自訂目標，請在&#x200B;**[!UICONTROL Custom objective]**&#x200B;中選取現有的[Advertising DSP自訂目標](/help/dsp/optimization/custom-goal.md)。
+   * **[!UICONTROL Algorithmic]：** Select與&#x200B;**[!UICONTROL Optimization goals]**&#x200B;選項。 如果您選擇自訂目標，請在&#x200B;**[!UICONTROL Custom objective]**&#x200B;中選取現有的[Advertising DSP自訂目標](/help/dsp/optimization/custom-goal.md)。
 
    * **[!UICONTROL Sequence]：**&#x200B;將組合拖曳到所需的順序，然後輸入每個順序的曝光次數。 啟用&#x200B;**[!UICONTROL Keep in loop]**&#x200B;以重複該順序，或保持停用狀態以將最後一個組合曝光數設定為&#x200B;**[!UICONTROL Infinite]**。
 
@@ -90,7 +90,7 @@ ht-degree: 0%
 
 1. 停用&#x200B;**[!UICONTROL Schedule]**。
 
-1. 選取關聯套件組合中廣告變體的創意輪換型別：
+1. Select相關套件組合中廣告變體的創意輪換型別：
 
    * *[!UICONTROL Weighted]：*&#x200B;以百分比輸入每個套件的權重。 若要將相等權重套用至所有關聯的組合，請按一下（![套用相等權重](/help/creative/assets/apply-equal-weight.png "套用相等權重")）。 所有選定套裝的重量最多必須相加100個。
 
@@ -120,19 +120,19 @@ ht-degree: 0%
 
 1. 開啟&#x200B;**[!UICONTROL Creative optimisation]**&#x200B;標籤，然後啟用&#x200B;**[!UICONTROL Schedule]**。
 
-1. 選取排程的&#x200B;**[!UICONTROL Timezone]**。
+1. Select排程的&#x200B;**[!UICONTROL Timezone]**。
 
 1. 對於第一個排程：
 
-   1. 選取每個要包含在左欄中的束旁的核取方塊。
+   1. Select每個套件旁的核取方塊會包含在左欄。
 
    1. 指定開始和結束日期及時間。
 
-   1. 選取創意輪換型別並設定其設定：
+   1. Select創意輪換型別及其設定：
 
       * **[!UICONTROL Weighted]：**&#x200B;輸入排程中每個組合列的相對權重。 總重量必須為100。 若要平均分配權重，請按一下&#x200B;**[!UICONTROL Apply equal weight]**。
 
-      * **[!UICONTROL Algorithmic]：**&#x200B;選取&#x200B;**[!UICONTROL Optimization goals]**&#x200B;選項。 如果您選擇自訂目標，請在&#x200B;**[!UICONTROL Custom objective]**&#x200B;中選取現有的[Advertising DSP自訂目標](/help/dsp/optimization/custom-goal.md)。
+      * **[!UICONTROL Algorithmic]：** Select與&#x200B;**[!UICONTROL Optimization goals]**&#x200B;選項。 如果您選擇自訂目標，請在&#x200B;**[!UICONTROL Custom objective]**&#x200B;中選取現有的[Advertising DSP自訂目標](/help/dsp/optimization/custom-goal.md)。
 
       * **[!UICONTROL Sequence]：**&#x200B;將組合拖曳到所需的順序，然後輸入每個順序的曝光次數。 啟用&#x200B;**[!UICONTROL Keep in loop]**&#x200B;以重複該順序，或保持停用狀態以將最後一個組合曝光數設定為&#x200B;**[!UICONTROL Infinite]**。
 
@@ -166,7 +166,7 @@ ht-degree: 0%
 
    1. 指定排程的開始日期和開始時間，以及結束日期和結束時間。
 
-   1. 選取創意旋轉型別：
+   1. Select創意輪換型別：
 
       * *[!UICONTROL Weighted]：*&#x200B;以百分比輸入每個套件的權重。 若要將相等權重套用至排程中的所有組合，請按一下（![套用相等權重](/help/creative/assets/apply-equal-weight.png "套用相等權重")）。 所有選定套裝的重量最多必須相加100個。
 
@@ -188,7 +188,7 @@ ht-degree: 0%
 
    1. 指定排程的開始和結束日期。
 
-   1. 選取創意旋轉型別：
+   1. Select創意輪換型別：
 
       * *[!UICONTROL Weighted]：*&#x200B;以百分比輸入每個套件的權重。 所有選定套裝的重量最多必須相加100個。
 
@@ -212,6 +212,7 @@ ht-degree: 0%
 
 >[!MORELIKETHIS]
 >
+>* [儲存並指派根據建議產生的廣告](experience-performance-based-recommendations.md#save-targeted)
 >* [指派和取消指派創意組合至體驗中的最終節點](/help/creative/experiences/experience-assign-creative-bundles.md)
 >* [自訂創意作品的追蹤URL](/help/creative/experiences/experience-tracking-urls-targeting.md)
 >* [檢視體驗的變更記錄](/help/creative/experiences/experience-view-change-log.md)

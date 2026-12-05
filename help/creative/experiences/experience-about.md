@@ -25,9 +25,9 @@ topic_v2:
     internal-label: Implementation
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 8a75f4a164b25ed8e73816c3d853d9650f470118
+source-git-commit: b9ba09022f2808d5e88bc5f0c62978866c48b7c0
 workflow-type: tm+mt
-source-wordcount: '1242'
+source-wordcount: '1313'
 ht-degree: 0%
 ---
 # 關於Advertising Creative 2.0中的體驗
@@ -97,9 +97,17 @@ ht-degree: 0%
 
 * 若要監視所有體驗的效能，請建立[自訂創意報告](/help/creative/reports/report-manage.md)。
 
+## 效能型建議 {#recommendations}
+
+<!-- May need to add:  When the feature is enabled for your account, t -->
+
+**[!UICONTROL Experiences]**&#x200B;檢視中的&#x200B;**[!UICONTROL Recommendations]**&#x200B;欄會開啟變更標準廣告中個別元素的建議。 檢閱建議的變更及其對關鍵績效指標的預計影響、下載建議，或產生合格彈性HTML5顯示創作的變體。
+
+Recommendations不會自動變更您的廣告或創意旋轉設定。 儲存產生的廣告後，將新的創意或組合指派給體驗。 檢視標準廣告的[效能型建議](experience-performance-based-recommendations.md)。
+
 ## 警示指示器
 
-「[!UICONTROL Alerts]」欄表示體驗或其下任何子創意內容發生問題。 工具列右側的[!UICONTROL Pulse Panel]圖示會指出該體驗是否有任何警報，包括其任何子創意。 如需詳細資訊，請參閱[檢視警示](/help/creative/reports/alerts-view.md)。
+[!UICONTROL Alerts]欄指出體驗或其下任何子創意內容發生問題。 工具列右側的[!UICONTROL Pulse Panel]圖示會指出該體驗是否有任何警報，包括其任何子創意。 如需詳細資訊，請參閱[檢視警示](/help/creative/reports/alerts-view.md)。
 
 ## 體驗狀態 {#experience-statuses}
 
