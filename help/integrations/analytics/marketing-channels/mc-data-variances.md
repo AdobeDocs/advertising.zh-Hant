@@ -27,16 +27,16 @@ topic_v2:
     internal-label: Data and analytics
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 6d95caf72d11c404d866e8d091e1ffa89814ae73
+source-git-commit: 56eaf612b54359ef000577c2e0744d5a94d96345
 workflow-type: tm+mt
-source-wordcount: '427'
+source-wordcount: '371'
 ht-degree: 0%
 ---
 # 為什麼管道資料在Adobe Advertising和[!DNL Marketing Channels]之間會有所不同
 
 *僅整合Adobe Advertising-Adobe Analytics的廣告商*
 
-學習Adobe Advertising與[!DNL Marketing Channels]資料集整合的使用者所遇到的一個常見問題是「造成AMO ID與[!DNL Marketing Channels]之間資料差異的原因？」 或者，有時候，「資料為何中斷？ 我需要所有量度在報告中相符。」 幸運的是，差異並不表示資料「已損壞」，而是預期的甚至需要的差異。 讓我們來看看為何會以這種方式設計整合。
+資料集之間的差異在預期之中，並不一定表示有資料問題。
 
 這兩個資料集的主要使用案例不同：
 
