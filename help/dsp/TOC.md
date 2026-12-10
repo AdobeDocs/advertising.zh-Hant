@@ -110,7 +110,7 @@ ht-degree: 3%
   + [關於行銷活動管理的常見問題集](/help/dsp/campaign-management/faq-campaign-management.md)
   + [通用視訊常見問題集](/help/dsp/campaign-management/faq-universal-video.md)
 + 對話式廣告(Beta) {#conversational-ads}
-  + [關於DSP中的 [!DNL ChatGPT Ads] ](/help/dsp/campaign-management/conversational-ads/about.md)
+  + [關於DSP中的 [!DNL ChatGPT Ads] &#x200B;](/help/dsp/campaign-management/conversational-ads/about.md)
   + [管理 [!DNL ChatGPT] 對話式廣告帳戶](/help/dsp/campaign-management/conversational-ads/account-manage.md)
   + [管理 [!DNL ChatGPT] 對話式廣告行銷活動、廣告群組和廣告](/help/dsp/campaign-management/conversational-ads/campaign-manage.md)
   + [建立 [!DNL ChatGPT Ads]的追蹤畫素](/help/dsp/campaign-management/conversational-ads/conversion-pixel-create.md)
