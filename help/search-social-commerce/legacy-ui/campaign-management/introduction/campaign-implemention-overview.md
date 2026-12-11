@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Implementation
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 3c5c46f9f0255612e6caa6e255c79995ef2597bd
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
 source-wordcount: '992'
 ht-degree: 0%
@@ -61,7 +61,7 @@ Adobe會與每個廣告商合作，設定其廣告網路帳戶和行銷活動。
 
       * （僅限百度、Google Ads、[!DNL LY Ads]、Microsoft Advertising和Yandex帳戶）將個別元件的資料直接輸入介面。 對於大多數行銷活動和廣告型別，您可以在行銷活動層級、廣告群組層級，以及個別關鍵字、版位和廣告層級建立資料。
 
-      然而，有些行銷活動和廣告型別需要唯一的工作流程。 請參閱設定[[!DNL Microsoft Advertising] 購物行銷活動](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-shopping-campaigns.md)、[[!DNL Google Ads] 動態搜尋廣告](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-dynamic-search-ads.md)、[[!DNL Google Ads] 最高成效行銷活動](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-performance-max-campaigns.md)和[[!DNL Google Ads] 購物行銷活動](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-shopping-campaigns.md)的說明。
+      然而，有些行銷活動和廣告型別需要唯一的工作流程。 請參閱設定[[!DNL Microsoft Advertising] 購物行銷活動](/help/search-social-commerce/manage/special-workflows/microsoft-shopping-campaigns.md)、[[!DNL Google Ads] 動態搜尋廣告](/help/search-social-commerce/manage/special-workflows/google-dynamic-search-ads.md)、[[!DNL Google Ads] 最高成效行銷活動](/help/search-social-commerce/manage/special-workflows/google-performance-max-campaigns.md)和[[!DNL Google Ads] 購物行銷活動](/help/search-social-commerce/manage/special-workflows/google-shopping-campaigns.md)的說明。
 
    1. （僅限[!DNL Naver]個追蹤帳戶）上傳含有資料的[大量工作表檔案](/help/search-social-commerce/legacy-ui/campaign-management/bulksheets/bulksheet-about.md)，以復寫Search、Social和Commerce中的現有行銷活動、廣告群組和關鍵字，而不需將其發佈至[!DNL Naver]。
 
@@ -75,13 +75,13 @@ Adobe會與每個廣告商合作，設定其廣告網路帳戶和行銷活動。
 
    1. 設定轉換追蹤。 根據實作，這可能涉及將轉換追蹤標籤新增到廣告商的網頁，和/或針對廣告商已單獨收集的轉換資料設定每日摘要拖放。
 
-      如果您使用Adobe Advertising轉換追蹤服務，便可以在Search、Social和Commerce中[產生轉換追蹤標籤](/help/search-social-commerce/legacy-ui/tools/conversion-tag-generate.md)，或是使用Adobe Experience Platform[&#128279;](https://experienceleague.adobe.com/docs/experience-platform/tags/extensions/client/overview.html?lang=zh-Hant) （先前稱為Adobe Experience Platform Launch）的標籤。
+      如果您使用Adobe Advertising轉換追蹤服務，便可以在Search、Social和Commerce中[產生轉換追蹤標籤](/help/search-social-commerce/legacy-ui/tools/conversion-tag-generate.md)，或是使用Adobe Experience Platform](https://experienceleague.adobe.com/docs/experience-platform/tags/extensions/client/overview.html) （先前稱為Adobe Experience Platform Launch）的[標籤。
 
    1. 驗證所追蹤的資料。
 
    如需設定追蹤的詳細資訊，請參閱「追蹤」一章。
 
-1. （使用Adobe Analytics的廣告商） [整合Adobe Advertising和Analytics](https://experienceleague.adobe.com/docs/advertising/integrations/analytics/overview.html?lang=zh-Hant)，以便交換資料。
+1. （使用Adobe Analytics的廣告商） [整合Adobe Advertising和Analytics](https://experienceleague.adobe.com/docs/advertising/integrations/analytics/overview.html)，以便交換資料。
 
 1. （允許搜尋、Social和Commerce最佳化出價、行銷活動預算和/或行銷活動出價策略目標；僅[支援的行銷活動型別](/help/search-social-commerce/introduction/supported-inventory.md)） [將行銷活動指派給產品組合](/help/search-social-commerce/legacy-ui/campaign-management/campaign-assign-to-portfolio.md)。
 

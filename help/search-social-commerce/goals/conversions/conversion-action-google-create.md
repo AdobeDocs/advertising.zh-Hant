@@ -13,7 +13,7 @@ feature_v2:
 subfeature_v2:
   - id: d068b149-b9d1-421c-9033-a51495366ddc
     internal-label: Conversions
-source-git-commit: fe08aecf6e525edee125f7022160b14451492b25
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
 source-wordcount: '515'
 ht-degree: 0%
@@ -102,4 +102,4 @@ ht-degree: 0%
 >
 >* [（新使用者介面）上傳增強型轉換的離線轉換資料](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/upload-data-offline-conversions.md)
 >* [上傳離線轉換資料以進行增強型轉換](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/upload-data-offline-conversions.md)
->* [針對潛在客戶](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-enhanced-conversions-leads.md)實作 [!DNL Google Ads] 增強型轉換
+>* [針對潛在客戶](/help/search-social-commerce/manage/special-workflows/google-enhanced-conversions-leads.md)實作 [!DNL Google Ads] 增強型轉換

@@ -13,7 +13,7 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
 source-wordcount: '231'
 ht-degree: 22%
@@ -35,13 +35,13 @@ ht-degree: 22%
 
 >[!MORELIKETHIS]
 >
->* [實作 [!DNL Google Ads] 購物行銷活動](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-shopping-campaigns.md)
->* [實作 [!DNL Microsoft Advertising] 購物行銷活動](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-shopping-campaigns.md)
+>* [實作 [!DNL Google Ads] 購物行銷活動](/help/search-social-commerce/manage/special-workflows/google-shopping-campaigns.md)
+>* [實作 [!DNL Microsoft Advertising] 購物行銷活動](/help/search-social-commerce/manage/special-workflows/microsoft-shopping-campaigns.md)
 >* [關於購物產品群組](product-group-about.md)
 >* [管理購物產品群組](product-group-manage.md)
 >* [[!DNL Google Ads] 產品群組設定](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/product-group-settings-google.md)
 >* [[!DNL Microsoft Advertising] 產品群組設定](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/product-group-settings-microsoft.md)
 >* [[!DNL Google Ads] 詳細目錄摘要的購物廣告範本設定](/help/search-social-commerce/legacy-ui/campaign-management/inventory-feeds/ad-templates/template-google-shopping.md)
 >* [[!DNL Microsoft Advertising] 詳細目錄摘要的購物廣告範本設定](/help/search-social-commerce/legacy-ui/campaign-management/inventory-feeds/ad-templates/template-microsoft-shopping.md)
->* [&#x200B; [!DNL Google Ads] 大量表單](/help/search-social-commerce/set-up/bulksheets/bulksheet-data-formats/bulksheet-data-google.md)的必要資料
->* [&#x200B; [!DNL Microsoft Advertising] 大量表單](/help/search-social-commerce/set-up/bulksheets/bulksheet-data-formats/bulksheet-data-microsoft.md)的必要資料
+>* [ [!DNL Google Ads] 大量表單](/help/search-social-commerce/set-up/bulksheets/bulksheet-data-formats/bulksheet-data-google.md)的必要資料
+>* [ [!DNL Microsoft Advertising] 大量表單](/help/search-social-commerce/set-up/bulksheets/bulksheet-data-formats/bulksheet-data-microsoft.md)的必要資料

@@ -18,9 +18,9 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 45feac9171ac5cffc301e3a24ba487c1d73ed027
+source-git-commit: 5a501efb0e92a35b02b021320588b877f02b5816
 workflow-type: tm+mt
-source-wordcount: '1327'
+source-wordcount: '1307'
 ht-degree: 0%
 ---
 # 使用者介面的組織方式
@@ -119,7 +119,7 @@ ht-degree: 0%
 
   * **[!UICONTROL Extensions]**&#x200B;列出並管理您的圖說文字副檔名、網站連結副檔名，以及廣告副檔名與帳戶實體之間的關聯。
 
-  * **[!UICONTROL Products]**&#x200B;開啟您現有商家中心帳戶與產品的唯讀檢視。 若要新增商家中心帳戶，請使用舊版[!UICONTROL Campaigns] > [!UICONTROL Products]檢視。 按一下[[!UICONTROL Switch to Old UI]按鈕](/help/search-social-commerce/getting-started/ui-switch.md)以返回舊版使用者介面。
+  * **[!UICONTROL Products]**&#x200B;檢視產品資料。 在[!UICONTROL Accounts]索引標籤上，[建立和管理商家中心帳戶](/help/search-social-commerce/library/merchant-account-manage.md)。
 
 <!--
  What's happening to these?

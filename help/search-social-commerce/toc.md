@@ -13,9 +13,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 802a7afb95ac71689ec37131bb274af825781b0d
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
-source-wordcount: '2449'
+source-wordcount: '2398'
 ht-degree: 2%
 ---
 # Advertising Search, Social, &amp; Commerce 指南 {#search-social-commerce}
@@ -27,10 +27,10 @@ ht-degree: 2%
   + [支援的詳細目錄](/help/search-social-commerce/introduction/supported-inventory.md)
   + 與Adobe CX Enterprise整合 {#integrations}
     + [與Adobe CX Enterprise解決方案和服務整合](/help/search-social-commerce/introduction/integrations.md)
-    + [Adobe [!DNL Analytics for Advertising] （連結）](https://experienceleague.adobe.com/docs/advertising/integrations/analytics/overview.html?lang=zh-Hant){target="_blank"}
-    + [與Adobe Audience Manager整合（連結）](https://experienceleague.adobe.com/docs/advertising/integrations/audience-manager/overview.html?lang=zh-Hant){target="_blank"}
-  + [支援消費者隱私權（連結）](https://experienceleague.adobe.com/docs/advertising/privacy/home.html?lang=zh-Hant){target="_blank"}
-  + [原則和指導方針（連結）](https://experienceleague.adobe.com/zh-hant/docs/advertising/policies/ad-requirements-policy){target="_blank"}
+    + [Adobe [!DNL Analytics for Advertising] （連結）](https://experienceleague.adobe.com/docs/advertising/integrations/analytics/overview.html){target="_blank"}
+    + [與Adobe Audience Manager整合（連結）](https://experienceleague.adobe.com/docs/advertising/integrations/audience-manager/overview.html){target="_blank"}
+  + [支援消費者隱私權（連結）](https://experienceleague.adobe.com/docs/advertising/privacy/home.html){target="_blank"}
+  + [原則和指導方針（連結）](https://experienceleague.adobe.com/en/docs/advertising/policies/ad-requirements-policy){target="_blank"}
 + 快速入門 {#getting-started}
   + [實施概述](/help/search-social-commerce/getting-started/implemention-overview.md)
   + [設定廣告網路帳戶和行銷活動](/help/search-social-commerce/getting-started/campaign-implementation-overview.md)
@@ -147,6 +147,13 @@ ht-degree: 2%
       + [[!DNL Microsoft Advertising]關鍵字設定](/help/search-social-commerce/manage/keywords/keyword-settings-microsoft.md)
       + [[!DNL Yandex]關鍵字設定](/help/search-social-commerce/manage/keywords/keyword-settings-yandex.md)
   + [管理購物產品群組](/help/search-social-commerce/manage/product-groups-manage.md)
+  + 使用唯一工作流程實作行銷活動、廣告和轉換 {#special-workflows}
+    + [對潛在客戶實作 [!DNL Google Ads] 增強型轉換](/help/search-social-commerce/manage/special-workflows/google-enhanced-conversions-leads.md)
+    + [實作 [!DNL Google Ads] 動態搜尋廣告](/help/search-social-commerce/manage/special-workflows/google-dynamic-search-ads.md)
+    + [實作 [!DNL Google Ads] 最高成效行銷活動](/help/search-social-commerce/manage/special-workflows/google-performance-max-campaigns.md)
+    + [實作 [!DNL Google Ads] 購物行銷活動](/help/search-social-commerce/manage/special-workflows/google-shopping-campaigns.md)
+    + [實作離線轉換的 [!DNL Microsoft Advertising] 增強型轉換](/help/search-social-commerce/manage/special-workflows/microsoft-enhanced-conversions.md)
+    + [實作 [!DNL Microsoft Advertising] 購物行銷活動](/help/search-social-commerce/manage/special-workflows/microsoft-shopping-campaigns.md)
 + 報表 {#reports}
   + [Advertising深入分析](/help/search-social-commerce/reports/insights.md)
   + 排程報告 {#scheduled}
@@ -216,8 +223,8 @@ ht-degree: 2%
         + [模型精度報表設定](/help/search-social-commerce/reports/management/model-accuracy/model-accuracy-report-settings.md)
     + [管理報表範本](/help/search-social-commerce/reports/report-templates-manage.md)
     + [以FTP存取報表](/help/search-social-commerce/reports/ftp-reports.md)
-    + [歸因規則的計算方式](https://experienceleague.adobe.com/en/docs/advertising/search-social-commerce/reports/attribution-rules){target="_blank"}
-    + [自訂報表常見問題集](https://experienceleague.adobe.com/en/docs/advertising/search-social-commerce/legacy-ui/reports/faqs-report){target="_blank"}
+    + [歸因規則的計算方式](/help/search-social-commerce/reports/attribution-rules.md)
+    + [自訂報表常見問題集](/help/search-social-commerce/reports/faqs-report.md)
   + [管理試算表報表摘要](/help/search-social-commerce/reports/spreadsheet-feeds-manage.md)
   + [檢視變更記錄檔](/help/search-social-commerce/reports/history-logs.md)
 + 計畫 {#plan}
@@ -276,6 +283,7 @@ ht-degree: 2%
     + [管理共用網站連結擴充功能](/help/search-social-commerce/library/extensions/sitelink-extension-manage.md)
     + [管理 [!DNL Google Ads] 共用圖說文字延伸](/help/search-social-commerce/library/extensions/callout-extension-manage.md)
     + [管理廣告擴充功能關聯](/help/search-social-commerce/library/extensions/ad-extension-association-manage.md)
+  + [管理商家中心帳戶](/help/search-social-commerce/library/merchant-account-manage.md)
 + 追蹤 {#tracking}
   + [關於追蹤](/help/search-social-commerce/tracking/tracking-about.md)
   + 點選追蹤 {#click-tracking}
@@ -284,15 +292,15 @@ ht-degree: 2%
     + 點選追蹤URL的元件 {#click-tracking-components}
       + 點選追蹤URL的標準格式 {#click-tracking-formats}
         + [關於點選追蹤URL格式](/help/search-social-commerce/tracking/formats-click-tracking-about.md)
-        + [&#x200B; [!DNL Baidu]的點選追蹤格式](/help/search-social-commerce/tracking/formats-click-tracking-baidu.md)
-        + [&#x200B; [!DNL Google Ads]的點選追蹤格式](/help/search-social-commerce/tracking/formats-click-tracking-google.md)
-        + [&#x200B; [!DNL LY Ads]的點選追蹤格式](/help/search-social-commerce/tracking/formats-click-tracking-yahoo-japan.md)
-        + [&#x200B; [!DNL Microsoft Advertising]的點選追蹤格式](/help/search-social-commerce/tracking/formats-click-tracking-microsoft.md)
-        + [&#x200B; [!DNL Naver]的點選追蹤格式](/help/search-social-commerce/tracking/formats-click-tracking-naver.md)
-        + [&#x200B; [!DNL Yahoo DSP]的點選追蹤格式](/help/search-social-commerce/tracking/formats-click-tracking-yahoo-display-network.md)
-        + [&#x200B; [!DNL Yandex]的點選追蹤格式](/help/search-social-commerce/tracking/formats-click-tracking-yandex.md)
+        + [ [!DNL Baidu]的點選追蹤格式](/help/search-social-commerce/tracking/formats-click-tracking-baidu.md)
+        + [ [!DNL Google Ads]的點選追蹤格式](/help/search-social-commerce/tracking/formats-click-tracking-google.md)
+        + [ [!DNL LY Ads]的點選追蹤格式](/help/search-social-commerce/tracking/formats-click-tracking-yahoo-japan.md)
+        + [ [!DNL Microsoft Advertising]的點選追蹤格式](/help/search-social-commerce/tracking/formats-click-tracking-microsoft.md)
+        + [ [!DNL Naver]的點選追蹤格式](/help/search-social-commerce/tracking/formats-click-tracking-naver.md)
+        + [ [!DNL Yahoo DSP]的點選追蹤格式](/help/search-social-commerce/tracking/formats-click-tracking-yahoo-display-network.md)
+        + [ [!DNL Yandex]的點選追蹤格式](/help/search-social-commerce/tracking/formats-click-tracking-yandex.md)
       + [點選追蹤URL的選用追蹤引數](/help/search-social-commerce/tracking/click-tracking-urls-optional-parameters.md)
-    + [Adobe Advertising Cookie （連結）](https://experienceleague.adobe.com/docs/core-services/interface/ec-cookies/cookies-advertising-cloud.html?lang=zh-Hant){target="_blank"}
+    + [Adobe Advertising Cookie （連結）](https://experienceleague.adobe.com/docs/core-services/interface/ec-cookies/cookies-advertising-cloud.html){target="_blank"}
     + [AMO ID (s_kwcid)追蹤引數](/help/search-social-commerce/tracking/amo-id-tracking-parameter.md)
   + 轉換追蹤 {#conversion-tracking}
     + [轉換追蹤選項](/help/search-social-commerce/tracking/conversion-tracking-about.md)
@@ -300,7 +308,6 @@ ht-degree: 2%
     + [搜尋、社交和Commerce中的[!DNL Microsoft Advertising]轉換資料](/help/search-social-commerce/tracking/microsoft-conversion-data.md)
     + Adobe Advertising轉換追蹤 {#advertising-conversion-tracking}
       + [關於Adobe Advertising轉換追蹤標籤](/help/search-social-commerce/tracking/conversion-tracking-advertising.md)
-      + [產生和實作Adobe Advertising轉換標籤](https://experienceleague.adobe.com/en/docs/advertising/search-social-commerce/legacy-ui/tools/conversion-tag-generate){target="_blank"}
       + [JavaScript轉換追蹤標籤第3版的格式](/help/search-social-commerce/tracking/format-conversion-tag-jsv3.md)
       + [JavaScript轉換追蹤標籤第2版的格式](/help/search-social-commerce/tracking/format-conversion-tag-jsv2.md)
       + [影像轉換追蹤標籤的格式](/help/search-social-commerce/tracking/format-conversion-tag-image.md)
@@ -423,13 +430,13 @@ ht-degree: 2%
         + 大量表單中的必要/包含資料{#bulksheet-data-formats}
           + [支援的大量表單檔案格式](/help/search-social-commerce/set-up/bulksheets/bulksheet-data-formats/bulksheet-file-formats.md)
           + [可在大量表單中執行的作業](/help/search-social-commerce/set-up/bulksheets/bulksheet-data-formats/bulksheet-operations.md)
-          + [&#x200B; [!DNL Baidu] 帳戶必要的大量表單資料](/help/search-social-commerce/set-up/bulksheets/bulksheet-data-formats/bulksheet-data-baidu.md)
-          + [&#x200B; [!DNL Google Ads] 帳戶必要的大量表單資料](/help/search-social-commerce/set-up/bulksheets/bulksheet-data-formats/bulksheet-data-google.md)
-          + [&#x200B; [!DNL LY Ads] 帳戶的Bulksheet資料](/help/search-social-commerce/set-up/bulksheets/bulksheet-data-formats/bulksheet-data-yahoo-japan.md)
-          + [&#x200B; [!DNL Microsoft Advertising] 帳戶必要的大量表單資料](/help/search-social-commerce/set-up/bulksheets/bulksheet-data-formats/bulksheet-data-microsoft.md)
-          + [&#x200B; [!DNL Naver] 帳戶必要的大量表單資料](/help/search-social-commerce/set-up/bulksheets/bulksheet-data-formats/bulksheet-data-naver.md)
-          + [&#x200B; [!DNL Yahoo DSP] 帳戶的Bulksheet資料](/help/search-social-commerce/set-up/bulksheets/bulksheet-data-formats/bulksheet-data-yahoo-display-network.md)
-          + [&#x200B; [!DNL Yandex] 帳戶必要的大量表單資料](/help/search-social-commerce/set-up/bulksheets/bulksheet-data-formats/bulksheet-data-yandex.md)
+          + [ [!DNL Baidu] 帳戶必要的大量表單資料](/help/search-social-commerce/set-up/bulksheets/bulksheet-data-formats/bulksheet-data-baidu.md)
+          + [ [!DNL Google Ads] 帳戶必要的大量表單資料](/help/search-social-commerce/set-up/bulksheets/bulksheet-data-formats/bulksheet-data-google.md)
+          + [ [!DNL LY Ads] 帳戶的Bulksheet資料](/help/search-social-commerce/set-up/bulksheets/bulksheet-data-formats/bulksheet-data-yahoo-japan.md)
+          + [ [!DNL Microsoft Advertising] 帳戶必要的大量表單資料](/help/search-social-commerce/set-up/bulksheets/bulksheet-data-formats/bulksheet-data-microsoft.md)
+          + [ [!DNL Naver] 帳戶必要的大量表單資料](/help/search-social-commerce/set-up/bulksheets/bulksheet-data-formats/bulksheet-data-naver.md)
+          + [ [!DNL Yahoo DSP] 帳戶的Bulksheet資料](/help/search-social-commerce/set-up/bulksheets/bulksheet-data-formats/bulksheet-data-yahoo-display-network.md)
+          + [ [!DNL Yandex] 帳戶必要的大量表單資料](/help/search-social-commerce/set-up/bulksheets/bulksheet-data-formats/bulksheet-data-yandex.md)
       + 使用詳細目錄摘要自動化行銷活動資料 {#inventory-feeds}
         + [關於使用庫存摘要自動化廣告管理](/help/search-social-commerce/legacy-ui/campaign-management/inventory-feeds/inventory-feeds-about.md)
         + [清查摘要何時建立或刪除帳戶元件？](/help/search-social-commerce/legacy-ui/campaign-management/inventory-feeds/when-are-components-created-deleted.md)
@@ -448,13 +455,6 @@ ht-degree: 2%
           + [從摘要產生的行銷活動資料張貼至廣告網路](/help/search-social-commerce/legacy-ui/campaign-management/inventory-feeds/propagated-data-post.md)
           + [停止庫存摘要資料的張貼工作](/help/search-social-commerce/legacy-ui/campaign-management/inventory-feeds/stop-job.md)
           + [從摘要產生的資料狀態](/help/search-social-commerce/legacy-ui/campaign-management/inventory-feeds/propagated-data-status.md)
-      + 使用唯一工作流程實作行銷活動、廣告和轉換{#special-workflows}
-        + [對潛在客戶實作 [!DNL Google Ads] 增強型轉換](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-enhanced-conversions-leads.md)
-        + [實作 [!DNL Google Ads] 動態搜尋廣告](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-dynamic-search-ads.md)
-        + [實作 [!DNL Google Ads] 最高成效行銷活動](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-performance-max-campaigns.md)
-        + [實作 [!DNL Google Ads] 購物行銷活動](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-shopping-campaigns.md)
-        + [實作離線轉換的 [!DNL Microsoft Advertising] 增強型轉換](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-enhanced-conversions.md)
-        + [實作 [!DNL Microsoft Advertising] 購物行銷活動](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-shopping-campaigns.md)
       + [手動同步處理廣告網路資料](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/sync-network.md)
     + [將行銷活動指派至投資組合](/help/search-social-commerce/legacy-ui/campaign-management/campaign-assign-to-portfolio.md)
     + [從投資組合中移除行銷活動](/help/search-social-commerce/legacy-ui/campaign-management/campaign-remove-from-portfolio.md)
@@ -563,8 +563,6 @@ ht-degree: 2%
           + [刪除試算表報表摘要](/help/search-social-commerce/legacy-ui/reports/automation/spreadsheet-feeds/spreadsheet-feed-delete.md)
           + [試算表報表摘要設定](/help/search-social-commerce/legacy-ui/reports/automation/spreadsheet-feeds/spreadsheet-feed-settings.md)
         + [以FTP存取報表](/help/search-social-commerce/legacy-ui/reports/automation/ftp-reports.md)
-      + [歸因規則的計算方式](/help/search-social-commerce/reports/attribution-rules.md)
-      + [自訂報表常見問題集](/help/search-social-commerce/reports/faqs-report.md)
     + 通知 {#notifications}
       + [關於通知](/help/search-social-commerce/legacy-ui/notifications/notification-about.md)
       + [檢視您的通知](/help/search-social-commerce/legacy-ui/notifications/notification-view.md)
@@ -603,7 +601,7 @@ ht-degree: 2%
       + [啟用上傳目標至廣告網路](/help/search-social-commerce/legacy-ui/tools/objective-upload-to-networks.md)
     + 正在上傳[!DNL Naver]個僅限追蹤帳戶的量度 {#generic-tracking}
       + [上傳 [!DNL Naver] 僅限追蹤帳戶的流量和轉換量度](/help/search-social-commerce/legacy-ui/tools/metrics-upload-tracking-campaigns/naver-tracking-campaigns-upload-metrics.md)
-      + [&#x200B; [!DNL Naver] 僅追蹤帳戶的量度資料需求](/help/search-social-commerce/legacy-ui/tools/metrics-upload-tracking-campaigns/naver-tracking-campaigns-data-requirements.md)
+      + [ [!DNL Naver] 僅追蹤帳戶的量度資料需求](/help/search-social-commerce/legacy-ui/tools/metrics-upload-tracking-campaigns/naver-tracking-campaigns-data-requirements.md)
     + [啟用其他清查同步處理](/help/search-social-commerce/legacy-ui/tools/sync-inventory.md)
     + [復寫 [!DNL Microsoft Advertising]中的 [!DNL Google Ads] 個行銷活動](/help/search-social-commerce/legacy-ui/tools/google-campaign-replication-in-microsoft.md)
   + 管理 {#admin}
