@@ -11,7 +11,7 @@ feature_v2:
     internal-label: Search Tools
   - id: 2206c6aa-b5c2-51b3-88e0-706d57048fe4
     internal-label: Search Tracking
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: ae9c98046013fddda4d90b2e1fc7f678049e56d6
 workflow-type: tm+mt
 source-wordcount: '1628'
 ht-degree: 0%
@@ -40,7 +40,7 @@ ht-degree: 0%
 
 >[!NOTE]
 >
->新轉換標籤中的每個量度都會自動列在[!UICONTROL Admin] > [!UICONTROL Conversions]中，即使它尚未實作，或其所在的網頁尚未收到任何點按。 此行為不同於手動或其他方式建立之標籤中的量度行為，這些標籤不會列在[!UICONTROL Admin] > [!UICONTROL Conversions]中，直到其所在的其中一個網頁收到點按為止。 但在所有情況下，每個量度一開始都會從投資組合目標、報表和檢視中排除，直到您明確提供它們為止。 將量度新增至投資組合目標之前，請先讓量度可供使用，並將量度新增至報表，以驗證量度何時收到點按。
+>新轉換標籤中的每個量度都會自動列在[!UICONTROL Goals] > [!UICONTROL Conversions]中，即使它尚未實作，或其所在的網頁尚未收到任何點按。 此行為不同於手動或其他方式建立之標籤中的量度行為，這些標籤不會列在[!UICONTROL Admin] > [!UICONTROL Conversions]中，直到其所在的其中一個網頁收到點按為止。 但在所有情況下，每個量度一開始都會從投資組合目標、報表和檢視中排除，直到您明確提供它們為止。 將量度新增至投資組合目標之前，請先讓量度可供使用，並將量度新增至報表，以驗證量度何時收到點按。
 
 ### Adobe Advertising轉換標籤設定 {#conversion-tag-settings}
 
@@ -158,7 +158,7 @@ ht-degree: 0%
 
    1. 在「事件設定」區段中：
 
-      1. 選取下列值：
+      1. Select的下列值：
 
          **副檔名：** `Core`
 

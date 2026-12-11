@@ -19,7 +19,7 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
 source-wordcount: '794'
 ht-degree: 0%
@@ -34,7 +34,7 @@ ht-degree: 0%
 
 1. 在主功能表中，按一下「**[!UICONTROL Search, Social, & Commerce]> [!UICONTROL Admin] >[!UICONTROL Conversions]**」，然後按一下「**[!UICONTROL Upload]**」標籤。
 
-1. 選取廣告網路，然後選取帳戶。
+1. Select廣告網路，然後是帳戶。
 
 1. （選擇性）若要以[!DNL Microsoft Excel]格式下載包含所有[必要資料欄位](#enhanced-conversions-leads-data)的範本，請按一下&#x200B;**[!UICONTROL View Template]**，然後依照瀏覽器的正常程式下載檔案。
 
@@ -78,7 +78,7 @@ ht-degree: 0%
 
 >[!MORELIKETHIS]
 >
->* [針對潛在客戶](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-enhanced-conversions-leads.md)實作 [!DNL Google Ads] 增強型轉換
->* [實作 [!DNL Microsoft Advertising] 增強的離線轉換](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-enhanced-conversions.md)
+>* [針對潛在客戶](/help/search-social-commerce/manage/special-workflows/google-enhanced-conversions-leads.md)實作 [!DNL Google Ads] 增強型轉換
+>* [實作 [!DNL Microsoft Advertising] 增強的離線轉換](/help/search-social-commerce/manage/special-workflows/microsoft-enhanced-conversions.md)
 >* [為潛在客戶 [!DNL Google Ads] 增強型轉換建立轉換動作](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/conversion-action-google.md)
 >* [將搜尋、社交和Commerce追蹤的轉換量度上傳至 [!DNL Google Ads]](/help/search-social-commerce/legacy-ui/tools/conversion-metrics-upload-to-google.md)

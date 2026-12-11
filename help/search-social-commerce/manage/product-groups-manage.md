@@ -16,7 +16,7 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
 source-wordcount: '2386'
 ht-degree: 2%
@@ -38,7 +38,7 @@ ht-degree: 2%
 
 當同一個產品包含在多個促銷活動中時，廣告網路會先使用促銷活動優先順序來判斷哪個促銷活動（及相關競標）適用於廣告拍賣。 當所有行銷活動具有相同的優先順序時，則適用最高競價的行銷活動。
 
-如需[!DNL Google]購物行銷活動和廣告的詳細資訊，請參閱[實作 [!DNL Google Ads] 購物行銷活動](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-shopping-campaigns.md)和[Google廣告檔案](https://support.google.com/google-ads/answer/3455481?visit_id=638205553638977410-2592024034&rd=1)。 如需[!DNL Microsoft]購物行銷活動的詳細資訊，請參閱[實作 [!DNL Microsoft Advertising] 購物行銷活動](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-shopping-campaigns.md)和[[!DNL Microsoft Advertising] 檔案](https://help.bingads.microsoft.com/#apex/3/en/50903/1-500)。
+如需[!DNL Google]購物行銷活動和廣告的詳細資訊，請參閱[實作 [!DNL Google Ads] 購物行銷活動](/help/search-social-commerce/manage/special-workflows/google-shopping-campaigns.md)和[Google廣告檔案](https://support.google.com/google-ads/answer/3455481?visit_id=638205553638977410-2592024034&rd=1)。 如需[!DNL Microsoft]購物行銷活動的詳細資訊，請參閱[實作 [!DNL Microsoft Advertising] 購物行銷活動](/help/search-social-commerce/manage/special-workflows/microsoft-shopping-campaigns.md)和[[!DNL Microsoft Advertising] 檔案](https://help.bingads.microsoft.com/#apex/3/en/50903/1-500)。
 
 >[!NOTE]
 >
@@ -105,13 +105,13 @@ ht-degree: 2%
 
 >[!TIP]
 >
->若要同時建立多個帳戶元件，請使用[行銷活動大量表單](/help/search-social-commerce/legacy-ui/campaign-management/bulksheets/bulksheet-about.md)。
+>若要同時建立多個帳戶元件，請使用[行銷活動大量表單](/help/search-social-commerce/set-up/bulksheets/about.md)。
 
 1. 在主功能表中，按一下&#x200B;**[!UICONTROL Manage]>[!UICONTROL Product Groups]**。
 
 1. 在資料表上方的工具列中，按一下&#x200B;**[!UICONTROL Create Product Group]**。
 
-1. 選取廣告網路、帳戶、行銷活動和廣告群組，然後按一下&#x200B;**[!UICONTROL Continue]**。
+1. Select廣告網路、帳戶、行銷活動和廣告群組，然後按一下「**[!UICONTROL Continue]**」。
 
 1. 指定[Google Ads產品群組設定](#google-ads-product-group-settings)或[Microsoft Advertising產品群組設定](#microsoft-advertising-product-group-settings)。
 
@@ -189,11 +189,11 @@ ht-degree: 2%
 
 1. 在主功能表中，按一下&#x200B;**[!UICONTROL Manage]>[!UICONTROL Product Groups]**。
 
-1. 選取要為其指定單一限制之每個產品群組旁的核取方塊。
+1. Select每個要為其指派單一限制的產品群組旁的核取方塊。
 
 1. 在大量動作工具列中按一下&#x200B;**+[!UICONTROL Assign]** > **[!UICONTROL Constraint]**。
 
-1. 選取限制。
+1. Select限制。
 
 1. 按一下&#x200B;**[!UICONTROL Assign Now]**。
 
@@ -201,7 +201,7 @@ ht-degree: 2%
 
 1. 在主功能表中，按一下&#x200B;**[!UICONTROL Manage]>[!UICONTROL Product Groups]**。
 
-1. 選取每個產品群組旁的核取方塊，您會從中取消指定限制。
+1. Select每個產品群組旁的核取方塊，您會從其中解除指派限制。
 
 1. 在大量動作工具列中按一下&#x200B;**-[!UICONTROL Unassign]** > **[!UICONTROL Constraint]**。
 
@@ -215,9 +215,9 @@ ht-degree: 2%
 
 1. 在主功能表中，按一下&#x200B;**[!UICONTROL Manage]>[!UICONTROL Product Groups]**。
 
-1. 選取要指派標籤值的每個產品群組旁的核取方塊。
+1. Select每個要指派標籤值的產品群組旁的核取方塊。
 
-   如需選取多個列的秘訣，請參閱[選取多個列](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)。
+   如需選取多列的秘訣，請參閱&quot;[Select多列](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)&quot;。
 
 1. 在大量動作工具列中按一下&#x200B;**+[!UICONTROL Assign]** > **[!UICONTROL Label Classification]**。
 
@@ -247,13 +247,13 @@ ht-degree: 2%
 
 1. 在主功能表中，按一下&#x200B;**[!UICONTROL Manage]>[!UICONTROL Product Groups]**。
 
-1. 選取每個產品群組旁的核取方塊，您將從中移除標籤值。
+1. Select每個產品群組旁的核取方塊，您會從每個產品群組移除標籤值。
 
-   如需選取多個列的秘訣，請參閱[選取多個列](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)。
+   如需選取多列的秘訣，請參閱&quot;[Select多列](/help/search-social-commerce/common-tasks/navigation-editing-selection/multiple-rows-select.md)&quot;。
 
 1. 在大量動作工具列中，按一下&#x200B;**[!UICONTROL Unassign]** > **[!UICONTROL Label Classification]**。
 
-1. 選取每個分類值旁的核取方塊，以從選取的實體中移除。
+1. Select每個分類值旁的核取方塊，以從選取的實體中移除。
 
    若要選取所有指派的值，請按一下&#x200B;**[!UICONTROL Select All]**。 若要取消選取所有指派的值，請按一下&#x200B;**[!UICONTROL Deselect All]**。
 
@@ -351,6 +351,6 @@ ht-degree: 2%
 
 >[!MORELIKETHIS]
 >
->* [實作 [!DNL Google Ads] 購物行銷活動](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-shopping-campaigns.md)
->* [實作 [!DNL Microsoft Advertising] 購物行銷活動](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-shopping-campaigns.md)
+>* [實作 [!DNL Google Ads] 購物行銷活動](/help/search-social-commerce/manage/special-workflows/google-shopping-campaigns.md)
+>* [實作 [!DNL Microsoft Advertising] 購物行銷活動](/help/search-social-commerce/manage/special-workflows/microsoft-shopping-campaigns.md)
 >* [該[!UICONTROL Product Group Report]](/help/search-social-commerce/reports/management/basic-advanced/product-group-report.md)

@@ -20,16 +20,16 @@ topic_v2:
     internal-label: Optimization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: ce98c00a0d1f754481ab653cdb8f133c5cd575cd
+source-git-commit: ae9c98046013fddda4d90b2e1fc7f678049e56d6
 workflow-type: tm+mt
-source-wordcount: '894'
+source-wordcount: '904'
 ht-degree: 0%
 ---
 # 搜尋、社交和Commerce的轉換追蹤選項
 
 搜尋、社交和Commerce可使用轉換資料，並透過下列方式進行追蹤：
 
-* **Adobe Advertising追蹤的轉換：**&#x200B;廣告商會在每個轉換頁面上插入Adobe Advertising轉換追蹤標籤。 標籤會將轉換資料傳送至追蹤伺服器。 您可以使用舊版協力廠商畫素或更新的第一方畫素。 請參閱&quot;[每個轉換追蹤方法](#conversion-tracking-comparison)的比較。&quot;
+* **Adobe Advertising追蹤的轉換：**&#x200B;廣告商會在每個轉換頁面上插入Adobe Advertising轉換追蹤標籤。 標籤會將轉換資料傳送至追蹤伺服器。 您可以使用舊版協力廠商畫素或更新的第一方畫素。 請參閱[每個轉換追蹤方法](#conversion-tracking-comparison)的比較，以及[產生並實作Adobe Advertising轉換追蹤標籤](/help/search-social-commerce/goals/conversions/conversion-tag-generate.md)。
 
 * **Adobe Analytics轉換：**&#x200B;廣告商對所有轉換都使用Adobe Analytics追蹤。 此選項需要Adobe Advertising-Adobe Analytics整合。 如需詳細資訊，請參閱&quot;[Adobe Analytics轉換追蹤](conversion-tracking-analytics.md)&quot;。
 

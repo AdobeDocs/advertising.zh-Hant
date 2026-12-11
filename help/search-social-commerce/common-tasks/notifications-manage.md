@@ -8,7 +8,7 @@ product_v2:
 feature_v2:
   - id: 4a019b9f-6dd0-5c07-a60f-b60f67fd80d0
     internal-label: Search Notifications
-source-git-commit: 002341eac7bccd7dd5213f399d5f12ecb91229ef
+source-git-commit: 7b46bf223330ae551a3e33a643137402a816ccc9
 workflow-type: tm+mt
 source-wordcount: '1760'
 ht-degree: 0%
@@ -53,17 +53,17 @@ ht-degree: 0%
 
 * [!UICONTROL Campaign Management]
 
-  * **[!UICONTROL Bulksheets]**： [大量工作表作業](/help/search-social-commerce/legacy-ui/campaign-management/bulksheets/bulksheet-about.md)已完成或失敗的通知。<!-- Update link once file for new UI available-->
+  * **[!UICONTROL Bulksheets]**： [大量工作表作業](/help/search-social-commerce/set-up/bulksheets/about.md)已完成或失敗的通知。<!-- Update link once file for new UI available-->
 
   * **[!UICONTROL Manager Account Missing]**： Search、Social和Commerce遺失[廣告網路管理員帳戶](/help/search-social-commerce/set-up/manager-account-manage.md)之認證的通知，這些是正確設定重要功能所需的認證。<!-- Moving to Campaign Management > Setup Errors at some point -->
 
-  * **[!UICONTROL UI Actions]**：關於在背景執行的作業已完成或失敗的通知。 工作型別包含[大量工作表工作](/help/search-social-commerce/legacy-ui/campaign-management/bulksheets/bulksheet-about.md)<!-- Update link once file for new UI available-->、大量編輯資料表中的工作，或使用工具列、實體指派工作或使用者介面中的其他動作（例如與廣告網路同步、貼上列或重新命名實體）。 實體指派包括指派或取消指派給任何實體的[標籤分類值](/help/search-social-commerce/set-up/label-classifications-manage.md)、指派行銷活動給產品組合，以及[指派或取消指派給實體的競標條件約束](/help/search-social-commerce/goals/constraints-manage.md)。
+  * **[!UICONTROL UI Actions]**：關於在背景執行的作業已完成或失敗的通知。 工作型別包含[大量工作表工作](/help/search-social-commerce/set-up/bulksheets/about.md)<!-- Update link once file for new UI available-->、大量編輯資料表中的工作，或使用工具列、實體指派工作或使用者介面中的其他動作（例如與廣告網路同步、貼上列或重新命名實體）。 實體指派包括指派或取消指派給任何實體的[標籤分類值](/help/search-social-commerce/set-up/label-classifications-manage.md)、指派行銷活動給產品組合，以及[指派或取消指派給實體的競標條件約束](/help/search-social-commerce/goals/constraints-manage.md)。
 
   * [!UICONTROL Data Upload]
 
     * **[!UICONTROL Direct File Upload]**：通知已透過[手動帳戶資料上傳](/help/search-social-commerce/manage/accounts/data-upload-accounts/upload-account-data.md)上傳帳戶資料檔案，或帳戶資料上傳失敗。<!-- Verify description-->
 
-    * **[!UICONTROL File Upload to Cloud Storage]**：通知已透過[帳戶資料上傳至 [!DNL Amazon] [!DNL S3]儲存貯體](/help/search-social-commerce/manage/accounts/data-upload-accounts/upload-account-data.md)上傳帳戶資料檔案，或帳戶資料上傳失敗。<!-- Verify description-->
+    * **[!UICONTROL File Upload to Cloud Storage]**：通知已透過[帳戶資料上傳至 [!DNL Amazon] [!DNL S3]儲存貯體](/help/search-social-commerce/manage/accounts/data-upload-accounts/upload-account-data.md#data-upload-s3)上傳帳戶資料檔案，或帳戶資料上傳失敗。<!-- Verify description-->
 
   * [!UICONTROL Network Errors]
 
@@ -71,11 +71,11 @@ ht-degree: 0%
 
     * **[!UICONTROL Account Missing]**： Search、Social和Commerce缺少[廣告網路帳戶](/help/search-social-commerce/manage/accounts/api-accounts/api-account-manage.md)之認證的通知。
 
-    * **[!UICONTROL Manager Account Auth Error]**：通知Search、Social和Commerce無法與[廣告網路管理員帳戶](/help/search-social-commerce/legacy-ui/admin/manager-accounts.md)同步，因為認證無效或授權權杖無效或過期。<!-- Update link once file for new UI available-->
+    * **[!UICONTROL Manager Account Auth Error]**：通知Search、Social和Commerce無法與[廣告網路管理員帳戶](/help/search-social-commerce/set-up/manager-account-manage.md)同步，因為認證無效或授權權杖無效或過期。<!-- Update link once file for new UI available-->
 
 * [!UICONTROL Insights & Reports]
 
-  * **[!UICONTROL Advertising Insights]**： [an [!DNL Advertising Insight]](/help/search-social-commerce/legacy-ui/advertising-insights/insight-about.md)已完成或失敗的通知。
+  * **[!UICONTROL Advertising Insights]**： [an [!DNL Advertising Insight]](/help/search-social-commerce/reports/insights.md)已完成或失敗的通知。
 
   * **[!UICONTROL Custom Alerts]**：已針對警示範本觸發[警示執行個體](/help/search-social-commerce/common-tasks/alerts-manage.md)的通知。
 
@@ -113,7 +113,7 @@ In Campaign Management:
 
     * **[!UICONTROL Adobe Analytics Tracking Setup Error]**: Notifications that an account-level landing page suffix is incorrect due to missing or incorrect [AMO ID (`s_kwcid` parameter)](/help/integrations/analytics/ids.md).
   
-    * **[!UICONTROL Manager Account Missing]**: Notifications that Search, Social, & Commerce is missing the credentials for an [ad network manager account](/help/search-social-commerce/legacy-ui/admin/manager-accounts.md), which are required for the correct setup of critical functions.
+    * **[!UICONTROL Manager Account Missing]**: Notifications that Search, Social, & Commerce is missing the credentials for an [ad network manager account](/help/search-social-commerce/set-up/manager-account-manage.md), which are required for the correct setup of critical functions.
 
 -->
 

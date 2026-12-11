@@ -13,9 +13,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 802a7afb95ac71689ec37131bb274af825781b0d
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
-source-wordcount: '2449'
+source-wordcount: '2398'
 ht-degree: 2%
 ---
 # Advertising Search, Social, &amp; Commerce 指南 {#search-social-commerce}
@@ -147,6 +147,13 @@ ht-degree: 2%
       + [[!DNL Microsoft Advertising]關鍵字設定](/help/search-social-commerce/manage/keywords/keyword-settings-microsoft.md)
       + [[!DNL Yandex]關鍵字設定](/help/search-social-commerce/manage/keywords/keyword-settings-yandex.md)
   + [管理購物產品群組](/help/search-social-commerce/manage/product-groups-manage.md)
+  + 使用唯一工作流程實作行銷活動、廣告和轉換 {#special-workflows}
+    + [對潛在客戶實作 [!DNL Google Ads] 增強型轉換](/help/search-social-commerce/manage/special-workflows/google-enhanced-conversions-leads.md)
+    + [實作 [!DNL Google Ads] 動態搜尋廣告](/help/search-social-commerce/manage/special-workflows/google-dynamic-search-ads.md)
+    + [實作 [!DNL Google Ads] 最高成效行銷活動](/help/search-social-commerce/manage/special-workflows/google-performance-max-campaigns.md)
+    + [實作 [!DNL Google Ads] 購物行銷活動](/help/search-social-commerce/manage/special-workflows/google-shopping-campaigns.md)
+    + [實作離線轉換的 [!DNL Microsoft Advertising] 增強型轉換](/help/search-social-commerce/manage/special-workflows/microsoft-enhanced-conversions.md)
+    + [實作 [!DNL Microsoft Advertising] 購物行銷活動](/help/search-social-commerce/manage/special-workflows/microsoft-shopping-campaigns.md)
 + 報表 {#reports}
   + [Advertising深入分析](/help/search-social-commerce/reports/insights.md)
   + 排程報告 {#scheduled}
@@ -216,8 +223,8 @@ ht-degree: 2%
         + [模型精度報表設定](/help/search-social-commerce/reports/management/model-accuracy/model-accuracy-report-settings.md)
     + [管理報表範本](/help/search-social-commerce/reports/report-templates-manage.md)
     + [以FTP存取報表](/help/search-social-commerce/reports/ftp-reports.md)
-    + [歸因規則的計算方式](https://experienceleague.adobe.com/en/docs/advertising/search-social-commerce/reports/attribution-rules){target="_blank"}
-    + [自訂報表常見問題集](https://experienceleague.adobe.com/en/docs/advertising/search-social-commerce/legacy-ui/reports/faqs-report){target="_blank"}
+    + [歸因規則的計算方式](/help/search-social-commerce/reports/attribution-rules.md)
+    + [自訂報表常見問題集](/help/search-social-commerce/reports/faqs-report.md)
   + [管理試算表報表摘要](/help/search-social-commerce/reports/spreadsheet-feeds-manage.md)
   + [檢視變更記錄檔](/help/search-social-commerce/reports/history-logs.md)
 + 計畫 {#plan}
@@ -276,6 +283,7 @@ ht-degree: 2%
     + [管理共用網站連結擴充功能](/help/search-social-commerce/library/extensions/sitelink-extension-manage.md)
     + [管理 [!DNL Google Ads] 共用圖說文字延伸](/help/search-social-commerce/library/extensions/callout-extension-manage.md)
     + [管理廣告擴充功能關聯](/help/search-social-commerce/library/extensions/ad-extension-association-manage.md)
+  + [管理商家中心帳戶](/help/search-social-commerce/library/merchant-account-manage.md)
 + 追蹤 {#tracking}
   + [關於追蹤](/help/search-social-commerce/tracking/tracking-about.md)
   + 點選追蹤 {#click-tracking}
@@ -300,7 +308,6 @@ ht-degree: 2%
     + [搜尋、社交和Commerce中的[!DNL Microsoft Advertising]轉換資料](/help/search-social-commerce/tracking/microsoft-conversion-data.md)
     + Adobe Advertising轉換追蹤 {#advertising-conversion-tracking}
       + [關於Adobe Advertising轉換追蹤標籤](/help/search-social-commerce/tracking/conversion-tracking-advertising.md)
-      + [產生和實作Adobe Advertising轉換標籤](https://experienceleague.adobe.com/en/docs/advertising/search-social-commerce/legacy-ui/tools/conversion-tag-generate){target="_blank"}
       + [JavaScript轉換追蹤標籤第3版的格式](/help/search-social-commerce/tracking/format-conversion-tag-jsv3.md)
       + [JavaScript轉換追蹤標籤第2版的格式](/help/search-social-commerce/tracking/format-conversion-tag-jsv2.md)
       + [影像轉換追蹤標籤的格式](/help/search-social-commerce/tracking/format-conversion-tag-image.md)
@@ -448,13 +455,6 @@ ht-degree: 2%
           + [從摘要產生的行銷活動資料張貼至廣告網路](/help/search-social-commerce/legacy-ui/campaign-management/inventory-feeds/propagated-data-post.md)
           + [停止庫存摘要資料的張貼工作](/help/search-social-commerce/legacy-ui/campaign-management/inventory-feeds/stop-job.md)
           + [從摘要產生的資料狀態](/help/search-social-commerce/legacy-ui/campaign-management/inventory-feeds/propagated-data-status.md)
-      + 使用唯一工作流程實作行銷活動、廣告和轉換{#special-workflows}
-        + [對潛在客戶實作 [!DNL Google Ads] 增強型轉換](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-enhanced-conversions-leads.md)
-        + [實作 [!DNL Google Ads] 動態搜尋廣告](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-dynamic-search-ads.md)
-        + [實作 [!DNL Google Ads] 最高成效行銷活動](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-performance-max-campaigns.md)
-        + [實作 [!DNL Google Ads] 購物行銷活動](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/google-shopping-campaigns.md)
-        + [實作離線轉換的 [!DNL Microsoft Advertising] 增強型轉換](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-enhanced-conversions.md)
-        + [實作 [!DNL Microsoft Advertising] 購物行銷活動](/help/search-social-commerce/legacy-ui/campaign-management/special-workflows/microsoft-shopping-campaigns.md)
       + [手動同步處理廣告網路資料](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/sync-network.md)
     + [將行銷活動指派至投資組合](/help/search-social-commerce/legacy-ui/campaign-management/campaign-assign-to-portfolio.md)
     + [從投資組合中移除行銷活動](/help/search-social-commerce/legacy-ui/campaign-management/campaign-remove-from-portfolio.md)
@@ -563,8 +563,6 @@ ht-degree: 2%
           + [刪除試算表報表摘要](/help/search-social-commerce/legacy-ui/reports/automation/spreadsheet-feeds/spreadsheet-feed-delete.md)
           + [試算表報表摘要設定](/help/search-social-commerce/legacy-ui/reports/automation/spreadsheet-feeds/spreadsheet-feed-settings.md)
         + [以FTP存取報表](/help/search-social-commerce/legacy-ui/reports/automation/ftp-reports.md)
-      + [歸因規則的計算方式](/help/search-social-commerce/reports/attribution-rules.md)
-      + [自訂報表常見問題集](/help/search-social-commerce/reports/faqs-report.md)
     + 通知 {#notifications}
       + [關於通知](/help/search-social-commerce/legacy-ui/notifications/notification-about.md)
       + [檢視您的通知](/help/search-social-commerce/legacy-ui/notifications/notification-view.md)

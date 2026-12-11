@@ -21,9 +21,9 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
 workflow-type: tm+mt
-source-wordcount: '277'
+source-wordcount: '281'
 ht-degree: 0%
 ---
 # 實作離線轉換的[!DNL Microsoft Advertising]增強型轉換
@@ -34,7 +34,7 @@ ht-degree: 0%
 
 在「搜尋」、「社交」和「Commerce」中，您可以：
 
-* 檢視您現有的離線轉換增強型轉換。
+* [在[!UICONTROL Other Networks]標籤上的[!UICONTROL Goals] > [!UICONTROL Conversions]中，檢視您現有的離線轉換增強型轉換](/help/search-social-commerce/goals/conversions/conversion-metrics-manage.md)。
 
   搜尋、社交和Commerce會每天在廣告商時區的05:00同步您現有的增強型轉換。
 
@@ -48,7 +48,7 @@ ht-degree: 0%
 
 1. [在 [!DNL Microsoft Advertising]](https://help.ads.microsoft.com/#apex/ads/en/60178)內設定增強的轉換目標。
 
-1. 視需要時常上傳第一方資料（包括雜湊電子郵件地址或電話號碼），以歸因於指定帳戶的轉換。 您可以在[搜尋、社交和Commerce](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/upload-data-offline-conversions.md)或[!DNL Microsoft Advertising]內完成此步驟。
+1. 視需要時常上傳第一方資料（包括雜湊電子郵件地址或電話號碼），以歸因於指定帳戶的轉換。 您可以在[搜尋、社交和Commerce](/help/search-social-commerce/goals/conversions/conversions-upload-offline-enhanced-conversions.md)或[!DNL Microsoft Advertising]內完成此步驟。
 
    * 在「搜尋」、「社交」和「Commerce」中，您可以下載[!DNL Microsoft Excel]格式的範本、輸入轉換資料並將檔案儲存在本機，然後上傳編輯的檔案。
 
@@ -58,4 +58,4 @@ ht-degree: 0%
 
 >[!MORELIKETHIS]
 >
->* [上傳離線轉換資料以進行增強型轉換](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/upload-data-offline-conversions.md)
+>* [上傳離線轉換資料以進行增強型轉換](/help/search-social-commerce/goals/conversions/conversions-upload-offline-enhanced-conversions.md)
