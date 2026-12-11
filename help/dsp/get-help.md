@@ -18,7 +18,7 @@ role_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 6d95caf72d11c404d866e8d091e1ffa89814ae73
+source-git-commit: ff82c17f10cd75720473c9c48bf500e28d6ea9ae
 workflow-type: tm+mt
 source-wordcount: '179'
 ht-degree: 0%
@@ -29,7 +29,7 @@ ht-degree: 0%
 
 ## 使用AI輔助聊天介面搜尋資訊
 
-請參閱[使用AI輔助聊天介面](/help/dsp/agent-chat.md)搜尋產品檔案。
+請參閱[使用AI輔助聊天介面](/help/dsp/ai-assistant/documentation-search.md)搜尋產品檔案。
 
 ## 開啟完整的使用手冊
 
@@ -38,14 +38,14 @@ ht-degree: 0%
 <!--
 ## Ask the Adobe Advertising community
 
-Look for answers to your questions in the [Adobe Advertising community forums](https://experienceleaguecommunities.adobe.com/t5/adobe-advertising/ct-p/adobe-advertising-cloud-community?profile.language=zh-Hant).
+Look for answers to your questions in the [Adobe Advertising community forums](https://experienceleaguecommunities.adobe.com/t5/adobe-advertising/ct-p/adobe-advertising-cloud-community).
 -->
 
 ## 連絡人[!DNL Adobe]
 
 若為產品或帳戶問題，請執行下列動作：
 
-* （具有自助服務合約的廣告商）在[https://experienceleague.adobe.com/home?lang=zh-Hant#support](https://experienceleague.adobe.com/home?lang=zh-Hant&support-tab=home#support)為您的組織開立票證。
+* （具有自助服務合約的廣告商）在[https://experienceleague.adobe.com/home#support](https://experienceleague.adobe.com/home?support-tab=home#support)為您的組織開立票證。
 
   針對產品，選取&quot;[!UICONTROL Advertising - DSP]&quot;。
 

@@ -13,9 +13,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: ae9c98046013fddda4d90b2e1fc7f678049e56d6
 workflow-type: tm+mt
-source-wordcount: '177'
+source-wordcount: '179'
 ht-degree: 0%
 ---
 # 直接在列中編輯設定
@@ -30,23 +30,20 @@ ht-degree: 0%
 
 1. 變更值：
 
-   * （清單中的選項）從清單中選取新選項。
+   * （清單中的選項）Select清單中的新選項。
 
-   * （任意格式值）變更值，然後按一下[套用]。**&#x200B;**
-
+   * （任意格式值）變更值，然後按一下[套用]。****
 
 ## （舊版UI）編輯列中的設定
+
+另請參閱「使用[複製並貼上]大量建立和編輯行銷活動資料[](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/copy-paste.md)」。
 
 1. 在儲存格內按一下，使其成為使用中。
 
 1. 變更值：
 
-   * （清單中的選項）從清單中選取新選項。
+   * （清單中的選項）Select清單中的新選項。
 
    * （日期）輸入新的日期，或按一下![行事曆](/help/search-social-commerce/assets/calendar.png "行事曆")開啟行事曆，然後[選取新的日期](/help/search-social-commerce/common-tasks/navigation-editing-selection/calendar.md)。
 
    * （任意格式值）輸入新值，然後按一下![儲存](/help/search-social-commerce/assets/select.png "儲存")或按&#x200B;**Enter**&#x200B;鍵。
-
-   >[!MORELIKETHIS]
-   >
-   >* [使用複製並貼上大量建立和編輯行銷活動資料](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/copy-paste.md)

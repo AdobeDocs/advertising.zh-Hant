@@ -8,7 +8,7 @@ product_v2:
 feature_v2:
   - id: d26a7c77-52b3-5c68-80ee-315aaaaee689
     internal-label: Search Alerts
-source-git-commit: 9be24f1fec8843d43a2e55c22d00957fae0c9a3a
+source-git-commit: 6477ff929fe6892d7d0610ca384392873499938f
 workflow-type: tm+mt
 source-wordcount: '1285'
 ht-degree: 0%
@@ -127,8 +127,8 @@ ht-degree: 0%
 
 | 章節 | 引數 | 說明 |
 |--- |--- |--- |
-|  | [!UICONTROL Alert name] | 警示的唯一名稱。 它必須至少包含五個字元。 |
-|  | [!UICONTROL What entity to monitor?] | （僅限新警報範本）要評估的實體型別： <i>[!UICONTROL Portfolio]</i>、<i>[!UICONTROL Campaign]</i>、<i>[!UICONTROL Ad Group]</i>、<i>[!UICONTROL Keyword]</i>、<i>[!UICONTROL Ad]</i>、<i>[!UICONTROL Account]</i>或<i>[!UICONTROL Product Group]</i>。 |
+| | [!UICONTROL Alert name] | 警示的唯一名稱。 它必須至少包含五個字元。 |
+| | [!UICONTROL What entity to monitor?] | （僅限新警報範本）要評估的實體型別： <i>[!UICONTROL Portfolio]</i>、<i>[!UICONTROL Campaign]</i>、<i>[!UICONTROL Ad Group]</i>、<i>[!UICONTROL Keyword]</i>、<i>[!UICONTROL Ad]</i>、<i>[!UICONTROL Account]</i>或<i>[!UICONTROL Product Group]</i>。 |
 | [!UICONTROL Alert me when] | \[定義的條件\] | 在[!UICONTROL Notify me]下指定的時間觸發警示的條件。 可用的欄會因圖元型別而異。 所有條件都使用布林函式AND連結，這表示必須符合所有指定的條件。<ul><li><p>若要定義條件，請執行下列動作：</p><ol><li><p>在[!UICONTROL Select Condition]功能表中，選取欄名稱。 選擇性地輸入文字字串以篩選欄名稱。</p></li><li><p>定義欄的條件：</p><ul><li><p>（沒有輸入欄位的條件）按一下第二個功能表旁的![向下箭頭](/help/search-social-commerce/assets/arrow-down-expand.png "向下箭頭")，然後選取要包含的每個值旁的核取方塊。</p></li><li><p>（包含輸入欄位的所有其他條件）從第二個選單Select運運算元，然後輸入適用的值。</p><p>例如，如果您已選取[!UICONTROL Clicks]欄，且只想傳回點按超過100次的列，請選取[!UICONTROL greater than]並在輸入欄位中輸入100。</p><p>根據資料型別，可用的運運算元可能包括<i>[!UICONTROL greater than]</i>、<i>[!UICONTROL less than]</i>、<i>[!UICONTROL equals]</i>、<i>[!UICONTROL contains]</i>、<i>[!UICONTROL doesn't contain]</i>、<i>[!UICONTROL starts with]</i>、<i>[!UICONTROL ends with]</i>、<i>[!UICONTROL no value]</i>、<i>[!UICONTROL has value]</i>、<i>[!UICONTROL before]</i>、<i>[!UICONTROL after]</i>或<i>[!UICONTROL no date]</i>。</p><p>若為支援的數值量度，您也可以選取[!UICONTROL increases by]或[!UICONTROL decreases by]來比較不同日期範圍的績效。 這些運運算元不適用於[!UICONTROL Budget]之類的屬性。 輸入正數金額，以識別至少該金額的增加或減少，然後選取下面描述的[!UICONTROL Date comparison format]。</p><p>**注意：**&#x200B;文字值不區分大小寫。 例如，如果您依名稱含有「貸款」的行銷活動進行篩選，結果可能包含「消費者貸款」和「貸款申請」。</p></li></ul></li></ol></li><li><p>若要新增其他條件，請按一下[!UICONTROL Add Condition]並在新列中定義條件。</p></li><li><p>若要移除條件，請按一下條件旁的![刪除](/help/search-social-commerce/assets/delete.png "刪除")。</p></li></ul> |
 | [!UICONTROL Alert me when] | [!UICONTROL Date comparison format] | （至少有一個條件使用[!UICONTROL increases by]或[!UICONTROL decreases by]時）如何表示所選期間與比較期間之間的變更：<ul><li><i>[!UICONTROL Variance(#)]</i> （預設值）：將變更表示為數值。 比較條件值會顯示#個字尾。</li><li><i>[!UICONTROL Percentage(%)]</i>：以百分比表示變更。 比較條件值會顯示%尾碼。</li></ul>選取的格式會套用至使用警示中日期比較的所有量度。 它不會影響其他條件。 變更格式不會轉換您輸入的值；請視需要複查並調整比較條件值。 |
 | [!UICONTROL Data Window] | [!UICONTROL Select date range] | 要評估警示條件的滾動日期範圍。 量度會在日期範圍內以彙總方式評估。 Select預設集，從&#x200B;*[!UICONTROL Yesterday]*&#x200B;到&#x200B;*[!UICONTROL Last 180 Days]*，或選取&#x200B;*[!UICONTROL Custom]*&#x200B;以指定[!UICONTROL Window length]和[!UICONTROL Starting from]位移。 自訂視窗是相對間隔，而不是固定的行事曆日期，並在警報執行時前進。<br><br>對於使用[!UICONTROL increases by]或[!UICONTROL decreases by]的條件，Search、Social和Commerce會自動選取相同長度的前一個比較期間。 例如，它會比較[!UICONTROL Last 7 Days]與[!UICONTROL Previous 7 Days]。 七天的自訂期間會與緊接該期間之前的七天進行比較。 |
