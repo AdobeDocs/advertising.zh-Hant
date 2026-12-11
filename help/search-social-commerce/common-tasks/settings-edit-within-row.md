@@ -32,11 +32,11 @@ ht-degree: 0%
 
    * （清單中的選項）Select清單中的新選項。
 
-   * （任意格式值）變更值，然後按一下[套用]。****
+   * （任意格式值）變更值，然後按一下[套用]。**&#x200B;**
 
 ## （舊版UI）編輯列中的設定
 
-另請參閱「使用[複製並貼上]大量建立和編輯行銷活動資料[](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/copy-paste.md)」。
+另請參閱「使用[複製並貼上]大量建立和編輯行銷活動資料[&#128279;](/help/search-social-commerce/legacy-ui/campaign-management/campaigns/copy-paste.md)」。
 
 1. 在儲存格內按一下，使其成為使用中。
 
