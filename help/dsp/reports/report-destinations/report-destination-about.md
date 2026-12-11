@@ -18,9 +18,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 6d95caf72d11c404d866e8d091e1ffa89814ae73
+source-git-commit: 8731ed75ef127c285618a232d247df931d0b7bcf
 workflow-type: tm+mt
-source-wordcount: '183'
+source-wordcount: '223'
 ht-degree: 3%
 ---
 # 關於報表目的地
@@ -31,8 +31,9 @@ ht-degree: 3%
 
 * [!DNL Amazon Simple Storage Service] ([!DNL S3])
 * FTP
-* SFTP
 * FTP SSL （測試版）
+* [!DNL Google Sheets]：儲存的目的地包含服務帳戶認證。 每個報表會分別指定其目標試算表和工作表，而報表表單會接受一個使用中的目標。 若要在[!DNL Google Data Studio]個儀表板中使用傳送的資料，請參閱「[在Google Data Studio中使用自訂報表資料](/help/dsp/reports/report-google-data-studio.md)」。
+* SFTP
 
 >[!NOTE]
 >

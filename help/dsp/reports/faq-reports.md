@@ -21,14 +21,26 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: a4042ccc2ff85513d35eb56cd514b8bac6ebf65e
+source-git-commit: 1a2f941788dd063406ba3e8d02a995be21b319b4
 workflow-type: tm+mt
-source-wordcount: 1336
+source-wordcount: '1443'
 ht-degree: 0%
-
 ---
-
 # 自訂報表常見問題集
+
+## [!DNL Google Sheets]個目的地已連線至[!DNL Google Data Studio]
+
+### DSP是否直接連線至[!DNL Google Data Studio]？
+
+不適用。 DSP會使用[!DNL Google Sheets]目的地傳送自訂報表資料給[!DNL Google Sheets]。 您可以使用試算表的原生[!DNL Google Sheets]聯結器將試算表連線至[!DNL Google Data Studio]。 請參閱「[在Google Data Studio中使用自訂報表資料](report-google-data-studio.md)」。
+
+### 新的DSP報表會立即重新整理我的儀表板嗎？
+
+DSP報告傳遞和[!DNL Google Data Studio]資料新鮮度是分開的。 檢查試算表中的最新資料，以及[!DNL Google Data Studio]中資料來源的時效性設定。
+
+### 我可以利用其他來源的資料來豐富報表資料嗎？
+
+是。 使用專用工作表進行DSP傳遞，並將擴充資料和公式保留在個別的工作表中。 請勿將不同的報表設定為寫入相同的傳遞工作表。
 
 ## 轉換報表
 

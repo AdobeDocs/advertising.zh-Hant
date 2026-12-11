@@ -24,9 +24,9 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 802a7afb95ac71689ec37131bb274af825781b0d
 workflow-type: tm+mt
-source-wordcount: '3975'
+source-wordcount: '3961'
 ht-degree: 0%
 ---
 # 自訂報表常見問題集
@@ -73,7 +73,7 @@ ht-degree: 0%
 +++
 
 +++由於季節性或市場變化，我的報表會顯示非典型資料。 一旦條件變更，這是否會影響出價？
-最佳化功能會每天為每個競標單位建立收入模型，以確保它能識別並立即回應趨勢，而且模型會合併長期歷史資料，以協助預測季節性績效。 產品組合的收入模型半衰期設定<!-- add link to glossary? -->也會決定最近收入資料的加權程度。 最佳實務是在非典型績效期間降低半衰期，但在調整收入模型後增加半衰期。 如果您有需要調整半衰期的問題，請聯絡您的Adobe客戶團隊。
+最佳化功能會每天為每個競標單位建立收入模型，以確保它能識別並立即回應趨勢，而且模型會合併長期歷史資料，以協助預測季節性績效。 產品組合的[收入模型半衰期](/help/search-social-commerce/glossary.md#q-r)設定也會決定最近收入資料的加權程度。 最佳實務是在非典型績效期間降低半衰期，但在調整收入模型後增加半衰期。 如果您有需要調整半衰期的問題，請聯絡您的Adobe客戶團隊。
 
 如果您不希望該期間的資料影響未來的出價，則可以選擇從模型中排除這些日期。 請聯絡您的Adobe客戶團隊以排除日期。
 +++
@@ -140,7 +140,7 @@ ht-degree: 0%
 以下是缺少點按資料的常見原因。
 
 | 原因 | 偵測/分析 | 解決方法 |
-|---|---|---|
+| --- | --- | --- |
 | 從廣告帳戶擷取點選資料的程式失敗。 | 沒有系統化的方式可偵測此問題，但您可能會注意到，即使廣告帳戶花費金錢，行銷活動仍不會顯示成本或點選資訊。 | 請連絡您的Adobe客戶團隊。<br><br>如果資料遺失超過24小時，則從成本預測中排除這些日期，直到擷取資料為止。 您的Adobe客戶團隊可以排除日期。 |
 | 廣告商與廣告網路之間的計費問題導致廣告帳戶無法花費。 | 沒有系統化的方式可偵測此問題，但您可能會注意到行銷活動未顯示成本或點選資訊。 | 如果您知道廣告帳戶因帳單問題而無法支出，請從成本預測中排除這些日期。 您的Adobe客戶團隊可以排除日期。 |
 
@@ -188,7 +188,7 @@ ht-degree: 0%
 
 *可能的解決方案或因應措施：*
 
-1. 確認報表或資料檢視中包含正確的欄。 如果無法新增正確的欄，您或您的Adobe帳戶團隊必須[讓轉換量度可用於報表](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/conversion-metric-edit-available.md)。
+1. 確認報表或資料檢視中包含正確的欄。 如果無法新增正確的欄，您或您的Adobe帳戶團隊必須[讓轉換量度可用於報表](/help/search-social-commerce/goals/conversions/conversion-metrics-manage.md)。
 
 1. 確認已在所有適用網頁上實施正確的轉換追蹤標籤。 如有必要，請要求您的Adobe帳戶團隊為每個適用的轉換追蹤標籤建立測試交易，並從Cookie擷取交易的詳細資料（例如`transactionid`和詳細資料） （例如`trackingid`、`clickid`等）。
 
@@ -216,7 +216,7 @@ ht-degree: 0%
 
 *可能的解決方案或因應措施：*
 
-1. 確認報表或資料檢視中包含正確的欄。 如果無法新增正確的欄，您或您的Adobe帳戶團隊必須[讓轉換量度可用於報表](/help/search-social-commerce/legacy-ui/admin/conversion-metrics/conversion-metric-edit-available.md)。
+1. 確認報表或資料檢視中包含正確的欄。 如果無法新增正確的欄，您或您的Adobe帳戶團隊必須[讓轉換量度可用於報表](/help/search-social-commerce/goals/conversions/conversion-metrics-manage.md)。
 
 1. 執行[!UICONTROL Portfolio Report]。 如果它是空的，則執行[!UICONTROL Campaign Report]和[!UICONTROL Search Engine Report]以檢視收入是否出現在這些報表中。 如果有，則行銷活動可能未指派給適當的投資組合。
 
@@ -313,7 +313,7 @@ ht-degree: 0%
 +++
 
 +++收入資料與Adobe Analytics中的資料不同
-請參閱[https://experienceleague.adobe.com/docs/advertising/integrations/analytics/data/data-variances.html?lang=zh-Hant](https://experienceleague.adobe.com/docs/advertising/integrations/analytics/data/data-variances.html?lang=zh-Hant).<!-- change link URL to relative link -->
+請參閱「[&#x200B; [!DNL Analytics] 與Adobe Advertising](/help/integrations/analytics/data-variances.md)之間的預期資料差異」。
 +++
 
 ## 特定報告
@@ -347,17 +347,17 @@ ht-degree: 0%
 +++報告輸出包含混合的日期範圍。
 如果摘要使用&quot;[!UICONTROL Daily]&quot;以外的任何資料彙總層級來彙總資料，您可能會看到不同的日期範圍。
 
-若要解決此問題，請更新試算表摘要，以包含每日彙總的資料。 此工作包括更新報告範本、使用該範本產生報告、使用該報告建立自訂[!DNL Microsoft Excel]範本，以及更新摘要設定以包括新的Excel範本。 如需詳細資訊，請參閱[編輯試算表報表摘要設定](/help/search-social-commerce/legacy-ui/reports/automation/spreadsheet-feeds/spreadsheet-feed-edit.md)。
+若要解決此問題，請更新試算表摘要，以包含每日彙總的資料。 此工作包括更新報告範本、使用該範本產生報告、使用該報告建立自訂[!DNL Microsoft Excel]範本，以及更新摘要設定以包括新的Excel範本。 如需詳細資訊，請參閱[管理試算表報表摘要](/help/search-social-commerce/reports/spreadsheet-feeds-manage.md)。
 +++
 
 +++試算表摘要會產生內部錯誤。
 如果您變更報表範本中的欄，但沒有相應地更新[!DNL Microsoft Excel]範本，就可能會發生此錯誤。
 
-若要解決此問題，請更新試算表摘要以包含新欄。 此工作包括更新報告範本、使用該範本產生報告、使用該報告建立自訂[!DNL Excel]範本，以及更新摘要設定以包括新的Excel範本。 如需詳細資訊，請參閱[編輯試算表報表摘要設定](/help/search-social-commerce/legacy-ui/reports/automation/spreadsheet-feeds/spreadsheet-feed-edit.md)。
+若要解決此問題，請更新試算表摘要以包含新欄。 此工作包括更新報告範本、使用該範本產生報告、使用該報告建立自訂[!DNL Excel]範本，以及更新摘要設定以包括新的Excel範本。 如需詳細資訊，請參閱[管理試算表報表摘要](/help/search-social-commerce/reports/spreadsheet-feeds-manage.md)。
 +++
 
 +++當我嘗試在[!DNL Excel]中開啟試算表摘要時，[!DNL Excel]報告「無法讀取的內容」錯誤，並且資料會從復原的內容中移除。
 當[!DNL Microsoft Excel]範本未依開始日期遞增順序排序資料時，試算表摘要可能會包含空白列。 特別是，[!DNL Excel]報告錯誤「Excel在&#39;&lt;*報告名稱*>.xlsx中找到無法讀取的內容」。 您要復原活頁簿的內容嗎？ 如果您信任此活頁簿的來源，請按一下[是]。 如果按一下「是」，您會收到下列訊息：「已移除記錄：/xl/worksheets/sheet1.xml零件中的儲存格資訊」，且試算表摘要包含空白列。
 
-若要解決此問題，請編輯與摘要相關的[!DNL Excel]範本，以依[!DNL Start date in Ascending (Oldest to Newest) order]排序資料，然後透過試算表摘要設定上傳更新的範本。 如需詳細資訊，請參閱&quot;[編輯試算表報表摘要](/help/search-social-commerce/legacy-ui/reports/automation/spreadsheet-feeds/spreadsheet-feed-edit.md)&quot;。
+若要解決此問題，請編輯與摘要相關的[!DNL Excel]範本，以依[!DNL Start date in Ascending (Oldest to Newest) order]排序資料，然後透過試算表摘要設定上傳更新的範本。 如需詳細資訊，請參閱[管理試算表報表摘要](/help/search-social-commerce/reports/spreadsheet-feeds-manage.md)。
 +++

@@ -27,9 +27,9 @@ topic_v2:
     internal-label: Measurement
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: e5b13eece252d5f0a86d86e0449dd13483c3665f
+source-git-commit: 8731ed75ef127c285618a232d247df931d0b7bcf
 workflow-type: tm+mt
-source-wordcount: '1745'
+source-wordcount: '1760'
 ht-degree: 0%
 ---
 # 關於自訂報表
@@ -45,6 +45,7 @@ ht-degree: 0%
 * [!DNL Amazon Simple Storage Service] ([!DNL S3])
 * FTP
 * FTP SSL <!-- (in beta) -->
+* [!DNL Google Sheets]
 * SFTP
 
 >[!NOTE]
@@ -94,7 +95,7 @@ ht-degree: 0%
 
   * **[!UICONTROL Geo]**：使用此預先填入的範本，依地理維度檢視關鍵量度。
 
-  * **[!UICONTROL Household Conversions]：**&#x200B;使用此報表來檢視根據IP位址的家庭層級檢視轉換，而非裝置/Cookie層級的檢視轉換。 使用見解來測量及最佳化行銷活動績效。 如需詳細資訊，請參閱[自訂報告](/help/dsp/reports/faq-reports.md)的常見問題集。 無法針對通用ID的位置使用資料。
+  * **[!UICONTROL Household Conversions]：**&#x200B;使用此報表來檢視根據IP位址的家庭層級檢視轉換，而非裝置/Cookie層級的檢視轉換。 使用見解來測量及最佳化行銷活動績效。 如需詳細資訊，請參閱[自訂報告](/help/dsp/reports/faq-reports.md)的常見問題集。 無法針對通用ID的位置使用資料。 此報表型別不支援[!DNL Google Sheets]目的地。
 
   * **[!UICONTROL Household Reach & Frequency]：**&#x200B;此報表可根據IP位址（而非裝置/Cookie層級），在家庭層級檢視跨廣告格式的單一維度的曝光數、觸及範圍和頻率。 運用見解來最佳化您的媒體組合、改善效能，並找出遞增觸及的機會。 如需詳細資訊，請參閱[自訂報告](/help/dsp/reports/faq-reports.md)的常見問題集。 無法針對通用ID的位置使用資料。
 
@@ -167,3 +168,4 @@ ht-degree: 0%
 >* [行銷活動管理檢視中的效能報告型別](/help/dsp/campaign-management/reports/campaign-reports-about.md)
 >* [可用的報告欄](/help/dsp/reports/report-columns.md)
 >* [關於報告目的地](/help/dsp/reports/report-destinations/report-destination-about.md)
+>* [在Google Data Studio中使用自訂報表資料](/help/dsp/reports/report-google-data-studio.md)

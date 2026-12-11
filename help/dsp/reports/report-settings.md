@@ -23,9 +23,9 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 6d95caf72d11c404d866e8d091e1ffa89814ae73
+source-git-commit: b792aa75283898f7cc82d69d43559af628b99883
 workflow-type: tm+mt
-source-wordcount: '1536'
+source-wordcount: '1709'
 ht-degree: 0%
 ---
 # 自訂報表設定
@@ -89,7 +89,7 @@ ht-degree: 0%
 
 若要套用一或多個篩選器，請執行下列動作：
 
-* 選取維度、選取運運算元（*等於*&#x200B;或&#x200B;*不等於*），然後選取適用的值。 例如，若要只傳回前段廣告的資料，請指定&quot;[!UICONTROL Ad Type equals Preroll]&quot;。
+* Select為維度，請選取運運算元（*等於*&#x200B;或&#x200B;*不等於*），然後選取適用的值。 例如，若要只傳回前段廣告的資料，請指定&quot;[!UICONTROL Ad Type equals Preroll]&quot;。
 * （選用）將其他條件新增至篩選器。
 * （選用）新增其他篩選器，每個篩選器一或多個條件。
 
@@ -97,9 +97,9 @@ ht-degree: 0%
 
 **[!UICONTROL Include data from Adobe Advertising SSC]：** （僅限[!UICONTROL Path to Conversion]、[!UICONTROL Path Length]和[!UICONTROL Time to Conversion]個報告）包含來自指定Advertising Search、Social和Commerce行銷活動之搜尋廣告點按資料。 選取此選項時：
 
-1. 使用&#x200B;**篩選依據[!UICONTROL SSC Account]**&#x200B;篩選器選取搜尋、社交和Commerce帳戶。
+1. 使用&#x200B;**篩選依據[!UICONTROL SSC Account]**&#x200B;篩選器Select搜尋、社交和Commerce帳戶。
 
-1. 使用&#x200B;**篩選依據[!UICONTROL SSC Campaign]**&#x200B;篩選器選取行銷活動。
+1. 使用&#x200B;**篩選依據[!UICONTROL SSC Campaign]**&#x200B;篩選器Select行銷活動。
 
    若要選取多個行銷活動，請按一下第二個和後續行銷活動的&#x200B;**[!UICONTROL Add Criteria]**。
 
@@ -188,7 +188,7 @@ ht-degree: 0%
 
 ## [!UICONTROL Add Report Destinations]節
 
-**[!UICONTROL Destination Type]：**&#x200B;傳送已完成報告和錯誤通知的位置。 儲存報表後，就無法變更目的地型別。
+**[!UICONTROL Destination Type]：**&#x200B;傳遞已完成報表資料的位置。 電子郵件目的地也會收到錯誤通知。 儲存報表後，就無法變更目的地型別。
 
 >[!NOTE]
 >
@@ -196,15 +196,17 @@ ht-degree: 0%
 
 * *[!UICONTROL None]：*&#x200B;不傳遞任何報告或通知。
 
-* *[!UICONTROL S3]：*&#x200B;若要將已完成的報告傳送至一或多個[!DNL Amazon Simple Storage Service] ([!DNL Amazon S3])位置，您必須在&#x200B;**[!UICONTROL Destination Name]**&#x200B;欄位中選取該位置。
-
-* *[!UICONTROL sFTP]：*&#x200B;若要將完成的報表傳送至一或多個SFTP位置，您必須在&#x200B;**[!UICONTROL Destination Name]**&#x200B;欄位中選取該位置。
+* *[!UICONTROL Email]：*&#x200B;若要指定電子郵件位址，以便在報告因錯誤而取消時，將已完成的報告或通知傳送至該位址。
 
 * *[!UICONTROL FTP]：*&#x200B;若要將完成的報表傳送至一或多個FTP位置，您必須在&#x200B;**[!UICONTROL Destination Name]**&#x200B;欄位中選取該位置。
 
 * *[!UICONTROL FTP SSL]（目前在Beta中）：*&#x200B;若要將完成的報表傳送至一或多個FTP SSL位置，您必須在&#x200B;**[!UICONTROL Destination Name]**&#x200B;欄位中選取該位置。
 
-* *[!UICONTROL Email]：*&#x200B;若要指定電子郵件位址，以便在報告因錯誤而取消時，將已完成的報告或通知傳送至該位址。
+* *[!UICONTROL Google Sheets]：*&#x200B;若要在[!DNL Google Sheets]中將報表資料傳遞至指定的試算表和工作表。 [!UICONTROL Household Conversions]報告不支援此選項。 請參閱下方的[[!UICONTROL Google Sheets]傳遞設定](#google-sheets-delivery)。
+
+* *[!UICONTROL S3]：*&#x200B;若要將已完成的報告傳送至一或多個[!DNL Amazon Simple Storage Service] ([!DNL Amazon S3])位置，您必須在&#x200B;**[!UICONTROL Destination Name]**&#x200B;欄位中選取該位置。
+
+* *[!UICONTROL sFTP]：*&#x200B;若要將完成的報表傳送至一或多個SFTP位置，您必須在&#x200B;**[!UICONTROL Destination Name]**&#x200B;欄位中選取該位置。
 
 **[!UICONTROL Email]：** （僅限電子郵件目的地型別）針對每個地址，輸入地址並按一下&#x200B;**+**。
 
@@ -221,6 +223,16 @@ ht-degree: 0%
   1. 返回報表設定，按一下&#x200B;**重新整理目的地名稱。**
 
      新目的地現在可從現有目的地的清單中使用，並且您可以選擇將其新增到報表。
+
+**[!UICONTROL GCP Key]：** （僅限[!UICONTROL Google Sheets]目的地型別）包含服務帳戶JSON認證的已儲存[!DNL Google Sheets]報告目的地的名稱。 目的地必須屬於與報表相同的DSP帳戶。
+
+* 若要使用現有的目的地，請從&#x200B;**[!UICONTROL GCP Key]**&#x200B;中選取其名稱。
+* 如果未列出已儲存的目的地，請按一下&#x200B;**[!UICONTROL Refresh GCP Keys]**。
+* 若要建立目的地，請按一下&#x200B;**[!UICONTROL Add New GCP Key]**，在新的瀏覽器分頁中開啟目的地表單。 請依照&quot;[建立報告目的地](/help/dsp/reports/report-destinations/report-destination-create.md)&quot;中的程式進行。 完成後，請返回報表並按一下&#x200B;**[!UICONTROL Refresh GCP Keys]**&#x200B;讓目的地可用。
+
+**[!UICONTROL Spreadsheet ID]：** （僅限[!UICONTROL Google Sheets]目的地型別）目標試算表的識別碼，也就是其[!DNL Google Sheets] URL中介於`/d/`和`/edit`之間的值。 請只輸入ID，不要輸入完整URL或工作表的`gid`值。 ID可包含1至128個字母、數字、連字型大小或底線。
+
+**[!UICONTROL Sheet Name]：** （僅限[!UICONTROL Google Sheets]目的地型別）要更新的現有工作表頁簽的確切名稱。 名稱為必要項，最多可包含100個字元。
 
 >[!MORELIKETHIS]
 >

@@ -20,9 +20,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: b0e8b6ae241735d4714ec7fe2eaf8f1898d57c93
+source-git-commit: d5a6146a6904947286f570f9acf0566b21d5b909
 workflow-type: tm+mt
-source-wordcount: '268'
+source-wordcount: '486'
 ht-degree: 0%
 ---
 # 報表目的地設定
@@ -60,6 +60,24 @@ ht-degree: 0%
 **[!UICONTROL Password]：**&#x200B;登入伺服器的密碼。
 
 **[!UICONTROL Path (Optional)]：**&#x200B;檔案上傳到的伺服器路徑。
+
+## [!UICONTROL Google Sheets] {#google-sheets}
+
+**[!UICONTROL Name]：**&#x200B;可協助您識別目的地的名稱。
+
+**[!UICONTROL GCP Key (JSON content)]：**&#x200B;用於報告傳遞的[!DNL Google Cloud]服務帳戶的完整JSON金鑰內容，而非檔案名稱或路徑。 金鑰必須是[!DNL Google]接受的有效服務帳戶金鑰。 當您儲存目的地時，DSP會使用[!DNL Google]驗證金鑰，但不會檢查報表目標試算表或工作表的存取權。
+
+展開&#x200B;**[!UICONTROL How to create a GCP key]**&#x200B;以取得啟用[!DNL Google Sheets API]、建立服務帳戶、下載其JSON金鑰，以及以&#x200B;*[!UICONTROL Editor]*&#x200B;形式與服務帳戶共用試算表的指示。
+
+使用服務帳戶電子郵件地址（JSON索引鍵中的`client_email`值）共用每個目標試算表，並授予編輯許可權。 如果您將金鑰取代為其他服務帳戶的憑證，則授予新服務帳戶存取連結報表使用的所有試算表的許可權。
+
+如果金鑰遭拒，請檢查JSON內容是否完整，並詢問您的[!DNL Google Cloud]管理員金鑰是否已停用、刪除或撤銷。 如果[!DNL Google]驗證逾時或無法使用，請再次嘗試儲存。
+
+>[!IMPORTANT]
+>
+>JSON金鑰包含私人憑證。 請勿將其納入報表、試算表或熒幕擷取畫面中。
+
+目的地只會儲存認證。 在[報表設定](/help/dsp/reports/report-settings.md#google-sheets-delivery)中指定目標試算表和工作表。 如需在[!DNL Google Data Studio]個儀表板中使用已傳遞資料的完整工作流程，請參閱「[在Google Data Studio中使用自訂報表資料](/help/dsp/reports/report-google-data-studio.md)」。
 
 ## [!UICONTROL S3]
 
