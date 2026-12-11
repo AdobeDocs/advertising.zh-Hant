@@ -49,7 +49,7 @@ ht-degree: 0%
 
    1. （選擇性） [建立子產品群組](/help/search-social-commerce/manage/product-groups-manage.md#product-group-create-child)。
 
-   1. （選用）建立包含[促銷行的[產品廣告](/help/search-social-commerce/manage/ads/ad-manage.md#ad-create)，以可能包含在廣告群組中的每個購物廣告](/help/search-social-commerce/manage/ads/ad-settings-microsoft-product.md)中。
+   1. （選用）建立包含[&#128279;](/help/search-social-commerce/manage/ads/ad-settings-microsoft-product.md)促銷行的[產品廣告](/help/search-social-commerce/manage/ads/ad-manage.md#ad-create)，以可能包含在廣告群組中的每個購物廣告中。
 
       Microsoft Advertising會動態產生每個廣告的廣告復本和登陸頁面URL。
 

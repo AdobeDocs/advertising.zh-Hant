@@ -40,7 +40,7 @@ ht-degree: 0%
       >
       >您的網域必須由[!DNL Google Ads]有機搜尋索引編制索引，才能定位。 此外，如果網域包含多種語言的頁面，而您想要鎖定所有頁面，請針對每種語言建立個別的行銷活動。
 
-      如果您未使用網站網域來鎖定您的廣告，請為每個廣告群組建立動態搜尋目標（請參閱步驟4）。 您可以個別建立目標[1}或使用[Bulksheets](/help/search-social-commerce/set-up/bulksheets/about.md)。](/help/search-social-commerce/targeting/dynamic-search-target-manage.md#auto-target-create)
+      如果您未使用網站網域來鎖定您的廣告，請為每個廣告群組建立動態搜尋目標（請參閱步驟4）。 您可以個別建立目標[&#128279;](/help/search-social-commerce/targeting/dynamic-search-target-manage.md#auto-target-create)1&rbrace;或使用[Bulksheets](/help/search-social-commerce/set-up/bulksheets/about.md)。
 
    1. 在[!UICONTROL Basic Settings]標籤上，將&#x200B;**[!UICONTROL Campaign Type]**&#x200B;設定為&#x200B;**[!UICONTROL Search Network Only]** （不是顯示網路）。
 
@@ -48,7 +48,7 @@ ht-degree: 0%
 
    1. （選擇性）在[!UICONTROL URL Options]標籤上設定行銷活動層級&#x200B;**[!UICONTROL Tracking Template]**，這會覆寫帳戶層級追蹤範本，但可以在較低層級覆寫。
 
-      （沒有伺服器端追蹤且使用Adobe Analytics的廣告商）若要將來自搜尋、社交和Commerce之資料摘要的追蹤加入[!DNL Analytics]，請將AMO ID追蹤程式碼新增至帳戶層級[!UICONTROL Landing Page Suffix]，這會將該程式碼附加至最終URL。 較低層級的尾碼會覆寫帳戶層級的尾碼，因此請將AMO ID納入任何覆寫尾碼中。 檢視 [!DNL Analytics]](/help/integrations/analytics/ids.md)使用的[Adobe Advertising ID。
+      （沒有伺服器端追蹤且使用Adobe Analytics的廣告商）若要將來自搜尋、社交和Commerce之資料摘要的追蹤加入[!DNL Analytics]，請將AMO ID追蹤程式碼新增至帳戶層級[!UICONTROL Landing Page Suffix]，這會將該程式碼附加至最終URL。 較低層級的尾碼會覆寫帳戶層級的尾碼，因此請將AMO ID納入任何覆寫尾碼中。 檢視 [!DNL Analytics]&#x200B;[&#128279;](/help/integrations/analytics/ids.md)使用的Adobe Advertising ID。
 
 1. [在行銷活動中建立廣告群組](/help/search-social-commerce/manage/ad-groups/ad-group-manage.md#ad-group-create)，包括以下步驟：
 

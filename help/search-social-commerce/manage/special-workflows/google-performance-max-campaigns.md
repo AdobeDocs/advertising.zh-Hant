@@ -45,7 +45,7 @@ ht-degree: 0%
 
    1. 指定第一個資產群組的設定，包括影像、標誌和選用的[!DNL YouTube]影片。 您可以上傳影像和標誌，或是從[!UICONTROL Asset Library]中選取；視訊可以輸入URL或從[!UICONTROL Asset Library]中選取視訊。
 
-      請參閱資產群組設定](/help/search-social-commerce/manage/campaigns/campaign-settings-google.md)的[說明，瞭解需求和規格。
+      請參閱資產群組設定[&#128279;](/help/search-social-commerce/manage/campaigns/campaign-settings-google.md)的說明，瞭解需求和規格。
 
    1. 視需要新增其他資產群組。
 
