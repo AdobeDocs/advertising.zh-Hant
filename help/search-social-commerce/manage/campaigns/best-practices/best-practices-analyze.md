@@ -16,9 +16,9 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 76a8d8b448441e4d7380ebc4f007aa8b5a2ab5f5
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
-source-wordcount: '255'
+source-wordcount: '240'
 ht-degree: 0%
 ---
 # 分析報告以精簡您的關鍵字和行銷活動設定
@@ -31,7 +31,7 @@ ht-degree: 0%
 
 * 保守地將網站排除在行銷活動之外，因為內容和市場變化可能會迅速改變網站流量的值。
 
-如需有關調整您的關鍵字和促銷活動設定的詳細資訊，請參閱「最佳化指南」中「產品組合」區段的「調整產品組合策略」，此指南可從「搜尋、社交和Commerce」中取得。<!-- verify convention for referencing Optimization Guide here -->
+如需有關調整您的關鍵字和促銷活動設定的詳細資訊，請參閱[監視和管理產品組合績效](/help/search-social-commerce/manage/portfolios/portfolio-monitor-manage-performance.md#growth-opportunities)。
 
 >[!TIP]
 >

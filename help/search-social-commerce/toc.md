@@ -13,9 +13,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 88213dbad1b6f889b39a9e2bcdd5aa7b839df4e3
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
-source-wordcount: '2398'
+source-wordcount: '2420'
 ht-degree: 2%
 ---
 # Advertising Search, Social, &amp; Commerce 指南 {#search-social-commerce}
@@ -80,14 +80,18 @@ ht-degree: 2%
   + [關於管理行銷活動和產品組合](/help/search-social-commerce/manage/manage-about.md)
   + 產品組合 {#portfolios}
     + [關於投資組合](/help/search-social-commerce/manage/portfolios/portfolio-about.md)
-    + [管理投資組合群組](/help/search-social-commerce/manage/portfolios/portfolio-group-manage.md)
+    + [啟動及管理產品組合概覽](/help/search-social-commerce/manage/portfolios/portfolio-launch-manage.md)
     + [建立投資組合](/help/search-social-commerce/manage/portfolios/portfolio-create.md)
     + [複製投資組合](/help/search-social-commerce/manage/portfolios/portfolio-duplicate.md)
     + [編輯投資組合詳細資訊](/help/search-social-commerce/manage/portfolios/portfolio-edit.md)
     + [使用大量工作表檔案大量編輯投資組合設定](/help/search-social-commerce/manage/portfolios/portfolio-bulksheets.md)
     + [重新命名投資組合](/help/search-social-commerce/manage/portfolios/portfolio-rename.md)
-    + [變更投資組合的狀態](/help/search-social-commerce/manage/portfolios/portfolio-change-status.md)
     + [Portfolio設定](/help/search-social-commerce/manage/portfolios/portfolio-settings.md)
+    + [建立投資組合績效的基準](/help/search-social-commerce/manage/portfolios/portfolio-establish-baseline.md)
+    + [變更投資組合的狀態](/help/search-social-commerce/manage/portfolios/portfolio-change-status.md)
+    + [監控和管理產品組合績效](/help/search-social-commerce/manage/portfolios/portfolio-monitor-manage-performance.md)
+    + [產品組合的自動化競標週期](/help/search-social-commerce/manage/portfolios/portfolio-automated-bid-cycles.md)
+    + [管理投資組合群組](/help/search-social-commerce/manage/portfolios/portfolio-group-manage.md)
     + [從[!UICONTROL Portfolios]檢視執行並下載模擬](/help/search-social-commerce/manage/portfolios/portfolio-create-simulation.md)
     + [在[!UICONTROL Portfolios]檢視中檢視效能圖表](/help/search-social-commerce/manage/portfolios/portfolio-view-performance-graph.md)
     + [檢視投資組合績效詳細資料](/help/search-social-commerce/manage/portfolios/portfolio-details.md)

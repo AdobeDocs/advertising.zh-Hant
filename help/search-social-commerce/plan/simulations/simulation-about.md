@@ -24,9 +24,9 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 157c45d4939eff028543a0181397a59e6346309e
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
-source-wordcount: '1241'
+source-wordcount: '1245'
 ht-degree: 0%
 ---
 # 關於模擬
@@ -136,7 +136,7 @@ When the portfolio has a daily budget, you can optionally change the portfolio's
 
 在下列情況下監視模擬報告：
 
-* 在您啟動產品組合以透過對應的產品組合設定來預估可預期的效能之前，請至少使用兩週的資料。 如果模擬結果顯示效能低於您根據所包含行銷活動的歷史資料所預期的效能，請在啟動產品組合之前調查並解決問題。
+* 在啟動投資組合之前，[建立效能基準](/help/search-social-commerce/manage/portfolios/portfolio-establish-baseline.md)以透過對應的投資組合設定來預估預期的效能；至少使用兩週的資料。 如果模擬結果顯示效能低於您根據所包含行銷活動的歷史資料所預期的效能，請在啟動產品組合之前調查並解決問題。
 
 * 在投資組合發生任何重大變更後（例如新增行銷活動或變更目標）。 如果您變更投資組合的模型開始日期、轉換量度的權重，或目標的點按值，則等到第二天17:00 PST之後再執行模擬，此時有更新的成本和收入模型可用。
 

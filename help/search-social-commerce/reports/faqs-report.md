@@ -24,9 +24,9 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 802a7afb95ac71689ec37131bb274af825781b0d
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
-source-wordcount: '3961'
+source-wordcount: '3948'
 ht-degree: 0%
 ---
 # 自訂報表常見問題集
@@ -75,7 +75,7 @@ ht-degree: 0%
 +++由於季節性或市場變化，我的報表會顯示非典型資料。 一旦條件變更，這是否會影響出價？
 最佳化功能會每天為每個競標單位建立收入模型，以確保它能識別並立即回應趨勢，而且模型會合併長期歷史資料，以協助預測季節性績效。 產品組合的[收入模型半衰期](/help/search-social-commerce/glossary.md#q-r)設定也會決定最近收入資料的加權程度。 最佳實務是在非典型績效期間降低半衰期，但在調整收入模型後增加半衰期。 如果您有需要調整半衰期的問題，請聯絡您的Adobe客戶團隊。
 
-如果您不希望該期間的資料影響未來的出價，則可以選擇從模型中排除這些日期。 請聯絡您的Adobe客戶團隊以排除日期。
+如果您不希望該期間的資料影響未來的出價，則您可以[從模型中排除這些日期](/help/search-social-commerce/manage/portfolios/portfolio-about.md#exclude-model-dates)。
 +++
 
 +++我可以建立特定帳戶屬性量度（例如[!UICONTROL Device]或[!UICONTROL Objective Name]）的報告嗎？

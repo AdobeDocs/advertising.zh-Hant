@@ -22,7 +22,7 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 76a8d8b448441e4d7380ebc4f007aa8b5a2ab5f5
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
 source-wordcount: '886'
 ht-degree: 0%
@@ -95,7 +95,7 @@ ht-degree: 0%
       >
       >搜尋、Social和Commerce仍會追蹤和報告未指派給產品組合的促銷活動的資料，但不會為他們提供最佳化。
 
-   1. 在足夠的資料可用來建立基準後，團隊可以[將產品組合狀態變更為最佳化](/help/search-social-commerce/manage/portfolios/portfolio-change-status.md) — 讓Search、Social和Commerce根據產品組合型別和行銷活動競標策略，將產品組合的競標、預算和/或競標策略目標最佳化。
+   1. 在有足夠的資料可[建立基準](/help/search-social-commerce/manage/portfolios/portfolio-establish-baseline.md)後，團隊可以[將產品組合狀態變更為最佳化](/help/search-social-commerce/manage/portfolios/portfolio-change-status.md) — 讓Search、Social和Commerce根據產品組合型別和行銷活動競標策略，最佳化產品組合的競標、預算和/或競標策略目標。
 
    如需最佳化支援和產品組合狀態，請參閱&quot;[關於產品組合](/help/search-social-commerce/manage/portfolios/portfolio-about.md)&quot;。
 

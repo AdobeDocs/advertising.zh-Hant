@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Search optimization
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: f2335fa20fd8685b13b5bcebe63c21c7e3600551
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
 source-wordcount: '1020'
 ht-degree: 0%
@@ -41,7 +41,7 @@ ht-degree: 0%
 
 * 兩個環圈圖，顯示支出與預期收入，或按投資組合的點按分佈1\)目前支出目標及2\)提議支出目標。
 
-* 每個產品組合的長條圖，顯示當您維護所有選定產品組合或建議的總支出目標的目前總每日支出目標時，建議的每日支出（成本）和預測的收入分佈或點按分佈。 您可以選擇將建議的支出目標套用至選取的投資組合，這會影響下一個競標執行週期的競標。
+* 每個產品組合的長條圖，顯示當您維護所有選定產品組合或建議的總支出目標的目前總每日支出目標時，建議的每日支出（成本）和預測的收入分佈或點按分佈。 您可以選擇將建議的支出目標套用至選取的投資組合，這會影響[下一個競標執行週期](/help/search-social-commerce/manage/portfolios/portfolio-automated-bid-cycles.md)的競標。
 
 ## 可用動作
 
@@ -59,13 +59,13 @@ ht-degree: 0%
 
    1. 按一下&#x200B;**[!UICONTROL Select Objective]**。
 
-   1. 選取投資組合目標。
+   1. Select產品組合目標。
 
-   1. 選取貨幣。
+   1. Select貨幣。
 
-   1. （選用）選取產品組合支出策略以進一步篩選產品組合清單。
+   1. （選用） Select產品組合支出策略，可進一步篩選產品組合清單。
 
-   1. 選取每個要包含的投資組合旁的核取方塊。
+   1. Select每個要納入的投資組合旁的核取方塊。
 
       只會列出具有所選引數的已最佳化和作用中產品組合。
 
@@ -87,13 +87,13 @@ ht-degree: 0%
 
 1. 使用所選產品組合的目前合併預算檢視資料：
 
-   1. 選取投資組合目標。
+   1. Select產品組合目標。
 
-   1. 選取貨幣。
+   1. Select貨幣。
 
-   1. （選用）選取產品組合支出策略以進一步篩選產品組合清單。
+   1. （選用） Select產品組合支出策略，可進一步篩選產品組合清單。
 
-   1. 選取每個要包含的投資組合旁的核取方塊。 若要選取所有投資組合，請選取[!UICONTROL Portfolios]旁的核取方塊。
+   1. Select每個要納入的投資組合旁的核取方塊。 若要選取所有投資組合，請選取[!UICONTROL Portfolios]旁的核取方塊。
 
       只會列出具有所選引數的已最佳化和作用中產品組合。
 
@@ -116,7 +116,7 @@ ht-degree: 0%
 
 1. [針對一或多個具有每日預算的產品組合產生支出建議報告](#spend-recommendations-generate)。
 
-1. 選取您要套用建議支出目標之每個投資組合旁的核取方塊。 若要選取所有投資組合，請選取&#x200B;**[!UICONTROL Select All Recommendations]**&#x200B;旁的核取方塊。
+1. Select勾選您要套用建議支出目標之每個產品組合旁的核取方塊。 若要選取所有投資組合，請選取&#x200B;**[!UICONTROL Select All Recommendations]**&#x200B;旁的核取方塊。
 
 1. 按一下&#x200B;**[!UICONTROL Apply Selected Recommendations]**。
 
@@ -133,7 +133,7 @@ ht-degree: 0%
 
 1. [針對一或多個具有每日預算的產品組合產生支出建議報告](#spend-recommendations-generate-legacy)。
 
-1. 選取您要套用建議支出目標之每個投資組合旁的核取方塊。 若要選取所有投資組合，請選取&#x200B;**[!UICONTROL Select All Recommendations]**&#x200B;旁的核取方塊。
+1. Select勾選您要套用建議支出目標之每個產品組合旁的核取方塊。 若要選取所有投資組合，請選取&#x200B;**[!UICONTROL Select All Recommendations]**&#x200B;旁的核取方塊。
 
 1. 按一下&#x200B;**[!UICONTROL Apply Selected Recommendations]**。
 
