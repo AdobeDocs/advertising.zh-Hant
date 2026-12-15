@@ -20,19 +20,21 @@ topic_v2:
     internal-label: Search optimization
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 157c45d4939eff028543a0181397a59e6346309e
+source-git-commit: 18a22fe3c29c3c318a18956dab68dd26514cf0e8
 workflow-type: tm+mt
-source-wordcount: '48'
+source-wordcount: '61'
 ht-degree: 0%
 ---
 # （新UI） Portfolio設定
 
 *Beta功能*
 
+如需產品組合型別的說明以及競標策略的最佳化支援，請參閱&quot;[關於產品組合](portfolio-about.md#optimization-by-bid-strategy)&quot;。
+
 如需產品組合設定的詳細資訊，請參閱最佳化指南，此指南可在Search、Social和Commerce中取得。
 
 >[!MORELIKETHIS]
 >
 >* [建立投資組合](portfolio-create.md)
->* [&#x200B; （新使用者介面）編輯投資組合](portfolio-edit.md)
+>* [ （新使用者介面）編輯投資組合](portfolio-edit.md)
 >* [關於投資組合](portfolio-about.md)
