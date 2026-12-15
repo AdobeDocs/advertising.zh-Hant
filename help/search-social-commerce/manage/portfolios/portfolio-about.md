@@ -65,7 +65,7 @@ ht-degree: 0%
 
 搜尋、Social和Commerce會使用點按和轉換資料，針對產品組合型別和行銷活動競標策略建立績效模型並最佳化產品組合競標、行銷活動預算和競標策略目標。 精確的追蹤和完整的轉換資料對於這些模型至關重要。
 
-如需追蹤選項，請參閱[關於搜尋、社交和Commerce的追蹤](/help/search-social-commerce/tracking/tracking-about.md)。 如需透過整合提供的轉換和歸因資料，請參閱「[ [!DNL Analytics for Advertising]](/help/integrations/analytics/overview.md)概述」和「[ Adobe Advertising與 [!DNL Adobe Customer Journey Analytics]](/help/integrations/customer-journey-analytics/overview.md)整合概述」。
+如需追蹤選項，請參閱[關於搜尋、社交和Commerce的追蹤](/help/search-social-commerce/tracking/tracking-about.md)。 如需透過整合提供的轉換和歸因資料，請參閱「[&#x200B; [!DNL Analytics for Advertising]](/help/integrations/analytics/overview.md)概述」和「[&#x200B; Adobe Advertising與 [!DNL Adobe Customer Journey Analytics]](/help/integrations/customer-journey-analytics/overview.md)整合概述」。
 
 ## 最佳化層級和競標策略支援 {#optimization-by-bid-strategy}
 
@@ -246,7 +246,7 @@ Portfolio層級預測（稱為&#x200B;*模擬*）會估計支出與業務目標�
 
 ## [!UICONTROL Portfolios]檢視
 
-[!UICONTROL Portfolios]檢視會列出篩選檢視中的所有現有投資組合，其中包含可自訂的效能資料。 您可以[自訂檢視表](/help/search-social-commerce/common-tasks/data-views/custom-default-views-manage.md)中的欄，並從工具列](/help/search-social-commerce/common-tasks/data-views/ad-hoc-settings/column-filter-apply-from-toolbar.md)或[欄標題](/help/search-social-commerce/common-tasks/data-views/ad-hoc-settings/column-filter-apply-from-column-heading.md)篩選資料以包含特定投資組合[。
+[!UICONTROL Portfolios]檢視會列出篩選檢視中的所有現有投資組合，其中包含可自訂的效能資料。 您可以[自訂檢視表](/help/search-social-commerce/common-tasks/data-views/custom-default-views-manage.md)中的欄，並從工具列[&#128279;](/help/search-social-commerce/common-tasks/data-views/ad-hoc-settings/column-filter-apply-from-toolbar.md)或[欄標題](/help/search-social-commerce/common-tasks/data-views/ad-hoc-settings/column-filter-apply-from-column-heading.md)篩選資料以包含特定投資組合。
 
 ### 可用動作 {#available-actions}
 
