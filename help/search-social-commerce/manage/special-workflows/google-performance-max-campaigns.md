@@ -25,7 +25,7 @@ ht-degree: 0%
 
 在[!DNL Google Ads]個最高成效行銷活動中，您未設定廣告群組、廣告或關鍵字。 反之，在行銷活動設定中，您需指定一或多個資產群組，包括標題、說明、以及上傳的影像、標誌和[!DNL YouTube videos]。 [!DNL Google Ads]會自動結合資產，以根據頻道（例如[!DNL YouTube]、[!DNL Gmail]或[!DNL Search]）提供廣告。
 
-您現在可以在[!UICONTROL Manage] > [!UICONTROL Campaigns]檢視中，檢視現有的最高成效行銷活動，以表格和趨勢圖表格式呈現成效資料。 行銷活動層級的成效資料也可在報告和Adobe Analytics中使用（適用於具有[Analytics整合](/help/integrations/analytics/overview.md)的廣告商）。 資產群組效能資料可在「[[!UICONTROL Google Asset Group Performance Report]](/help/search-social-commerce/reports/management/specialty/google-asset-group-performance-report.md)」中使用。 若要在[!DNL Analytics]中檢視最高成效行銷活動的績效資料，行銷活動必須使用[升級的AMO ID追蹤代碼](https://experienceleague.adobe.com/zh-hant/docs/analytics/components/dimensions/amo-id#dimension-items) （追蹤行銷活動ID和廣告群組ID）。
+您現在可以在[!UICONTROL Manage] > [!UICONTROL Campaigns]檢視中，檢視現有的最高成效行銷活動，以表格和趨勢圖表格式呈現成效資料。 行銷活動層級的成效資料也可在報告和Adobe Analytics中使用（適用於具有[Analytics整合](/help/integrations/analytics/overview.md)的廣告商）。 資產群組效能資料可在「[[!UICONTROL Google Asset Group Performance Report]](/help/search-social-commerce/reports/management/specialty/google-asset-group-performance-report.md)」中使用。 若要在[!DNL Analytics]中檢視最高成效行銷活動的績效資料，行銷活動必須使用[升級的AMO ID追蹤代碼](https://experienceleague.adobe.com/en/docs/analytics/components/dimensions/amo-id#dimension-items) （追蹤行銷活動ID和廣告群組ID）。
 
 >[!NOTE]
 >
@@ -45,7 +45,7 @@ ht-degree: 0%
 
    1. 指定第一個資產群組的設定，包括影像、標誌和選用的[!DNL YouTube]影片。 您可以上傳影像和標誌，或是從[!UICONTROL Asset Library]中選取；視訊可以輸入URL或從[!UICONTROL Asset Library]中選取視訊。
 
-      請參閱資產群組設定[&#128279;](/help/search-social-commerce/manage/campaigns/campaign-settings-google.md)的說明，瞭解需求和規格。
+      請參閱資產群組設定](/help/search-social-commerce/manage/campaigns/campaign-settings-google.md)的[說明，瞭解需求和規格。
 
    1. 視需要新增其他資產群組。
 

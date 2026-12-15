@@ -8,9 +8,9 @@ product_v2:
 feature_v2:
   - id: d26a7c77-52b3-5c68-80ee-315aaaaee689
     internal-label: Search Alerts
-source-git-commit: 6477ff929fe6892d7d0610ca384392873499938f
+source-git-commit: 6254e9c53aecc39b28ce288927d3647655f84f1a
 workflow-type: tm+mt
-source-wordcount: '1285'
+source-wordcount: '1867'
 ht-degree: 0%
 ---
 # （新UI）管理自訂警報
@@ -26,6 +26,33 @@ ht-degree: 0%
 * 警示列在[!UICONTROL Custom Alert Templates]面板的[!UICONTROL Triggered Alerts]標籤中。<!-- Not available as of 5/22 for alerts triggered the day before:  A downloadable report is available for ten days after the alert is triggered. -->
 
 <!-- This doesn't seem to be true as of 5/22 -- check on this behavior:    * The alert is listed in the [!UICONTROL Notifications] center in the applicable entity view, which is available from the right toolbar. Notifications remain in the [!UICONTROL Notifications] center unless you delete them or mark them as read. -->
+
+## 範例使用案例
+
+使用下列範例來找出效能問題和帳戶設定差距。 將範例臨界值取代為您的企業適當的值，然後選取代表您目標的轉換量度。
+
+[!UICONTROL Alert me when]下可用的欄位取決於廣告商和在[!UICONTROL What entity to monitor?]下選取的實體。 僅使用該實體可用的欄和運運算元。 針對CPA、ROI或追蹤比率等計算量度，請選取現有量度，或先[建立自訂量度](/help/search-social-commerce/common-tasks/custom-metrics/custom-metric-create.md)，並確認其出現在條件清單中。 您不能在警示條件中直接輸入公式。
+
+使用AND聯結警示中的所有條件。 若要在符合多個條件的任何一個時觸發警報，請為每個條件建立個別的警報範本。
+
+在下列運算式中，*X*&#x200B;代表您的臨界值，*轉換*&#x200B;代表您選取的轉換量度。 運算式會摘要要在UI中選取的條件；它們不是要輸入的公式。
+
+| 使用案例 | 要監視的實體 | 條件和資料視窗範例 | 用途 |
+|---|---|---|---|
+| 高CPA或低ROI | [!UICONTROL Campaign]或[!UICONTROL Ad Group] | CPA `>` *X*<br>&#x200B;個別警報： ROI `<` *X*<br>&#x200B;視窗： [!UICONTROL Last 7 Days]或其他具有足夠轉換數的範圍。 比對每個臨界值與所選量度的定義和單位。 | 識別不符合效率目標的行銷活動或廣告群組。 對於沒有轉換的支出，請使用「沒有轉換的高成本」範例，而不是使用零分母的CPA比率。 |
+| 不需轉換的高成本 | [!UICONTROL Campaign]或[!UICONTROL Ad Group] | [!UICONTROL Cost] `>` *X*&#x200B;和&#x200B;*轉換* `= 0`<br>視窗： [!UICONTROL Last 7 Days]。 | 識別未產生所需轉換的支出。 |
+| 適用於品牌流量的高CPC | [!UICONTROL Campaign]、[!UICONTROL Ad Group]或[!UICONTROL Keyword] | [!UICONTROL CPC] `>` *X*&#x200B;和名稱`contains "brand"`<br>視窗： [!UICONTROL Last 7 Days]。 以您的品牌命名慣例或可用的標籤分類條件來取代名稱條件。 | 識別您的品牌流量所增加的點選成本。 使用能可靠區分品牌流量的命名慣例或標籤。 |
+| 關鍵字點選次數不進行轉換 | [!UICONTROL Keyword] | [!UICONTROL Clicks] `>` *X*&#x200B;和&#x200B;*轉換* `= 0`<br>視窗： [!UICONTROL Last 7 Days]。 | 識別吸引點按的關鍵字，而不會產生所需的轉換。 |
+| 沒有點按的關鍵字曝光次數 | [!UICONTROL Keyword] | [!UICONTROL Impressions] `>` *X*&#x200B;和[!UICONTROL Clicks] `= 0`<br>視窗： [!UICONTROL Last 7 Days]。 | 識別具有曝光但沒有點進活動的關鍵字。 |
+| 無成本的廣告印象 | [!UICONTROL Ad] | [!UICONTROL Impressions] `>` *X*&#x200B;和[!UICONTROL Cost] `= 0`<br>視窗： [!UICONTROL Last 7 Days]。 | 識別有曝光次數但沒有記錄成本的廣告。 檢閱點按次數和點進率，以評估參與情形。 |
+| 無花費的作用中行銷活動 | [!UICONTROL Campaign] | [!UICONTROL Status] `= active`和[!UICONTROL Cost] `= 0`<br>視窗： [!UICONTROL Yesterday]。 | 識別未預期的閒置狀態。 視需要調查傳遞、核准、預算、帳單和資料同步處理。 |
+| 沒有轉換的有效行銷活動 | [!UICONTROL Campaign] | 轉換量較低的行銷活動有[!UICONTROL Status] `= active`和&#x200B;*轉換* `= 0`<br>視窗： [!UICONTROL Yesterday]或[!UICONTROL Last 7 Days]。 | 識別可能的傳遞、網站或追蹤問題。 在得出結論之前，請先檢閱流量和一般轉換量。 |
+| Adobe Analytics例項與點按數的比率偏低 | [!UICONTROL Campaign] | 執行個體與點按數的比率`< 0.5`和[!UICONTROL Clicks] `> 0`<br>視窗： [!UICONTROL Yesterday]。 首先使用可用的[!DNL Analytics]執行個體量度建立`instances / clicks`的自訂數值量度。 | 標幟低於50%的比率以進行調查。 使用實際匯入的量度名稱，並確認自訂量度可作為警報條件使用。 |
+| 無Adobe Analytics頁面檢視 | [!UICONTROL Campaign] | 頁面檢視`= 0`<br>視窗： [!UICONTROL Yesterday]。 需要匯入的[!DNL Analytics]頁面檢視量度才能作為警示條件。 | 識別沒有記錄頁面檢視的行銷活動。 審查流量和資料可用性，以區分非使用狀態與可能的網站或追蹤問題。 |
+| 沒有產品組合的作用中行銷活動 | [!UICONTROL Campaign] | [!UICONTROL Status] `= active`和[!UICONTROL Portfolio] `=` [!UICONTROL unassigned]。 | 識別可能需要指派至產品組合的促銷活動。 檢閱缺少指派是否為刻意的。 |
+| 無標籤的作用中行銷活動 | [!UICONTROL Campaign] | [!UICONTROL Status] `= active`和標籤分類`=` [!UICONTROL unassigned]。 需要可以使用分類欄和運運算元。 | 識別可能導致報表分段不完整的遺漏標籤。 為您需要獨立檢查的每個分類建立個別的範本。 |
+
+例如，使用轉換或[!DNL Analytics]量度的範例，可在選擇資料視窗和通知時間時，允許正常的報告和歸因延遲。 警報會識別相符條件，但不會建立問題的原因。
 
 ## [!UICONTROL Custom Alerts]檢視
 
