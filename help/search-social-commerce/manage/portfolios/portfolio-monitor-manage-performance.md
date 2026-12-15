@@ -210,7 +210,7 @@ Portfolio模擬會估計目前支出目標以及較低和較高目標時的預�
 
 使用&quot;[[!UICONTROL Geo Distribution Report]](/help/search-social-commerce/reports/management/basic-advanced/geo-distribution-report.md)&quot;來識別轉換效能較佳的區域。 例如，如果行銷活動在加利福尼亞的轉換率大幅提高，請考慮針對該地區進行更聚焦的目標定位。
 
-使用行銷活動設定更新地理目標，並在支援時使用廣告群組設定。 適用的廣告群組設定會覆寫行銷活動設定。 請參閱&quot;管理行銷活動](/help/search-social-commerce/manage/campaigns/campaign-manage.md)&quot;。[
+使用行銷活動設定更新地理目標，並在支援時使用廣告群組設定。 適用的廣告群組設定會覆寫行銷活動設定。 請參閱&quot;管理行銷活動[&#128279;](/help/search-social-commerce/manage/campaigns/campaign-manage.md)&quot;。
 
 >[!CAUTION]
 >

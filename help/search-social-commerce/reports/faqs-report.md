@@ -313,7 +313,7 @@ ht-degree: 0%
 +++
 
 +++收入資料與Adobe Analytics中的資料不同
-請參閱「[ [!DNL Analytics] 與Adobe Advertising](/help/integrations/analytics/data-variances.md)之間的預期資料差異」。
+請參閱「[&#x200B; [!DNL Analytics] 與Adobe Advertising](/help/integrations/analytics/data-variances.md)之間的預期資料差異」。
 +++
 
 ## 特定報告
