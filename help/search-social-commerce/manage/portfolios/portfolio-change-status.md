@@ -10,7 +10,7 @@ feature_v2:
     internal-label: Search Portfolios
   - id: ae57d55f-b168-5358-b114-c3974b1b3d77
     internal-label: Search Optimization
-source-git-commit: 157c45d4939eff028543a0181397a59e6346309e
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
 source-wordcount: '457'
 ht-degree: 0%
@@ -43,7 +43,7 @@ ht-degree: 0%
 
    * 若要最佳化（啟動）使用中的產品組合：
 
-     1. 選取&#x200B;**[!UICONTROL Optimized]**。
+     1. Select **[!UICONTROL Optimized]**。
 
      1. 在確認訊息中，按一下&#x200B;**[!UICONTROL Update]**。
 
@@ -52,7 +52,7 @@ ht-degree: 0%
      >[!NOTE]
      >
      >* 只有當產品組合已處於作用中狀態，且包含至少一個有效行銷活動，且包含至少一個有效廣告和關鍵字/刊登位置時，您才能將狀態變更為最佳化。
-     >* 在將狀態變更為最佳化之前，您必須在廣告商的網頁中實作轉換追蹤標籤。 此外，最佳實務是執行基準線分析。
+     >* 在將狀態變更為最佳化之前，您必須在廣告商的網頁中實作轉換追蹤標籤。 此外，最佳實務是[執行基準線分析](portfolio-establish-baseline.md)。
      >* 當您啟動新的產品組合時，請確定開始日期是今天或以後。
      >* 避免在最佳化後的第一個星期變更產品組合，即使效能不穩定。
      >* 搜尋、Social和Commerce開始最佳化產品組合後，請讓它管理所有未來的行銷活動預算和（適用時）競標變更（適用時）。 搜尋、社交和Commerce將會覆寫您在廣告網路內所做的任何變更。
@@ -83,5 +83,5 @@ ht-degree: 0%
 >[!MORELIKETHIS]
 >
 >* [建立投資組合](portfolio-create.md)
->* [&#x200B; （新使用者介面）編輯投資組合](portfolio-edit.md)
+>* [ （新使用者介面）編輯投資組合](portfolio-edit.md)
 >* [關於投資組合](portfolio-about.md)

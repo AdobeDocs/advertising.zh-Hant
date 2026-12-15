@@ -26,9 +26,9 @@ topic_v2:
     internal-label: Insights
   - id: ebef6e6f-6552-40b6-b842-0c5256698a4e
     internal-label: Predictive modeling
-source-git-commit: 6d95caf72d11c404d866e8d091e1ffa89814ae73
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
-source-wordcount: '776'
+source-wordcount: '771'
 ht-degree: 0%
 ---
 # 關於Adobe Advertising Search、Social和Commerce
@@ -45,7 +45,7 @@ Advertising Search、Social和Commerce是Adobe Advertising的一部分，結合�
 
 視您的角色而定，您可以檢視產品組合績效模擬（使用預測模型來識別最佳支出點）和詳細的預測準確度報表。 所有使用者都可以使用「支出建議工具」，識別跨產品組合的最佳預算分配。
 
-如需詳細資訊，請參閱「最佳化指南」中的「產品組合」一章，此指南可在「搜尋」、「社交」和「Commerce」中使用。
+如需詳細資訊，請參閱「[關於投資組合](/help/search-social-commerce/manage/portfolios/portfolio-about.md)」和「[啟動及管理投資組合的概觀](/help/search-social-commerce/manage/portfolios/portfolio-launch-manage.md)」。
 
 ## 廣告管理介面
 

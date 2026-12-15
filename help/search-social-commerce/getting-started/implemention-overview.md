@@ -22,7 +22,7 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 76a8d8b448441e4d7380ebc4f007aa8b5a2ab5f5
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
 source-wordcount: '886'
 ht-degree: 0%
@@ -83,19 +83,19 @@ ht-degree: 0%
 
    1. （具有[!DNL Google Analytics]的廣告商）同步[!DNL Google Analytics]帳戶、屬性和檢視組合的轉換量度，以進行最佳化和報告。
 
-      此設定使用舊版使用者介面。 請參閱「[關於同步 [!DNL Google Analytics] 轉換量度](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-about.md)」，並在必要時切換至舊版介面[&#128279;](ui-switch.md)。
+      此設定使用舊版使用者介面。 請參閱「[關於同步 [!DNL Google Analytics] 轉換量度](/help/search-social-commerce/legacy-ui/admin/data-sources/data-source-about.md)」，並在必要時切換至舊版介面](ui-switch.md)。[
 
 1. （選用）設定和啟動產品組合：
 
    1. 在[!UICONTROL Goals] > [!UICONTROL Conversions]中，[檢閱轉換量度，並將必要的量度設定為可見](/help/search-social-commerce/goals/conversions/conversion-metrics-manage.md#conversion-metrics-change-available)。 在[!UICONTROL Goals] > [!UICONTROL Objectives]中，[建立或選取最佳化目標](/help/search-social-commerce/goals/objectives/objective-about.md)。
 
-   1. 在[!UICONTROL Manage] > [!UICONTROL Portfolios]中，[&#128279;](/help/search-social-commerce/manage/portfolios/portfolio-create.md)使用適當的[合格行銷活動](/help/search-social-commerce/manage/campaigns/campaign-manage.md#campaign-portfolio)，建立已設定成符合您目標與業務目標的產品組合。 [啟動投資組合](/help/search-social-commerce/manage/portfolios/portfolio-change-status.md)以收集資料並建立資料模型。 接下來，實作團隊會收集並驗證點按和收入資料至少14天，並驗證產品組合設定。
+   1. 在[!UICONTROL Manage] > [!UICONTROL Portfolios]中，[使用適當的[合格行銷活動](/help/search-social-commerce/manage/campaigns/campaign-manage.md#campaign-portfolio)，建立已設定成符合您目標與業務目標的產品組合](/help/search-social-commerce/manage/portfolios/portfolio-create.md)。 [啟動投資組合](/help/search-social-commerce/manage/portfolios/portfolio-change-status.md)以收集資料並建立資料模型。 接下來，實作團隊會收集並驗證點按和收入資料至少14天，並驗證產品組合設定。
 
       >[!NOTE]
       >
       >搜尋、Social和Commerce仍會追蹤和報告未指派給產品組合的促銷活動的資料，但不會為他們提供最佳化。
 
-   1. 在足夠的資料可用來建立基準後，團隊可以[將產品組合狀態變更為最佳化](/help/search-social-commerce/manage/portfolios/portfolio-change-status.md) — 讓Search、Social和Commerce根據產品組合型別和行銷活動競標策略，將產品組合的競標、預算和/或競標策略目標最佳化。
+   1. 在有足夠的資料可[建立基準](/help/search-social-commerce/manage/portfolios/portfolio-establish-baseline.md)後，團隊可以[將產品組合狀態變更為最佳化](/help/search-social-commerce/manage/portfolios/portfolio-change-status.md) — 讓Search、Social和Commerce根據產品組合型別和行銷活動競標策略，最佳化產品組合的競標、預算和/或競標策略目標。
 
    如需最佳化支援和產品組合狀態，請參閱&quot;[關於產品組合](/help/search-social-commerce/manage/portfolios/portfolio-about.md)&quot;。
 

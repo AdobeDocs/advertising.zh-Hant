@@ -20,9 +20,9 @@ topic_v2:
     internal-label: Reporting
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 76a8d8b448441e4d7380ebc4f007aa8b5a2ab5f5
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
-source-wordcount: '764'
+source-wordcount: '789'
 ht-degree: 0%
 ---
 # 關於管理行銷活動和產品組合
@@ -61,6 +61,8 @@ Portfolio指派為選用。 您可以追蹤並報告行銷活動，而無需將�
 
 如需詳細的設定順序，請參閱&quot;[設定廣告網路帳戶和行銷活動](/help/search-social-commerce/getting-started/campaign-implementation-overview.md)&quot;。
 
+如需產品組合設定和啟動的相關資訊，請參閱[啟動及管理產品組合概覽](/help/search-social-commerce/manage/portfolios/portfolio-launch-manage.md)。
+
 ## 監視行銷活動和產品組合績效 {#monitor-performance}
 
 客戶團隊、代理或廣告商負責根據服務合約條款監控績效及進行調整。 日常：
@@ -76,6 +78,8 @@ Portfolio指派為選用。 您可以追蹤並報告行銷活動，而無需將�
 * 使用[模擬](/help/search-social-commerce/plan/simulations/simulation-about.md) （如果可用）來評估不同花費等級的預測效果。
 
 * 調查您報告的轉換和來源資料之間的差異。 請參閱相關連結中[!DNL Google Ads]與[!DNL Microsoft Advertising]轉換資料的指引。
+
+如需產品組合特定的監視和調整指南，請參閱[監視和管理產品組合績效](/help/search-social-commerce/manage/portfolios/portfolio-monitor-manage-performance.md)。
 
 ## 調整行銷活動和產品組合
 

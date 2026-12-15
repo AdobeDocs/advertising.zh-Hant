@@ -20,9 +20,9 @@ topic_v2:
     internal-label: Implementation
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 76a8d8b448441e4d7380ebc4f007aa8b5a2ab5f5
+source-git-commit: 523beea4f9ddf150119d06c7f116fac4b4bac08b
 workflow-type: tm+mt
-source-wordcount: '650'
+source-wordcount: '657'
 ht-degree: 0%
 ---
 # 設定廣告網路帳戶和行銷活動
@@ -31,7 +31,7 @@ ht-degree: 0%
 
 [!DNL Adobe]和您的代理商會與您合作，以連線您的廣告網路帳戶、準備行銷活動、設定追蹤及驗證績效資料。 如果您希望Search、Social和Commerce最佳化合格的行銷活動，工作流程也包含產品組合設定。
 
-此檢查清單提供更廣泛的[實作工作流程](implemention-overview.md)的帳戶和行銷活動詳細資料。 您可以執行的工作取決於您的許可權以及每個廣告網路和行銷活動型別[&#128279;](/help/search-social-commerce/introduction/supported-inventory.md)支援的功能。
+此檢查清單提供更廣泛的[實作工作流程](implemention-overview.md)的帳戶和行銷活動詳細資料。 您可以執行的工作取決於您的許可權以及每個廣告網路和行銷活動型別](/help/search-social-commerce/introduction/supported-inventory.md)支援的[功能。
 
 ## 設定工作流程
 
@@ -81,7 +81,7 @@ ht-degree: 0%
 
    確認成本、點選和轉換資料可用於每個行銷活動。 比較轉換資料與適當的來源，包括[!DNL Google Ads]與[!DNL Microsoft Advertising] （如果適用）。 比較報表時，請使用一致的日期範圍和歸因設定。
 
-   若為新投資組合，[啟動它](/help/search-social-commerce/manage/portfolios/portfolio-change-status.md)以收集資料並建立資料模型。 在啟用最佳化之前驗證資料和產品組合設定。
+   若為新投資組合，[啟動它](/help/search-social-commerce/manage/portfolios/portfolio-change-status.md)以收集資料並建立資料模型。 在啟用最佳化之前驗證資料和產品組合設定。 請參閱&quot;[建立投資組合績效的基準](/help/search-social-commerce/manage/portfolios/portfolio-establish-baseline.md)&quot;。
 
 1. **（選擇性）啟動組合最佳化。**
 
