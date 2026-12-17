@@ -24,9 +24,9 @@ topic_v2:
     internal-label: Reporting
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 44bb4cdb1d132bbc25e39f8b63efea3a507dff40
+source-git-commit: 273269b586b491c3891d9d28b89615223611f0a5
 workflow-type: tm+mt
-source-wordcount: '2126'
+source-wordcount: '2188'
 ht-degree: 0%
 ---
 # [!DNL Creative] 2.0的新增功能
@@ -35,6 +35,7 @@ ht-degree: 0%
 
 | 日期 | 功能 | 說明 | 以取得詳細資訊 |
 | ---- | ------- | ----------- | -------------------- |
+| 2026年11月19日 | 標準廣告的效能型建議 | （Beta功能）檢閱[!UICONTROL Experiences]中[!UICONTROL Recommendations]欄的標準廣告績效建議。 下載建議或使用[!UICONTROL Ad Variations Generator]建立合格彈性HTML5顯示創作的變體，然後儲存並將新廣告指派給體驗。<br><br>若要使用此功能，請連絡您的Adobe客戶團隊。 | 請參閱「標準廣告的[效能型建議](/help/creative/experiences/experience-performance-based-recommendations.md)」。 |
 | 2026年11月6日 | 新[!DNL Creative Library]使用者介面 | 您現在可以使用流量表，為託管於協力廠商廣告伺服器上的一或多個創意專案匯入廣告標籤。 舊版使用者介面仍支援為單一協力廠商創意內容輸入廣告標籤。 | 請參閱&quot;[關於您的創意程式庫](/help/creative/creative-libraries/creative-libraries-about.md)&quot;和&quot;[將標準創意新增至創意程式庫](/help/creative/creative-libraries/creative-add-standard.md)&quot;。 |
 | 2026年11月4日 | [!DNL Creative Studio] | （已不屬於Beta版）使用AI從現有的靜態顯示廣告影像或文字提示產生顯示廣告範本。 | 請參閱[在[!UICONTROL Creative Studio]](/help/creative/creative-studio/creative-studio-manage-templates.md)中管理廣告範本。 |
 | 2026年10月28日 | AI導向的決策樹編輯器 | （Beta功能）您現在可以使用AI導向的編輯器，以決策樹目標定位來建立和編輯體驗。 說明在自然語言對話中您想要的目標定位結構或變更，並檢閱產生的決策樹。 您也可以直接編輯畫布以管理目標節點、指派創意組合，以及設定創意最佳化、排程和追蹤URL。 AI驅動編輯器依預設會開啟；手動編輯器仍然可用。 | 請參閱&quot;[決策樹配置](/help/creative/experiences/experience-decision-tree.md)&quot;、&quot;[建立具有鎖定目標的體驗](/help/creative/experiences/experience-create-targeting.md)&quot;以及&quot;[編輯具有鎖定目標的體驗](/help/creative/experiences/experience-edit-targeting.md)&quot;。 |

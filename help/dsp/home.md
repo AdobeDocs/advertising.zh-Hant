@@ -39,9 +39,9 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: eadada710eba50c01d89543fbda44dcc1de6295a
+source-git-commit: 273269b586b491c3891d9d28b89615223611f0a5
 workflow-type: tm+mt
-source-wordcount: '8685'
+source-wordcount: '8736'
 ht-degree: 0%
 ---
 # DSP的新增功能
@@ -52,6 +52,7 @@ ht-degree: 0%
 | ---- | ------- | ----------- | -------------------- |
 | 2026年12月10 | [!UICONTROL Custom Reports], [!UICONTROL Reports Destinations] | 您現在可以在[!DNL Google Sheets]中，將自訂報表資料傳遞至指定的試算表和工作表。 透過其原生[!DNL Google Sheets]聯結器，使用傳送的資料在[!DNL Google Data Studio]中建置儀表板。 [!UICONTROL Household Conversions]報告不支援[!DNL Google Sheets]目的地。 | 請參閱「[在 [!DNL Google Data Studio]](/help/dsp/reports/report-google-data-studio.md)中使用自訂報告資料」。 |
 | 2026年12月2日 | [!DNL ChatGPT Ads]與[!DNL Adobe Analytics]整合 | 在Adobe Analytics中，整合了[!DNL Adobe Analytics for Advertising]的廣告商可測量與[!DNL ChatGPT Ads]行銷活動相關聯的網站活動。 在您的[!DNL ChatGPT Ads]帳戶和行銷活動設定中設定追蹤。 | 檢視 [!DNL ChatGPT Ads]&#x200B;[&#128279;](/help/dsp/campaign-management/conversational-ads/about.md#analytics-tracking)的[!DNL Adobe Analytics] 追蹤，以及[!DNL ChatGPT Ads] [帳戶](/help/dsp/campaign-management/conversational-ads/account-manage.md#account-settings)和[行銷活動](/help/dsp/campaign-management/conversational-ads/campaign-manage.md#campaign-settings)的設定。 |
+| 2026年11月19日 | [!DNL Creative] > [!DNL Experiences] | （Beta功能）檢閱[!UICONTROL Experiences]中[!UICONTROL Recommendations]欄的標準廣告績效建議。 下載建議或使用[!UICONTROL Ad Variations Generator]建立合格彈性HTML5顯示創作的變體，然後儲存並將新廣告指派給體驗。 | 請參閱「標準廣告的[效能型建議](/help/creative/experiences/experience-performance-based-recommendations.md)」。 |
 | 2026年11月18日 | [!DNL ChatGPT Ads] | 對話式廣告包括下列更新：<ul><li>**轉換測量：**&#x200B;建立追蹤畫素和轉換事件。</li><li>**自訂對象：**&#x200B;建立對象，並在行銷活動層級加入或排除這些對象。</li><li>**變更記錄：**&#x200B;檢視促銷活動、廣告群組和廣告的記錄變更。</li><li>**行銷活動設定：**&#x200B;新選項包含[!UICONTROL Conversions]目標、轉換行銷活動的點選或曝光計費、位置排除和平台目標定位。</li><li>**廣告群組競標：**&#x200B;點選和轉換行銷活動的廣告群組支援[!UICONTROL Autobid]和[!UICONTROL Target CPC]或[!UICONTROL Target CPA]競標。</li><li>**帳戶設定：**&#x200B;指定個別帳戶、合法企業和品牌名稱，並取代Favicon。</li><li>**資格：**&#x200B;受限制類別的廣告商可以建立帳戶，但須接受額外的[!DNL OpenAI]檢閱；帳戶建立無法保證廣告傳遞。</li></ul> | 檢視管理[帳戶](/help/dsp/campaign-management/conversational-ads/account-manage.md)和[行銷活動](/help/dsp/campaign-management/conversational-ads/campaign-manage.md)、建立[追蹤畫素](/help/dsp/campaign-management/conversational-ads/conversion-pixel-create.md)和[轉換事件](/help/dsp/campaign-management/conversational-ads/conversion-event-create.md)、管理[自訂對象](/help/dsp/campaign-management/conversational-ads/audience-manage.md)以及檢視[變更記錄](/help/dsp/campaign-management/conversational-ads/change-history-view.md)的說明。 |
 | 2026年11月11日 | [!UICONTROL Reports] | （10月發行）下列報表提供區段資料的變更：<ul><li>**[!UICONTROL Segment]報告：**&#x200B;現有報告中的「[!UICONTROL Segment Membership] *」欄現在稱為「[!UICONTROL Segment] *」。<br><br>使用此報告依對象區段評估效能。 如果曝光符合多個區段，曝光及其所有標準、支出和績效量度都會歸因於每個相符區段。 合併區段列的量度可能會高於行銷活動總計。</li><li>**[!UICONTROL Billing]報表：**&#x200B;包含已歸因的區段資料，以評估各個受眾區段的支出。 每次曝光都會歸因於單一區段，因此支出會加總到您的實際總數。 可用的報告欄包括[!UICONTROL Attributed Segment Name]、[!UICONTROL Attributed Segment Key]、[!UICONTROL Attributed Segment Description]和[!UICONTROL Attributed Segment Provider Name]。 這些資料行先前名為&quot;[!UICONTROL Billable Segment] *&quot;。</li></ul> | 請參閱&quot;[關於自訂報告](/help/dsp/reports/report-about.md)&quot;和&quot;[可用的報告欄](/help/dsp/reports/report-columns.md)&quot;。 |
 | 2026年11月6日 | [!DNL Creative] >新[!DNL Creative Library]使用者介面 | 您現在可以使用流量表，為託管於協力廠商廣告伺服器上的一或多個創意專案匯入廣告標籤。 舊版使用者介面仍支援為單一協力廠商創意內容輸入廣告標籤。 | 請參閱&quot;[關於您的創意程式庫](/help/creative/creative-libraries/creative-libraries-about.md)&quot;和&quot;[將標準創意新增至創意程式庫](/help/creative/creative-libraries/creative-add-standard.md)&quot;。 |

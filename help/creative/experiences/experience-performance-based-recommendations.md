@@ -17,9 +17,9 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: f89723691b6140a47782006518a8d49f1598ca09
+source-git-commit: 273269b586b491c3891d9d28b89615223611f0a5
 workflow-type: tm+mt
-source-wordcount: '1202'
+source-wordcount: '1182'
 ht-degree: 0%
 ---
 # 標準廣告的效能型建議
@@ -36,7 +36,7 @@ Recommendations可協助您決定要變更哪些廣告內容。 它們不會自�
 
 ## 可用性 {#availability}
 
-必須為您的帳戶啟用&#x200B;**[!UICONTROL Recommendations]**&#x200B;功能。 **[!UICONTROL Recommendations]**&#x200B;欄在&#x200B;**[!UICONTROL Experiences]**&#x200B;的卡片檢視和資料表檢視中都可以供具有功能存取權的使用者使用，無論是否已啟用&#x200B;**[!UICONTROL Metrics]**。
+聯絡您的Adobe客戶團隊以選擇加入&#x200B;**[!UICONTROL Recommendations]**&#x200B;功能。
 
 基於建議的廣告產生可用於彈性的HTML5顯示創意。 針對決策樹定位的體驗，選取的套件組合必須至少包含一個彈性創意。 針對沒有決策樹定位的體驗，選取的創意內容必須靈活。
 
